@@ -1,3 +1,5 @@
+![Sushizuki](https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png)
+
 Sistema Sushizuki. Projeto para a disciplina Desenho de Software. 2/2015 - UnB Gama. Professora [Milene Serrano](https://github.com/mileneserrano).
 
 Documentação do sistema Sushizuki:
