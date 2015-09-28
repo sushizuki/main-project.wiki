@@ -1,0 +1,110 @@
+!https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
+
+h1. Plano de Iterações
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|27/08/2015|Criação do documento|Jessica Suzuki|
+|1.1|03/09/2015|Preenchimento do documento|Jessica Suzuki|
+|1.2|23/09/2015|Atualização de tarefas, datas e adequação ao processo de desenvolvimento|Allan Pereira, Jessica Suzuki|
+
+h2. 1. Introdução
+
+h3. 1.1 Finalidade
+
+Este documento de plano de iteração tem como objetivo descrever as atividades em um tempo cronológico, ou seja, planejar o projeto em iterações.
+
+h3. 1.2 Escopo
+
+O projeto é realizado na disciplina de Desenho de Software da Faculdade do Gama (FGA - UnB) no segundo semestre de 2015. O plano de iterações é para o projeto que irá desenvolver o sistema “sushizuki”.
+
+h2. 2. Plano
+    
+O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordagem RUP com seus artefatos porém irá sempre ter um software executável para mostrar para o cliente como segue a abordagem ágil. Este software será sempre incrementado a cada ciclo agregando valor ao cliente. As sprints (iterações) serão de 2 semanas
+
+|_\2. Iteração 1 - 24/08 a 06/09/2015 |
+|_\2. Semana 1|
+|_. Fase: |Concepção|
+|_/5. Atividades: | Definir tema|
+|Fazer Documento de Visão|
+|Criar Glossário|
+|Elaborar Diagrama de Casos de Uso|
+|Especificar Casos de Uso|
+|_\2. Semana 2|
+|_. Fase: |Concepção|
+|_/2. Atividades: | Elaborar Especificação Suplementar|
+|Criar Documento de Regras de Negócio|
+|_. Fase: |Elaboração|
+|_. Atividades: | Definir Modelo de Domínio|
+
+***
+ |_\2. Semana 1 | |
+ |_.Fase: |Concepção e Elaboração |
+ |_.Atividades: |Corrigir artefatos solicitados |
+ | |Criar Modelo de Banco de Dados |
+ | |Definir diagrama de sequência do UC01 - Manter Produto (Fluxo principal) |
+ | |Definir diagrama de sequência do UC02 - Manter Cadastro  (Fluxo principal) |
+ |_.Fase: |Construção |
+ |_.Atividades: |Implementar UC01 - Manter Produto  |
+ | |Implementar UC02 - Manter Cadastro  |
+ |_\2. Semana 2 | |
+ |_.Fase: |Construção |
+ |Atividade: |Testar UC01 - Manter Produto |
+ | |Testar UC02 - Manter Cadastro |
+ | | |
+ |Iteração 4 - 05/10 a 18/10/2015 | |
+ |_\2. Semana 1 | |
+ |_.Fase: |Elaboração |
+ |_.Atividades: |Refinar artefatos de acordo com a implementação. |
+ | |Definir diagrama de sequência do UC05 - Fazer Pedido (Fluxo principal) |
+ |_.Fase: |Construção |
+ |_.Atividades: |Implementar UC05 - Fazer Pedido e includes (UC06, UC07, UC08) |
+ |MARCO: 09/10 Entrega 2 | |
+ |_\2. Semana 2 | |
+ |_.Fase: |Construção |
+ |_.Atividades: |Testar UC05 - Fazer Pedido |
+ | |Aplicar padrões de projeto. |
+ | | |
+ |Iteração 5 - 19/10 a 01/11/2015 | |
+ |_\2. Semana 1 | |
+ |_.Fase: |Elaboração |
+ |_.Atividades: |Refinar artefatos de acordo com a implementação. |
+ | |Definir diagrama de sequência do UC03 - Realizar Login (Fluxo principal) |
+ | |Definir diagrama de sequência do UC04 - Visualizar Pedidos (Fluxo principal) |
+ | |Definir diagrama de sequência do UC11 - Cancelar Pedido (Fluxo principal) |
+ |_.Fase: |Construção |
+ |_.Atividades: |Implementar UC03 - Realizar Login |
+ | |Implementar UC04 - Visualizar Pedidos |
+ |MARCO: 23/10 Entrega 3 | |
+ |_\2. Semana 2 | |
+ |_.Fase: |Construção |
+ |_.Atividades: |Implementar UC11 - Cancelar Pedido |
+ | |Testar UC03 - Realizar Login |
+ | |Testar UC04 - Visualizar Pedidos |
+ | |Testar UC11 - Cancelar Pedido |
+ | | |
+ |Iteração 6 - 02/11 a 15/11/2015 | |
+ |_\2. Semana 1 | |
+ |_.Fase: |Elaboração |
+ |_.Atividades: |Refinar artefatos de acordo com a implementação. |
+ | |Definir diagrama de sequência do UC09 - Enviar Mensagem (Fluxo principal) |
+ | |Definir diagrama de sequência do UC10 - Controlar Mensagem (Fluxo principal) |
+ |_.Fase: |Construção |
+ |_.Atividades: |Implementar UC09 - Enviar Mensagem |
+ | |Implementar UC10 - Controlar Mensagem |
+ |_\2. Semana 2 | |
+ |_.Fase: |Construção |
+ |_.Atividades: |Testar UC09 - Enviar Mensagem |
+ | |Testar UC10 - Controlar Mensagem |
+ | | |
+ |Iteração 7 - 16/11 a 29/11/2015 | |
+ |_\2. Semana 1 | |
+ |_.Fase: |Todas |
+ |_.Atividades: |Refinar artefatos e entregáveis para apresentação |
+ | |Criar apresentação |
+ |MARCO: 23/11 Entrega Final | |
+ |_\2. Semana 2 | |
+ |_.Fase: |Implantação |
+ |_.Atividades: |Hospedar o sistema online |
+ | |Mini-treinamento com o cliente |
