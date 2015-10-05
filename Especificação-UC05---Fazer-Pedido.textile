@@ -44,8 +44,8 @@ h3. 3.2. Fluxos Alternativos
 [A01.2] O sistema pergunta necessidade de troco ou não para o dinheiro.
 [A01.3] O cliente preenche o campo de troco, se necessário.
 [A01.4] O caso de uso avança para o passo (P8) .
-[A02]	Voltar
-[A03.1] O sistema retorna à tela anterior.
+*[A02]	Voltar*
+[A02.1] O sistema retorna à tela anterior.
 
 h2. 4. Condições Prévias
 
