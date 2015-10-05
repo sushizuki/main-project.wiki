@@ -1,0 +1,74 @@
+!https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
+
+h1. Especificação UC01 - Manter Produto
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|03/09/2015|Criação do documento|Allan Pereira|
+|1.1|08/09/2015|Revisão das Regras de Negócio|Jessica Suzuki|
+|1.2|09/09/2015|Formatação do Documento|Jessica Suzuki|
+
+h2. 1. Nome do Caso de Uso
+
+UC01 - Manter Produto
+
+h3. 1.1. Breve Descrição
+
+O sistema deve permitir o cadastro, consulta, alteração e exclusão de produtos - sushis, temakis, niguiris, etc.
+
+h2. 2. Atores
+
+Administrador
+
+h2. Fluxo de Eventos
+
+h3. 3.1. Fluxo Básico - Manter Produto
+
+(P1) O administrador realiza login no sistema [RN01]
+(P2) O sistema exibe a tela principal com as funcionalidades específicas do
+administrador.
+(P3) O administrador clica no botão Produtos.
+(P4) O administrador seleciona a opção desejada [A01] [A02] [A03] [A04]
+(P5) O caso de uso é finalizado.
+
+h3. 3.2. Fluxos Alternativos
+
+*[A01] Cadastrar Produto*
+[A01.1] O sistema exibe os campos: Título, Descrição e Imagem [RN02] [RN03].
+[A01.2] O administrador preenche os campos.
+[A01.3] O administrador clica em Salvar. [A05]
+[A01.4] O sistema salva os dados e retorna ao passo (P2).
+
+*[A02] Pesquisar Produto*
+[A02.1] O sistema exibe todos os produtos cadastrados e uma tela de pesquisa.
+[A02.2] O administrador busca o produto por título.
+[A02.3] O sistema filtra os produtos de acordo com a pesquisa.
+
+*[A03] Alterar Produto*
+[A03.1] O sistema realiza o fluxo alternativo [A02]
+[A03.2] O administrador clica em Alterar.
+[A03.2] O sistema exibe os campos: Título, Descrição e Imagem com seus valores definidos.
+[A03.3] O administrador altera os dados necessários.
+[A03.4] O administrador clica em Salvar. [A05]
+[A03.5] O sistema salva os dados e retorna ao passo (P2).
+
+*[A04] Excluir Produto*
+[A04.1] O sistema realiza o fluxo alternativo [A02]
+[A04.2] O administrador clica em Excluir.
+[A04.3] O sistema exibe uma caixa de diálogo de confirmação.
+[A04.4] O sistema salva os dados e retorna ao passo (P2).
+
+*[A05] Cancelar*
+[A05.1] O sistema exibe uma caixa de diálogo de confirmação e retorna ao passo (P2)
+
+h3. Condições Prévias
+
+4.1	O ator deverá possuir login e senha de acesso autenticados pelo sistema.
+
+h3. Condições Posteriores
+
+5.1 	Após a execução desse U.C. um produto deverá: ter sido cadastrado com sucesso/ter seus dados alterados com sucesso.
+5.2 	O sistema manterá o usuário logado.
+5.3 	O sistema exibirá a tela inicial do Administrador.
+5.4 	Os dados estarão atualizados nas tabelas do BD.
