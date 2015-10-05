@@ -62,11 +62,11 @@ h3. 3.2. Fluxos Alternativos
 *[A05] Cancelar*
 [A05.1] O sistema exibe uma caixa de diálogo de confirmação e retorna ao passo (P2)
 
-h3. Condições Prévias
+h2. Condições Prévias
 
 4.1	O ator deverá possuir login e senha de acesso autenticados pelo sistema.
 
-h3. Condições Posteriores
+h2. Condições Posteriores
 
 5.1 	Após a execução desse U.C. um produto deverá: ter sido cadastrado com sucesso/ter seus dados alterados com sucesso.
 5.2 	O sistema manterá o usuário logado.
