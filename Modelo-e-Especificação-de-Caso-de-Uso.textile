@@ -1,0 +1,43 @@
+!https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
+
+h1. Modelo e Especificação de Caso de Uso
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|04/09/2015|Criação do documento|Jessica Suzuki|
+|1.1|09/09/2015|Inserção do Diagrama|Allan Pereira|
+|1.2|10/09/2015|Formatação do Documento|Jessica Suzuki|
+
+h2. 1. Introdução
+
+O modelo de caso de uso é a ilustração das funções pretendidas do sistema, além de auxiliar na análise, design e teste do software.
+
+h3. 1.1 Identificação dos Atores
+
+Os atores que podem utilizar o sistema são: *administrador e cliente*.
+
+O diagrama a seguir é uma ilustração da relação entre o administrador e os clientes, onde tenta deixar mais claro quem é o cliente do sistema, e quem são os clientes do administrador. O cliente do sistema, é assim chamado quando se refere ao cliente da equipe que está desenvolvendo o projeto, já no contexto da solução do problema o cliente são os clientes do dono do negócio (administrador).
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/ator.png!
+
+h3. 1.1 Identificação dos Casos de Uso
+
+|_.Id|_.Nome|
+|UC01|Manter Produto|
+|UC02|Manter Cadastro|
+|UC03|Realizar Login|
+|UC04|Visualizar Pedido|
+|UC05|Fazer Pedido|
+|UC06|Incluir Item|
+|UC07|Agendar Recebimento|
+|UC08|Emitir Confirmação|
+|UC09|Enviar Mensagem|
+|UC10|Controlar Mensagem|
+|UC11|Cancelar Pedido|
+
+h2. 2. Diagrama de Caso de Uso
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Caso%20de%20Uso.png!
+
+h2. 3. Especificação dos Casos de Uso
