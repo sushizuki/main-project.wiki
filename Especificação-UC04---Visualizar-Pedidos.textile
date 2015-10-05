@@ -46,3 +46,6 @@ h2. 4. Condições Prévias
 4.1	O administrador deve ter realizado login no sistema.
 
 h2. 5. Condições Posteriores
+
+5.1 	Os dados de pedidos estarão atualizados nas tabelas do BD.
+
