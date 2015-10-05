@@ -1,6 +1,6 @@
 !https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
 
-h1. Especificação UC01 - Manter Produto
+h1. Especificação UC07 - Agendar Recebimento
 
 h2. Histórico de Revisões
 
@@ -8,25 +8,50 @@ h2. Histórico de Revisões
 |1.0|03/09/2015|Criação do documento|Allan Pereira|
 |1.1|08/09/2015|Revisão das Regras de Negócio|Jessica Suzuki|
 |1.2|09/09/2015|Formatação do Documento|Jessica Suzuki|
+|1.3|01/10/2015|Formatação do Documento na WIKI|Jessica Suzuki
 
 h2. 1. Nome do Caso de Uso
 
-UC01 - Manter Produto
+UC07 - Agendar Recebimento
 
 h3. 1.1. Breve Descrição
 
-O sistema deve permitir o cadastro, consulta, alteração e exclusão de produtos - sushis, temakis, niguiris, etc.
+O sistema deve permitir que o cliente selecione a forma de recebimento do seu pedido (em casa ou retirar no local).
 
 h2. 2. Atores
 
-Administrador
+Cliente
 
-h2. Fluxo de Eventos
+h2. 3. Fluxo de Eventos
 
-h3. 3.1. Fluxo Básico - Manter Produto
+h3. 3.1. Fluxo Básico - Agendar Recebimento
+
+(P1) O sistema exibe a tela com o resumo do pedido.
+(P2) O cliente seleciona a forma que deseja receber o produto através dos botões:  “Receber em casa” ou “Buscar no local” [RN18]. 
+(P3) O cliente clica em “Buscar no local”. [A01][A02]
+(P4) O sistema exibe a tela com detalhes do endereço para retirada do pedido.
+(P5) O cliente clica em “Confirmar”. [A02]
+(P6) O caso de uso é encerrado.
 
 h3. 3.2. Fluxos Alternativos
 
-h2. Condições Prévias
+*[A01]	Receber em casa*
+[A01.1] O sistema exibe uma tela com o endereço cadastrado e uma opção para cadastrar outro endereço [RN05]. 
+[A01.2] O cliente clica em confirmar.  [A02][A03]
+[A01.3] O sistema salva os dados e o caso de uso é encerrado.
 
-h2. Condições Posteriores
+*[A02]	Voltar*
+[A02.1] O sistema retorna à tela anterior.
+
+*[A03]	Alterar Endereço*
+[A03.1] O cliente clica na opção “Entregar em outro endereço” [RN18].
+[A03.2] O cliente preenche os campos: “CEP”, “Complemento de Endereço”. [RN05]
+[A03.2] O caso de uso pula para o passo [A01.3].
+
+h2. 4. Condições Prévias
+
+4.1	O cliente deverá ter selecionados itens para compra.
+
+h2. 5. Condições Posteriores
+
+5.1 	O sistema manterá os dados para recebimento do pedido: Dados de entrega (nome, endereço e telefone) ou Dados de busca (nome, telefone).
