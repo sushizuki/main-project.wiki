@@ -1,6 +1,6 @@
 !https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
 
-h1. Especificação UC01 - Manter Produto
+h1. Especificação UC05 - Fazer Pedido
 
 h2. Histórico de Revisões
 
@@ -11,22 +11,48 @@ h2. Histórico de Revisões
 
 h2. 1. Nome do Caso de Uso
 
-UC01 - Manter Produto
+UC05 - Fazer Pedido
 
 h3. 1.1. Breve Descrição
 
-O sistema deve permitir o cadastro, consulta, alteração e exclusão de produtos - sushis, temakis, niguiris, etc.
+O ator cliente realiza o pedido de produtos (sushi, temaki, naguiri, etc).
 
 h2. 2. Atores
 
-Administrador
+Cliente
 
-h2. Fluxo de Eventos
+h2. 3. Fluxo de Eventos
 
-h3. 3.1. Fluxo Básico - Manter Produto
+h3. 3.1. Fluxo Básico - Fazer Pedido
+
+(P1) O cliente navega na tela de cardápio.
+(P2) <<Include>> [UC06 Incluir Item]
+(P3) O cliente clica na opção Confirmar. [A02]
+(P4) O sistema exibe a tela com o resumo do pedido do cliente: Produtos, Quantidades e Valor a pagar por item e Total a pagar. E acompanhamentos: Wasabi, Gengibre, Hashi, Sachê de molho shoyu.
+(P5) <<Include>> [UC07 Agendar Recebimento]
+(P6) O cliente informa o horário para entrega ou retirada no local [RN09] [RN10] [RN17] [RN18].
+(P7) O cliente escolhe a forma de pagamento: Dinheiro ou Cartão [A01] [RN11]
+(P8) O cliente clica em “Confirmar” [A02].
+(P9) <<Include>> [UC08 Emitir Confirmação]
+(P10) O caso de uso é encerrado e o sistema retorna para a tela inicial.
+
 
 h3. 3.2. Fluxos Alternativos
 
-h2. Condições Prévias
+[A01]	Forma de Pagamento Dinheiro
+[A01.1] O cliente escolhe a opção dinheiro.
+[A01.2] O sistema pergunta necessidade de troco ou não para o dinheiro.
+[A01.3] O cliente preenche o campo de troco, se necessário.
+[A01.4] O caso de uso avança para o passo (P8) .
+[A02]	Voltar
+[A03.1] O sistema retorna à tela anterior.
 
-h2. Condições Posteriores
+h2. 4. Condições Prévias
+
+4.1	O cliente deverá possuir login e senha de acesso antes de efetuar pedido.
+
+h2. 5. Condições Posteriores
+
+5.1 	Após a execução desse U.C. um pedido deverá: ter sido cadastrado com sucesso.
+5.2 	O sistema manterá o usuário logado.
+5.4 	Os dados estarão atualizados nas tabelas do BD.
