@@ -15,18 +15,58 @@ UC01 - Manter Produto
 
 h3. 1.1. Breve Descrição
 
-O sistema deve permitir o cadastro, consulta, alteração e exclusão de produtos - sushis, temakis, niguiris, etc.
+O sistema deve permitir o cadastro, consulta de dados, alteração e exclusão de clientes.
 
 h2. 2. Atores
 
-Administrador
+Cliente
 
-h2. Fluxo de Eventos
+h2. 3. Fluxo de Eventos
 
-h3. 3.1. Fluxo Básico - Manter Produto
+h3. 3.1. Fluxo Básico - Manter Cadastro
+
+(P1) O cliente acessa a tela de login no sistema e clica em Cadastro.
+(P2) O sistema exibe os campos de Nome, CEP, Endereço, Complemento Endereço, Telefone (celular), Email, Senha e Repetir Senha [RN04] [RN05].
+(P3) O cliente informa os dados e clica em cadastrar. 
+(P4) O sistema valida os dados [E01][E02]
+(P4) O sistema salva os dados e apresenta a tela cardápio. 
+(P5) O caso de uso é finalizado [A01] [A03] [A04].
 
 h3. 3.2. Fluxos Alternativos
 
-h2. Condições Prévias
+*[A01] Consultar Cadastro*
+[A01.1] O cliente clica na opção Meus dados.
+[A01.2] O sistema exibe os dados do cliente cadastrado.
+[A01.3] O caso de uso é encerrado. [A02]
 
-h2. Condições Posteriores
+*[A02]	Alterar Cadastro*
+[A02.1] O cliente clica na opção Alterar.
+[A02.2] O sistema exibe na tela de alteração de dados os campos: Nome, CEP, Endereço, Complemento Endereço, Telefone (celular), Email, Senha e Repetir Senha [RN04] [RN05].
+[A02.3] O cliente altera os campos devidos e clica em Salvar. [A04][E01][E02]
+[A02.4] O sistema retorna ao passo (P4) do fluxo básico.
+
+*[A03]	Excluir Cadastro*
+[A03.1] O cliente clica na opção Excluir Cadastro.
+[A03.2] O sistema exibe uma caixa de diálogo de confirmação.
+[A03.2] O cliente clica em Ok. [A04]
+[A03.3] O sistema exclui os dados e redireciona para página inicial.
+
+*[A04]	Cancelar*
+[A04.1] O sistema exibe uma caixa de diálogo de confirmação e retorna a tela anterior.
+
+h2. 4. Exceções
+
+[E01] Campos obrigatórios:
+	[E01.1] O sistema apresenta a mensagem “Todos os campos são obrigatórios” e retorna ao passo anterior.
+	[E02] Informação inválida. CEP, Email e Telefone são validados de acordo com padrão usual de seus dados.
+	[E02.1] O sistema informa que há dados inválidos e retorna ao passo anterior.
+
+h2. 5. Condições Prévias
+
+Não há.
+
+h2. 6. Condições Posteriores
+
+6.1 	Após a execução desse U.C. um cliente deverá: ter sido cadastrado com sucesso/ter seus dados alterados com sucesso.
+6.2 	O sistema manterá o usuário logado.
+6.3 	Os dados estarão atualizados nas tabelas do BD.
