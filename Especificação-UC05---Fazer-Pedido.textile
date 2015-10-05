@@ -39,7 +39,7 @@ h3. 3.1. Fluxo Básico - Fazer Pedido
 
 h3. 3.2. Fluxos Alternativos
 
-[A01]	Forma de Pagamento Dinheiro
+*[A01]	Forma de Pagamento Dinheiro*
 [A01.1] O cliente escolhe a opção dinheiro.
 [A01.2] O sistema pergunta necessidade de troco ou não para o dinheiro.
 [A01.3] O cliente preenche o campo de troco, se necessário.
