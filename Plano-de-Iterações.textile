@@ -58,7 +58,7 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 
 ***
 
-|_\2. Iteração 3 - 24/08 a 06/09/2015 |
+|_\2. Iteração 3 - 21/09 a 04/10/2015 |
 |_\2. Semana 1|
 |_.Fase: |Concepção e Elaboração |
 |_/4.Atividades: |Corrigir artefatos solicitados |
