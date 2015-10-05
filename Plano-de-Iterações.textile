@@ -70,8 +70,9 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Implementar UC02 - Manter Cadastro  |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/2.Atividades: |Testar UC01 - Manter Produto |
+|_/3.Atividades: |Testar UC01 - Manter Produto |
 |Testar UC02 - Manter Cadastro |
+|Medir UC01 e UC02|
 
 ***
 
@@ -85,8 +86,9 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |_\2. MARCO: 09/10 Entrega 2 |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/2.Atividades: |Testar UC05 - Fazer Pedido |
+|_/3.Atividades: |Testar UC05 - Fazer Pedido |
 |Aplicar padrões de projeto. |
+|Medir UC05|
 
 ***
 
@@ -103,10 +105,11 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |_\2. MARCO: 23/10 Entrega 3 |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/4. Atividades: |Implementar UC11 - Cancelar Pedido |
+|_/5. Atividades: |Implementar UC11 - Cancelar Pedido |
 |Testar UC03 - Realizar Login |
 |Testar UC04 - Visualizar Pedidos |
 |Testar UC11 - Cancelar Pedido |
+|Medir UC03, UC04 e UC11|
 
 ***
 
@@ -121,9 +124,9 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Implementar UC10 - Controlar Mensagem |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/2.Atividades: |Testar UC09 - Enviar Mensagem |
+|_/3.Atividades: |Testar UC09 - Enviar Mensagem |
 |Testar UC10 - Controlar Mensagem |
-
+|Medir UC09 e UC10|
 ***
 
 |_\2. Iteração 7 - 16/11 a 29/11/2015 |
