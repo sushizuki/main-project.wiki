@@ -1,6 +1,6 @@
 !https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
 
-h1. Especificação UC01 - Manter Produto
+h1. Especificação UC03 - Realizar Login
 
 h2. Histórico de Revisões
 
@@ -11,22 +11,51 @@ h2. Histórico de Revisões
 
 h2. 1. Nome do Caso de Uso
 
-UC01 - Manter Produto
+UC03 - Realizar Login
 
 h3. 1.1. Breve Descrição
 
-O sistema deve permitir o cadastro, consulta, alteração e exclusão de produtos - sushis, temakis, niguiris, etc.
+Este caso de uso tem como objetivo autenticar a entrada do ator no sistema.
 
 h2. 2. Atores
 
+Cliente
 Administrador
 
-h2. Fluxo de Eventos
+h2. 3. Fluxo de Eventos
 
-h3. 3.1. Fluxo Básico - Manter Produto
+h3. 3.1. Fluxo Básico - Realizar Login
+
+(P1) O sistema apresenta a tela de login no sistema.
+(P2) O ator informa Email e Senha cadastrados e clica em Entrar. [A01] [RN06]
+(P3) O sistema valida as informações. [E01] [A02]
+(P4) O sistema exibe a tela de cardápio. [A03] [RN07]
+(P5) O caso de uso é finalizado.
 
 h3. 3.2. Fluxos Alternativos
 
-h2. Condições Prévias
+*[A01]	Esqueceu Senha*
+[A01.1] O ator clica na opção Esqueci a senha.
+[A01.2] O sistema exibe a tela para informar o email de reenvio de senha.
+[A01.3] O ator informa o email e clica em Enviar.
+[A01.4] O sistema envia email para o usuário com a nova senha.
+[A01.5] O sistema exibe mensagem de confirmação do envio.
+[A01.6] O caso de uso retorna ao passo (P1)
 
-h2. Condições Posteriores
+*[A02]	Dados Inválidos*
+[A02.1] O sistema informa que os dados estão incorretos.
+[A02.2] O caso de uso retorna ao passo (P1).
+
+*[A03]	Usuário Administrador*
+[A03.1] O sistema apresenta a tela principal com as funcionalidades específicas do
+administrador.
+
+h2. 4. Condições Prévias
+
+4.1	O ator deverá estar cadastrado na base de dados do sistema.
+
+h2. 5. Condições Posteriores
+
+5.1 	Após a execução desse U.C. o ator poderá usufruir das suas permissões no sistema..
+5.2 	O sistema manterá o usuário logado.
+5.3 	O sistema exibirá a tela inicial do Ator.
