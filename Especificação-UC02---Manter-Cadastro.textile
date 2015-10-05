@@ -1,6 +1,6 @@
 !https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
 
-h1. Especificação UC01 - Manter Produto
+h1. Especificação UC02 - Manter Cadastro
 
 h2. Histórico de Revisões
 
@@ -11,7 +11,7 @@ h2. Histórico de Revisões
 
 h2. 1. Nome do Caso de Uso
 
-UC01 - Manter Produto
+UC01 - Manter Cadastro
 
 h3. 1.1. Breve Descrição
 
