@@ -1,0 +1,12 @@
+!https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
+
+h1. Documento de Visão
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|27/08/2015|Criação do documento|Jessica Suzuki|
+|1.1|03/09/2015|Preenchimento do documento|Jessica Suzuki|
+|1.2|23/09/2015|Atualização de tarefas, datas e adequação ao processo de desenvolvimento|Allan Pereira, Jessica Suzuki|
+
+h2. 1. Introdução
