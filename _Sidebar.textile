@@ -15,7 +15,7 @@
 ## "Especificação UC11":https://github.com/sushizuki/main-project/wiki/Especificação-UC11---Cancelar-Pedido
 # Glossário
 # Especificação Suplementar
-# Documento de Regras de Negócio
+# "Documento de Regras de Negócio":https://github.com/sushizuki/main-project/wiki/Regras-de-Negócio
 
 *Fase de Elaboração*
 # "Diagrama de Classe":https://github.com/sushizuki/main-project/wiki/Diagrama-de-Classe
