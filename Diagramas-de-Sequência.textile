@@ -1,0 +1,19 @@
+!https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
+
+h1. Diagramas de Sequência
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|04/09/2015|Criação do documento|Jessica Suzuki|
+|1.1|09/09/2015|Inserção do Diagrama|Guilherme da Luz|
+|1.2|01/10/2015|Diagrama do UC01|Jessica Suzuki, Allan Pereira|
+
+h2. Introdução
+
+Esse documento ilustra os fluxos principais de cada caso de uso do sistema sushizuki.
+A cada iteração, um(ou mais) caso(s) de uso é implementado por um dupla, onde a mesma é responsável por criar o diagrama de sequência do caso de uso designado antes de implementa-lo.
+
+h3. Diagrama de Sequência UC01 - Manter Produto
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20CRUD%20Product.png!
