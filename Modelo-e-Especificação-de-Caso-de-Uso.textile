@@ -45,9 +45,9 @@ h2. 3. Especificação dos Casos de Uso
 "Especificação UC01":https://github.com/sushizuki/main-project/wiki/Especificação-UC01---Manter-Produto
 "Especificação UC02":https://github.com/sushizuki/main-project/wiki/Especificação-UC02---Manter-Cadastro
 "Especificação UC03":https://github.com/sushizuki/main-project/wiki/Especificação-UC03---Realizar-Login
-"Especificação UC04":https://github.com/sushizuki/main-project/wiki/Especificação-UC04--Visualizar-Pedido
-"Especificação UC05":https://github.com/sushizuki/main-project/wiki/Especificação-UC05--Fazer-Pedido
-"Especificação UC06":https://github.com/sushizuki/main-project/wiki/Especificação-UC06--Incluir-Item
+"Especificação UC04":https://github.com/sushizuki/main-project/wiki/Especificação-UC04---Visualizar-Pedido
+"Especificação UC05":https://github.com/sushizuki/main-project/wiki/Especificação-UC05---Fazer-Pedido
+"Especificação UC06":https://github.com/sushizuki/main-project/wiki/Especificação-UC06---Incluir-Item
 "Especificação UC07":https://github.com/sushizuki/main-project/wiki/Especificação-UC07---Agendar-Recebimento
 "Especificação UC08":https://github.com/sushizuki/main-project/wiki/Especificação-UC08---Emitir-Confirmação
 "Especificação UC09":https://github.com/sushizuki/main-project/wiki/Especificação-UC09---Enviar-Mensagem
