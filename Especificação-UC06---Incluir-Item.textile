@@ -1,4 +1,4 @@
-!https://github.com/sushizuki/main-project/blob/master/view/img/sushi/sushizuki-logo.png(Sushizuki)!
+!https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
 
 h1. Especificação UC06 - Incluir Item
 
