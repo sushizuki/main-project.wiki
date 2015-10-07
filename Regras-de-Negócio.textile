@@ -1,6 +1,6 @@
 !https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
 
-h1. Plano de Iterações
+h1. Documento de Regras de Negócio
 
 h2. Histórico de Revisões
 
@@ -11,3 +11,85 @@ h2. Histórico de Revisões
 |1.3|08/09/2015|Inclusão de Regras de Negócio|Jessica Suzuki|
 |1.4|14/09/2015|Revisão|Allan Pereira|
 |1.5|02/10/2015|Formatação na WIKI|Jessica Suzuki|
+
+h2. 1. Introdução
+
+O documento Regras de Negócio fornece as regras que o cliente exige que o sistema siga, como também as regras definidas pela equipe do projeto e suas respectivas especificações. Este documento auxilia o cliente e desenvolvedores a entenderem todas as restrições e alinharem as ideias, além de auxiliar todos os stakeholders na compreensão do problema solucionado pelo sistema. Vale ressaltar que o cliente do sistema é o administrador e os usuários finais do sistema são os clientes (assim denominados no projeto)  do administrador.
+O documento Regras de Negócio está relacionado com as especificações de caso de uso, onde ao se encontrar um passo que esteja restringido a uma Regra de Negócio, a mesma é citada e referenciada a este documento que a descreve.
+
+h2. 2. Definição das Regras de Negócio
+
+*2.1 RN01 - Restrição de acesso para diferentes atores*
+		O sistema possui um login para o administrador e clientes, porém o tipo de acesso é diferente de acordo com o ator. Para o administrador, ao logar no sistema ele pode criar, alterar, pesquisar ou excluir um produto, além de visualizar as mensagens enviadas pelo usuários e os pedidos de encomenda. Já os clientes após logarem no sistema conseguem seguir os passos para finalizar o pedido.
+
+*2.2 RN02 - Cadastro do produto*
+		Ao cadastrar um produto, o sistema exibe campos que devem seguir suas restrições como mostra a tabela abaixo:
+
+|_.Nome do Campo|_.Tipo do Campo|_.Obrigatoriedade|
+|Título|String de até 50 caracteres|Sim|
+|Descrição|String de até 200 caracteres|Sim|
+|Imagem|Upload da imagem do produto|Sim|
+
+*2.3 RN03 - Imagem do produto*
+		A imagem deverá ser quadrada nos formatos jpeg ou png. Caso a imagem se encontre inadequada sistema deve cortar a imagem para tamanho quadrado.
+
+*2.4 RN04 - Cadastro do cliente*
+		Ao cadastrar um cliente, o sistema exibe campos que devem seguir suas restrições como mostra a tabela abaixo:
+
+|_.Nome do Campo|_.Tipo do Campo|_.Obrigatoriedade|
+|Nome|String de até 50 caracteres|Sim|
+|CEP|CEP|Sim|
+|Endereço|String de até 200 caracteres|Sim|
+|Complemento de Endereçø|String de até 200 caracteres|Não|
+|Telefone (celular)|Telefone (DDD)0000-0000|Sim|
+|Email|Email de até 100 caracteres (exemplo@email.com)|Sim|
+|Senha|Inteiro de 8 dígitos|Sim|
+|Repetir senha|Inteiro de 8 dígitos|Sim|
+
+*2.5 RN05 - Auto complete do endereço*
+		Ao digitar o CEP, o campo de endereço deve ser auto completado de acordo com os dados resgatados do sistema do Correios. Além de possibilitar a inclusão de algum dado complementar ao endereço que não foi auto completado.
+
+*2.6 RN06 - Login*
+		O login deve ser realizado com o email e senha cadastrados.
+
+*2.7 RN07 - Cardápio*
+		O cardápio deve ser ilustrado com imagens de cada produto.
+
+*2.8 RN08 - Controlar pedidos*
+		O administrador deve poder controlar os pedidos por meio de checkbox, ou seja, marcar uma checkbox quando o pedido já estiver sido entregue.
+
+*2.9 RN09 - Horário de entrega em domicílio*
+		Os horários disponíveis para entrega em domicílio compreende o intervalo de sexta-feira a domingo, das 11 horas as 23 horas.
+
+*2.10 RN10 - Horário de busca no local de produção*
+	A busca no local de produção pode ser qualquer horário de sexta-feira a domingo.
+
+*2.11 RN11 - Pagamento*
+		O pagamento é realizado somente no ato da entrega, seja em cartão ou em dinheiro.
+
+*2.12 RN12 - Sushi hot*
+		Somente os sushis de salmão ou salmão com cream cheese podem ser hot.
+
+*2.13 RN13 - Cream cheese*
+		Todos os sushis podem adicionar cream cheese, exceto o sushi de califórnia.
+
+*2.14 RN14 - Bandeja de sushi*
+		Cada bandeja de sushi contém 12 rolls e custa R$15,00.
+
+*2.15 RN15 - Mensagem de confirmação*
+		O sistema deve emitir um email de confirmação com o pedido para o administrador e o cliente, e uma mensagem de texto (SMS) alertando o administrador de que ele tem um novo pedido.
+
+*2.16 RN16 - Cancelamento de pedido já realizado*
+		O cancelamento do pedido já realizado só pode ser feito com até 24 horas antes do horário de entrega ou busca no local.
+
+*2.17 RN17 - Horário de agendamento*
+		O agendamento tanto da entrega em domicilio quanto da busca no local deve obedecer o intervalo mínimo de 1 hora de antecedência.
+
+*2.18 RN18 - Entrega em domicílio*
+		A entrega em domicílio só é feita entre as quadras 26 a 29 do Park Way.
+
+*2.19 RN19 - Buscar no local*
+		O local de produção não é muito fácil de se localizar, por isso é necessário que o sistema mostre o local exato em um mapa.
+
+*2.20 RN20 - Dados de mensagem*
+		Os campos Nome e Email do cliente deverão aparecer preenchidos ao enviar mensagem caso o mesmo já esteja logado no sistema.
