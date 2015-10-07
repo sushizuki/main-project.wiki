@@ -1,0 +1,4 @@
+*Fase de Concepção*
+"Documento de Visão":https://github.com/sushizuki/main-project/wiki/Visão
+"Plano de Iteração":https://github.com/sushizuki/main-project/wiki/Plano-de-Iterações
+"Modelo e Especificação de Caso de Uso":https://github.com/sushizuki/main-project/wiki/Modelo-e-Especificação-de-Caso-de-Uso
