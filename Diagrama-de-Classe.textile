@@ -9,6 +9,6 @@ h2. Histórico de Revisões
 |1.1|09/09/2015|Inserção do Diagrama|Allan Pereira|
 |1.2|10/09/2015|Formatação do Documento|Jessica Suzuki|
 |1.3|20/09/2015|Correção do Diagrama|Allan Pereira|
-|1.4|01/10/2015|Formatação na WIKI|Jessica Suzuki
+|1.4|01/10/2015|Formatação na WIKI|Jessica Suzuki|
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes.png!
