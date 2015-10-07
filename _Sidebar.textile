@@ -13,6 +13,13 @@
 ## "Especificação UC09":https://github.com/sushizuki/main-project/wiki/Especificação-UC09---Enviar-Mensagem
 ## "Especificação UC10":https://github.com/sushizuki/main-project/wiki/Especificação-UC10---Controlar-Mensagens
 ## "Especificação UC11":https://github.com/sushizuki/main-project/wiki/Especificação-UC11---Cancelar-Pedido
+# Glossário
+# Especificação Suplementar
+# Documento de Regras de Negócio
 
 *Fase de Elaboração*
-## "Diagrama de Classe":https://github.com/sushizuki/main-project/wiki/Diagrama-de-Classe
+# "Diagrama de Classe":https://github.com/sushizuki/main-project/wiki/Diagrama-de-Classe
+# Modelo de Domínio
+# Diagramas de Sequência
+# Contrato de Operações
+# Documento da Arquitetura
