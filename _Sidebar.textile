@@ -21,5 +21,5 @@
 # "Diagrama de Classe":https://github.com/sushizuki/main-project/wiki/Diagrama-de-Classe
 # Modelo de Domínio
 # "Diagrama de Sequência":https://github.com/sushizuki/main-project/wiki/Diagramas-de-Sequência
-# Contrato de Operações
+# "Contrato de Operações":https://github.com/sushizuki/main-project/wiki/Contrato-de-Operações
 # Documento da Arquitetura
