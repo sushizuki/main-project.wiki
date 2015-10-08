@@ -13,7 +13,7 @@
 ## "Especificação UC09":https://github.com/sushizuki/main-project/wiki/Especificação-UC09---Enviar-Mensagem
 ## "Especificação UC10":https://github.com/sushizuki/main-project/wiki/Especificação-UC10---Controlar-Mensagens
 ## "Especificação UC11":https://github.com/sushizuki/main-project/wiki/Especificação-UC11---Cancelar-Pedido
-# Glossário
+# "Glossário":https://github.com/sushizuki/main-project/wiki/Glossário
 # Especificação Suplementar
 # "Documento de Regras de Negócio":https://github.com/sushizuki/main-project/wiki/Regras-de-Negócio
 
