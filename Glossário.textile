@@ -23,6 +23,16 @@ Esse glossário é para o sistema Sushizuki, um sistema web online para encomend
 h3. 1.3. Visão Geral
 
 O documento está organizado em duas seções: seção de itens da culinária japonesa e seção de fatores técnicos.
+Os itens da culinária japonesa estão organizado de acordo com o tipo:
+* Sushi
+* Uramaki
+* Temaki
+* Niguiri
+* Sashimi
+* Acompanhamentos
+* Termos gerais
+
+Já os itens dos fatores técnicos estão organizados em ordem alfabética.
 
 h2. 2. Seção de Itens da Culinária Japonesa
 
@@ -70,3 +80,11 @@ O sushi inteiro é um grande rolo, e então é cortado em rolls (rolos) para ser
 *X.* Sushi inteiro
 *Z.* Roll de Sushi
 
+h2. 3. Imagens dos Itens da Culinária Japonesa
+
+Cada imagem representa um item dos descritos acima, de acordo com suas respectivas letras.
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/glossario1.png!
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/glossario2.png!
+
+h2. 4. Seção de Fatores Técnicos
