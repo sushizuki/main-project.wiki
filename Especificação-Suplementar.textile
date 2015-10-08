@@ -70,7 +70,7 @@ A responsividade do sistema será desenvolvida com o auxilio do bootstrap.
 
 h2. 6. Restrições de Design
 
-* O sistema deverá ser implementado em JSP.
-* O frontend deverá utilizar bootstrap para sua composição.
-* O processo a ser seguido deverá ser o RUP ágil.
+*6.1* O sistema deverá ser implementado em JSP.
+*6.2* O frontend deverá utilizar bootstrap para sua composição.
+*6.3* O processo a ser seguido deverá ser o RUP ágil.
 
