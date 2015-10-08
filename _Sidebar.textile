@@ -14,7 +14,7 @@
 ## "Especificação UC10":https://github.com/sushizuki/main-project/wiki/Especificação-UC10---Controlar-Mensagens
 ## "Especificação UC11":https://github.com/sushizuki/main-project/wiki/Especificação-UC11---Cancelar-Pedido
 # "Glossário":https://github.com/sushizuki/main-project/wiki/Glossário
-# Especificação Suplementar
+# "Especificação Suplementar":https://github.com/sushizuki/main-project/wiki/Especificação-Suplementar
 # "Documento de Regras de Negócio":https://github.com/sushizuki/main-project/wiki/Regras-de-Negócio
 
 *Fase de Elaboração*
