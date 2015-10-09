@@ -20,7 +20,7 @@
 *Fase de Elaboração*
 # "Modelo de Banco de Dados":https://github.com/sushizuki/main-project/wiki/Modelo-de-Banco-de-Dados
 # "Diagrama de Classe":https://github.com/sushizuki/main-project/wiki/Diagrama-de-Classe
-# "Modelo de Domínio" :https://github.com/sushizuki/main-project/wiki/Modelo-de-Dominio
+# "Modelo de Domínio":https://github.com/sushizuki/main-project/wiki/Modelo-de-Dominio
 # "Diagrama de Sequência":https://github.com/sushizuki/main-project/wiki/Diagramas-de-Sequência
 # "Contrato de Operações":https://github.com/sushizuki/main-project/wiki/Contrato-de-Operações
 # Documento da Arquitetura
