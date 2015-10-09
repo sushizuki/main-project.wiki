@@ -23,3 +23,28 @@ h3. 3.1 Representação em pacotes e camadas
 A imagem abaixo representa a separação em pacotes com a devida representação das camadas que representam segundo o padrão MVC.
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama_de_Pacotes.png!
+
+O pacote dao é responsável por realizar a persistência dos dados no banco de dados mysql.  Domain representa as classes de domínio do sistema. No diretório WebContent estão inseridos os arquivos JSP representando a camada de visão na arquitetura MVC. E por último, o pacote controller contém as servlets responsáveis por intermediar e processar o fluxo de dados entre a camada de visão e a camada modelo.
+
+
+h3. 3.2 Restrições e Tecnologias utilizadas
+
+O sistema Sushizuki será implementado utilizando Java Web, JSP e banco de dados MySQL. Será utilizado o framework bootstrap para o desenvolvimento front-end. Servlets serão usadas para implementação de classes de controle. O web app está sendo desenvolvido sob Apache Tomcat Server 8.0. 
+
+h2. 4. Visão de Implementação
+
+h3. 4.1 Modelo de Banco de Dados
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/ModeloBD.png!
+
+A figura acima apresenta a modelagem do banco de dados. São cobertos entidades, atributos e relacionamentos no modelo.
+
+h3. 4.2 Diagrama de Classes de Domínio
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama_de_Classes_-_Domain.png!
+
+Segue na imagem acima representação do Diagrama das Classes de Domínio do sistema.
+
+h3. 4.3 Visão de Casos de Uso
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama_de_Caso_de_Uso.png!
