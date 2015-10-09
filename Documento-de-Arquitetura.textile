@@ -1,0 +1,27 @@
+!https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
+
+h1. Documento de Arquitetura
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|07/10/2015|Criação do documento|Allan Pereira|
+|1.1|09/10/2015|Formatação na WIKI|Allan Pereira|
+
+h2. 1. Modelo de Banco de Dados
+
+h2. 1.	Objetivo
+
+	Este documento tem por objetivo realizar a representação arquitetural para o desenvolvimento do sistema Sushizuki.
+
+h2. 2.	Introdução
+
+O sistema Sushizuki é um site com funcionalidades web app a ser desenvolvido em Java para Web (JSP). A construção do software deverá obedecer o padrão arquitetural MVC (Model, View, Controller) que propõe uma divisão em três camadas de papéis distintos.
+
+h2. 3. Descrição da Arquitetura
+
+h3. 3.1 Representação em pacotes e camadas
+
+A imagem abaixo representa a separação em pacotes com a devida representação das camadas que representam segundo o padrão MVC.
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama de Classes - Domain.png!
