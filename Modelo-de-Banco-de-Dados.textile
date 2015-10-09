@@ -6,7 +6,7 @@ h2. Histórico de Revisões
 
 |_.Versão|_.Data|_.Descrição|_.Autor|
 |1.0|30/09/2015|Criação do diagrama|Jessica Suzuki|
-|1.1|08/09/2015|Formatação na WIKI|Jessica Suzuki|
+|1.1|08/10/2015|Formatação na WIKI|Jessica Suzuki|
 
 h2. 1. Modelo de Banco de Dados
 
