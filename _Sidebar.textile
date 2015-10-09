@@ -23,4 +23,4 @@
 # "Modelo de Domínio":https://github.com/sushizuki/main-project/wiki/Modelo-de-Dominio
 # "Diagrama de Sequência":https://github.com/sushizuki/main-project/wiki/Diagramas-de-Sequência
 # "Contrato de Operações":https://github.com/sushizuki/main-project/wiki/Contrato-de-Operações
-# Documento da Arquitetura
+# "Documento de Arquitetura":https://github.com/sushizuki/main-project/wiki/Documento-de-Arquitetura
