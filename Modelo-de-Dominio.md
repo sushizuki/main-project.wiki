@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/sushizuki/main-project/master/ImagesWIKI/modelo%20de%20dominio.png)
