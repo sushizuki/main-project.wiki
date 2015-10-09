@@ -22,4 +22,4 @@ h3. 3.1 Representação em pacotes e camadas
 
 A imagem abaixo representa a separação em pacotes com a devida representação das camadas que representam segundo o padrão MVC.
 
-!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes%20-%20Domain.png!
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama_de_Pacotes.png!
