@@ -5,10 +5,9 @@ h1. Diagrama de Classe
 h2. Histórico de Revisões
 
 |_.Versão|_.Data|_.Descrição|_.Autor|
-|1.0|04/09/2015|Criação do documento|Jessica Suzuki|
-|1.1|09/09/2015|Inserção do Diagrama|Allan Pereira|
-|1.2|10/09/2015|Formatação do Documento|Jessica Suzuki|
-|1.3|20/09/2015|Correção do Diagrama|Allan Pereira|
-|1.4|01/10/2015|Formatação na WIKI|Jessica Suzuki|
+|1.0|14/09/2015|Criação do modelo|Atilla Gallio|
+|1.1|16/09/2015|Mudança no item > Produto|Atilla Gallio|
+|2.0|09/09/2015|Nova associação|Atilla Gallio|
+
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes.png!
