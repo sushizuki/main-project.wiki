@@ -9,8 +9,10 @@ h2. Histórico de Revisões
 |1.1|16/09/2015|Mudança no item > Produto|Atilla Gallio|
 |2.0|09/09/2015|Nova associação|Atilla Gallio|
 
-!https://raw.githubusercontent.com/sushizuki/main-project/master/ImagesWIKI/modelo%20de%20dominio.png!
-
-h3. Descrição
+h2. 1. Descrição
 
 O usuário pode listar produtos, realizar pedidos ou enviar uma mensagem. Esse pedido realizado terá uma lista de diferentes pedidos a serem consumidos, e, por fim, os pedidos podem ter adicionais ou não.
+
+h2. Diagrama de Modelo de Dominio
+
+!https://raw.githubusercontent.com/sushizuki/main-project/master/ImagesWIKI/modelo%20de%20dominio.png!
