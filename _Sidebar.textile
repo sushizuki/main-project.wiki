@@ -18,6 +18,7 @@
 # "Documento de Regras de Negócio":https://github.com/sushizuki/main-project/wiki/Regras-de-Negócio
 
 *Fase de Elaboração*
+# "Modelo de Banco de Dados":https://github.com/sushizuki/main-project/wiki/Modelo-de-Banco-de-Dados
 # "Diagrama de Classe":https://github.com/sushizuki/main-project/wiki/Diagrama-de-Classe
 # Modelo de Domínio
 # "Diagrama de Sequência":https://github.com/sushizuki/main-project/wiki/Diagramas-de-Sequência
