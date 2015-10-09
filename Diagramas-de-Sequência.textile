@@ -17,3 +17,7 @@ A cada iteração, um(ou mais) caso(s) de uso é implementado por um dupla, onde
 h3. Diagrama de Sequência UC01 - Manter Produto
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20CRUD%20Product.png!
+
+h3. Diagrama de Sequência UC02 - Manter Cadastro
+
+!!
