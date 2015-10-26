@@ -115,9 +115,9 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |_/4.Atividades: |Refinar artefatos de acordo com a implementação. |
 |Definir diagrama de sequência do UC09 - Enviar Mensagem (Fluxo principal) |
 |Definir diagrama de sequência do UC10 - Controlar Mensagem (Fluxo principal) |
-|Atividades: |Definir diagrama de sequência do UC11 - Cancelar Pedido (Fluxo principal) |
+|Definir diagrama de sequência do UC11 - Cancelar Pedido (Fluxo principal) |
 |_.Fase: |Construção |
-|_/2.Atividades: |Implementar UC11 - Cancelar Pedido |
+|_.Atividades: |Implementar UC11 - Cancelar Pedido |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
 |_/2.Atividades: |Implementar UC09 - Enviar Mensagem |
