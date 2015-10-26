@@ -28,6 +28,8 @@ h2. 2. Definição das Regras de Negócio
 |_.Nome do Campo|_.Tipo do Campo|_.Obrigatoriedade|
 |Título|String de até 50 caracteres|Sim|
 |Descrição|String de até 200 caracteres|Sim|
+|Preço|Valor decimal até 6 dígitos, incluindo centavos|Sim|
+|Categoria|Seleção em lista combobox|Sim|
 |Imagem|Upload da imagem do produto|Sim|
 
 *2.3 RN03 - Imagem do produto*
