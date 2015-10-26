@@ -9,6 +9,7 @@ h2. Histórico de Revisões
 |1.1|04/09/2015|Introdução|Jessica Suzuki|
 |1.2|05/09/2015|Regras de Negócio|Jessica Suzuki|
 |1.3|01/10/2015|Alteração das iterações, adaptação dos casos de uso, correção do cronograma|Allan Pereira, Jessica Suzuki|
+|1.4|25/10/2015|Atualização Cronograma|Jessica Suzuki|
 
 h2. 1. Introdução
 
@@ -71,9 +72,8 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Implementar UC02 - Manter Cadastro  |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/3.Atividades: |Testar UC01 - Manter Produto |
-|Testar UC02 - Manter Cadastro |
-|Medir UC01 e UC02|
+|_/3.Atividades: |Implementar UC01 - Manter Produto  |
+|Implementar UC02 - Manter Cadastro  |
 
 ***
 
@@ -83,13 +83,11 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |_/2.Atividades: |Refinar artefatos de acordo com a implementação. |
 |Definir diagrama de sequência do UC05 - Fazer Pedido (Fluxo principal) |
 |_.Fase: |Construção |
-|_.Atividades: |Implementar UC05 - Fazer Pedido e includes (UC06, UC07, UC08) |
+|_.Atividades: |Refinar e finalizar UC01 e UC02|
 |_\2. MARCO: 09/10 Entrega 2 |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/3.Atividades: |Testar UC05 - Fazer Pedido |
-|Aplicar padrões de projeto. |
-|Medir UC05|
+|_/3.Atividades: |Implementar UC05 - Fazer Pedido e includes (UC06, UC07, UC08) |
 
 ***
 
@@ -101,16 +99,13 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Definir diagrama de sequência do UC04 - Visualizar Pedidos (Fluxo principal) |
 |Definir diagrama de sequência do UC11 - Cancelar Pedido (Fluxo principal) |
 |_.Fase: |Construção |
-|_/2. Atividades: |Implementar UC03 - Realizar Login |
-|Implementar UC04 - Visualizar Pedidos |
+|_/2. Atividades: |Aplicar padrões de projeto. |
 |_\2. MARCO: 23/10 Entrega 3 |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/5. Atividades: |Implementar UC11 - Cancelar Pedido |
-|Testar UC03 - Realizar Login |
-|Testar UC04 - Visualizar Pedidos |
-|Testar UC11 - Cancelar Pedido |
-|Medir UC03, UC04 e UC11|
+|_/5. Atividades: |Implementar UC03 - Realizar Login |
+|Implementar UC04 - Visualizar Pedidos |
+|Implementar UC11 - Cancelar Pedido |
 
 ***
 
