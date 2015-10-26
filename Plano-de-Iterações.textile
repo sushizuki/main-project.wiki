@@ -94,11 +94,11 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |_\2. Iteração 5 - 19/10 a 01/11/2015 |
 |_\2. Semana 1 |
 |_.Fase: |Elaboração |
-|_/4.Atividades: |Refinar artefatos de acordo com a implementação. |
+|_/3.Atividades: |Refinar artefatos de acordo com a implementação. |
 |Definir diagrama de sequência do UC03 - Realizar Login (Fluxo principal) |
 |Definir diagrama de sequência do UC04 - Visualizar Pedidos (Fluxo principal) |
 |_.Fase: |Construção |
-|_/3. Atividades: |Aplicar padrões de projeto. |
+|_/2. Atividades: |Aplicar padrões de projeto. |
 |Implementar UC05 - Fazer pedido e includes|
 |_\2. MARCO: 23/10 Entrega 3 |
 |_\2. Semana 2 |
@@ -120,7 +120,7 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |_/2.Atividades: |Implementar UC11 - Cancelar Pedido |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
-|_/3.Atividades: |Implementar UC09 - Enviar Mensagem |
+|_/2.Atividades: |Implementar UC09 - Enviar Mensagem |
 |Implementar UC10 - Controlar Mensagem |
 
 ***
