@@ -99,7 +99,8 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Definir diagrama de sequência do UC04 - Visualizar Pedidos (Fluxo principal) |
 |Definir diagrama de sequência do UC11 - Cancelar Pedido (Fluxo principal) |
 |_.Fase: |Construção |
-|_/2. Atividades: |Aplicar padrões de projeto. |
+|_/3. Atividades: |Aplicar padrões de projeto. |
+|Implementar UC05 e includes|
 |_\2. MARCO: 23/10 Entrega 3 |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
