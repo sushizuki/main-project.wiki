@@ -100,7 +100,7 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |_.Fase: |Construção |
 |_/2. Atividades: |Aplicar padrões de projeto. |
 |Implementar UC05 - Fazer pedido e includes|
-|_\2. MARCO: 23/10 Entrega 3 |
+|_\2. MARCO: 26/10 Entrega 3 |
 |_\2. Semana 2 |
 |_.Fase: |Construção |
 |_/3. Atividades: |Implementar UC05 - Fazer pedido e includes|
