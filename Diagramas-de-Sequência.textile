@@ -26,4 +26,4 @@ h3. Diagrama de Sequência UC02 - Manter Cadastro
 
 h3. Diagrama de Sequência UC05 - Fazer Pedido
 
-!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20Fazer%20Pedido.png!
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20Make%20Order.png!
