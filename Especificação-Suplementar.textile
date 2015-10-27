@@ -9,6 +9,7 @@ h2. Histórico de Revisões
 |1.1|03/09/2015|Preenchimento do Documento|Átilla Galilo|
 |1.2|08/10/2015|Adição de descrição das especificações|Átilla Gallio|
 |1.4|08/10/2015|Formatação na WIKI|Jessica Suzuki|
+|1.5|26/10/2015|Formatação na WIKI|Allan Pereira|
 
 h2. 1. Introdução
 
@@ -60,7 +61,7 @@ h2. 4. Desempenho
 *4.1 O sistema deverá responder à uma transação de informações em, no máximo, 1 minuto.*
 O timeout da requisição http será setado para 1 minuto, mostrando assim uma página de erro se o tempo for ultrapassado.
 
-h2. 5. Desempenho
+h2. 5. Portabilidade
 
 *5.1 O sistema deverá ser compatível com os navegadores Mozilla Firefox e Google Chrome.*
 O sistema será testado nesses dois navegadores para que possa ser feito uma checagem para ver se o sistema está funcionando em ambos.
@@ -70,7 +71,7 @@ A responsividade do sistema será desenvolvida com o auxilio do bootstrap.
 
 h2. 6. Restrições de Design
 
-*6.1* O sistema deverá ser implementado em JSP.
+*6.1* O sistema deverá ser implementado em Java Web, JSP.
 *6.2* O frontend deverá utilizar bootstrap para sua composição.
 *6.3* O processo a ser seguido deverá ser o RUP ágil.
 
