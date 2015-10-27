@@ -9,6 +9,7 @@ h2. Histórico de Revisões
 |1.1|09/09/2015|Inserção do Diagrama|Guilherme da Luz|
 |1.2|01/10/2015|Diagrama do UC01|Jessica Suzuki, Allan Pereira|
 |1.3|08/10/2015|Diagrama do UC02|Guilherme da Luz|
+|1.4|24/10/2015|Diagrama do UC05|Allan Pereira|
 
 h2. Introdução
 
@@ -22,3 +23,7 @@ h3. Diagrama de Sequência UC01 - Manter Produto
 h3. Diagrama de Sequência UC02 - Manter Cadastro
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20CRUD%20User.png!
+
+h3. Diagrama de Sequência UC05 - Fazer Pedido
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20Fazer%20Pedido.png!
