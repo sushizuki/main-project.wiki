@@ -107,7 +107,6 @@ A bandeja contem 12 rolls e custa R$15,00
 *Kanimaki: Sushi de Kani (Carne de Caranguejo)
 Califórnia: Sushi de Kani, Manga e Pepino
 *Sushi de Camarão
-*Vegetariano: Sushi de Manga e Pepino
 *Sushi hot: Sushi de salmão empanado e frito
 
 *Uramaki*
@@ -117,7 +116,6 @@ A bandeja contem 12 rolls e custa R$15,00
 Uramaki Califórnia (Kani, Manga e Pepino)
 *Uramaki de Skin (Pele de Salmão Frita)
 *Uramaki de Camarão
-*Uramaki Vegetariano (Manga e Pepino)
 
 *Temaki*
 A unidade de temaki custa R$12,00
