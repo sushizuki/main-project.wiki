@@ -102,7 +102,7 @@ h3. 7.1. Cardápio Sushizuki
 _Itens com * podem adicionar Cream Cheese_
 
 *Sushi*
-A bandeja contem 12 rolls e custa R$15,00
+A bandeja contem 12 rolls e custa R$12,00
 *Shakemaki: Sushi de salmão
 *Kanimaki: Sushi de Kani (Carne de Caranguejo)
 Califórnia: Sushi de Kani, Manga e Pepino
@@ -110,7 +110,7 @@ Califórnia: Sushi de Kani, Manga e Pepino
 *Sushi hot: Sushi de salmão empanado e frito
 
 *Uramaki*
-A bandeja contem 12 rolls e custa R$15,00
+A bandeja contem 12 rolls e custa R$12,00
 *Uramaki de Salmão
 *Uramaki de Kani
 Uramaki Califórnia (Kani, Manga e Pepino)
