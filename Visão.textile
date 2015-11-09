@@ -56,7 +56,7 @@ h3. 3.3. Ambiente do Usuário
 h3. 3.4. Principais Necessidades dos Usuários ou Envolvidos
 
 |_.Necessidade|_.Prioridade|_.Preocupações|_.Solução Atual|_.Solução Proposta|
-|/2.Divulgação|/2.1|/2.Poucas encomendas|Faixas na rua|/2.Sistema web|
+|/2.Divulgação|/2.1|/2.Poucas encomendas|Faixas na rua e cartões|/2.Sistema web|
 |Divulgação por meio de redes sociais|
 |/2.Encomenda|/2.1|/2.Como controlar todas as encomendas|Encomendas feitas por ligações telefônicas|/2.Sistema web|
 |As encomendas são anotadas em um caderno|
