@@ -22,7 +22,7 @@ h3. 2.1. Descrição do Problema
 |_.O problema de| falta de divulgação da venda dos produtos|
 |_.afeta| o dono|
 |_.cujo impacto é| poucas vendas|
-|_.uma boa soluçando seria| um sistema web para divulgação e encomenda|
+|_.uma boa solução seria| um sistema web para divulgação e encomenda|
 
 h2. 3. Descrição dos Envolvidos e dos Usuários
 
