@@ -24,6 +24,14 @@ h3. Diagrama de Sequência UC02 - Manter Cadastro
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20CRUD%20User.png!
 
+h3. Diagrama de Sequência UC03 - Realizar login
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/loginSequenceDiagram.png(Diagrama de sequencia login)!
+
+h3. Diagrama de Sequência UC04 - Visualizar pedidos
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/orderSequenceDiagram.png!
+
 h3. Diagrama de Sequência UC05 - Fazer Pedido
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Sequence%20Diagram%20-%20Make%20Order.png!
