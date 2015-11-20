@@ -14,7 +14,7 @@ O sistema sushizuki é um projeto desenvolvido na disciplina Desenho de Software
 
 h3. 2. Diagrama de Classe do Domínio
 
-O diagrama de classe inicialmente planejado foi adaptado incluindo o padrão GoF **Strategy** nas classes: Receiving, Delivery e Collect. Além do padrão já identificado inicialmente no User, Cliente e Administrator. Segue abaixo o novo diagrama de classe
+O diagrama de classe inicialmente planejado foi adaptado incluindo o padrão GoF **Strategy** nas classes: Receiving, Delivery e Collect. Além do padrão já identificado inicialmente no User, Cliente e Administrator. Segue abaixo o novo diagrama de classe.
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes%20-%20Domain.png!
 
@@ -26,6 +26,10 @@ O diagrama das classes controladoras também foi definido, como pode ser visto n
 
 h3. 4. Arquitetura
 
-A arquitetura do projeto também foi afetada com a inserção do padrão GoF **Command**, utilizada para identificar o comando e redirecionar para a página adequada. O diagrama abaixo ilustra o padrão no CRUD de produto.
+A arquitetura do projeto também foi afetada com a inserção do padrão GoF **Command**, utilizada para identificar o comando e redirecionar para a página adequada. O diagrama abaixo representa a nova arquitetura do projeto.
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes%20-%20Controller.png!
+
+O diagrama a seguir mostra o CRUD de produto com o padrão GoF Command nas classes.
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes%20-%20Product%20Controller%20coomand.png!
