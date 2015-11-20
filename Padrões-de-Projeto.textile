@@ -29,6 +29,6 @@ A arquitetura do projeto também foi afetada com a inserção do padrão GoF **C
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes%20-%20Controller.png!
 
-O diagrama a seguir mostra o CRUD de produto com o padrão GoF Command nas classes. Também pode ser observado o padrão GRASP de **Invenção Pura** com a Factory.
+O diagrama a seguir mostra o CRUD de produto com o padrão GoF Command nas classes. Também pode ser observado o padrão GRASP de **Invenção Pura** com a Factory para persistência.
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Diagrama%20de%20Classes%20-%20Product%20Controller%20coomand.png!
