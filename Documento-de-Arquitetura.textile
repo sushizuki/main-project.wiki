@@ -16,7 +16,7 @@ h2. 2.	Introdução
 
 O sistema Sushizuki é um site com funcionalidades web app a ser desenvolvido em Java para Web (JSP). A construção do software deverá obedecer o padrão arquitetural MVC (Model, View, Controller) que propõe uma divisão em três camadas de papéis distintos.
 A arquitetura do sistema sofreu umas alterações ao recorrer do projeto, com a inserção de padrões de projeto que podem ser observados no link a seguir:
-"https://github.com/sushizuki/main-project/wiki/Padrões-de-Projeto":Padrões de Projeto
+"Padrões de Projeto":https://github.com/sushizuki/main-project/wiki/Padrões-de-Projeto
 
 h2. 3. Descrição da Arquitetura
 
