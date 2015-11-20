@@ -20,7 +20,7 @@ O diagrama de classe inicialmente planejado foi adaptado incluindo o padrão GoF
 
 h3. 3. Diagrama de Classes Controladoras
 
-O diagrama das classes controladoras também foi definido, como pode ser visto na figura abaixo. Outros padrões GRASP podem ser identificados, como o **Especialista**, onde cada classe desempenha os papéis específicos designados para ela, e a **Indireção**, na classe UtilController.
+O diagrama das classes controladoras também foi definido, como pode ser visto na figura abaixo. Outros padrões GRASP podem ser identificados, como o **Especialista**, onde cada classe desempenha os papéis específicos designados para ela, a **Indireção**, na classe UtilController e a **Invenção Pura** na classe Factory
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/Classes%20-%20Controller.png!
 
