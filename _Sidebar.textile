@@ -24,3 +24,4 @@
 # "Diagrama de Sequência":https://github.com/sushizuki/main-project/wiki/Diagramas-de-Sequência
 # "Contrato de Operações":https://github.com/sushizuki/main-project/wiki/Contrato-de-Operações
 # "Documento de Arquitetura":https://github.com/sushizuki/main-project/wiki/Documento-de-Arquitetura
+# "Padrões de Projeto":https://github.com/sushizuki/main-project/wiki/Padrões-de-Projeto"
