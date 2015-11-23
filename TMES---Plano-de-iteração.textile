@@ -107,7 +107,7 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Implementar UC03 - Realizar Login |
 |Implementar UC04 - Visualizar Pedidos |
  
- ***
+***
  
 |_\2. Iteração 6 - 02/11 a 15/11/2015 |
 |_\2. Semana 1 |
@@ -124,4 +124,4 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Implementar UC10 - Controlar Mensagem |
 |Implementar UC04 - Visualizar Pedidos |
  
- ***
+***
