@@ -125,3 +125,14 @@ O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordage
 |Implementar UC04 - Visualizar Pedidos |
  
 ***
+
+|_\2. Iteração 7 - 16/11 a 29/11/2015 |
+|_\2. Semana 1 |
+|_.Fase: |Todas |
+|_/2.Atividades: |Refinar artefatos e entregáveis para apresentação |
+|Criar apresentação |
+|_\2.MARCO: 23/11 Entrega Final |
+|_\2. Semana 2 |
+|_.Fase: |Implantação |
+|_/2.Atividades: |Hospedar o sistema online |
+|Mini-treinamento com o cliente |
