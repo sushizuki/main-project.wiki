@@ -1,11 +1,103 @@
+!https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
+
+h1. Plano de Iterações
+
+h2. Histórico de Revisões
+
+|_.Versão|_.Data|_.Descrição|_.Autor|
+|1.0|03/08/2015|Criação do documento|Jessica Suzuki|
+|1.1|04/09/2015|Introdução|Jessica Suzuki|
+|1.2|05/09/2015|Regras de Negócio|Jessica Suzuki|
+|1.3|01/10/2015|Alteração das iterações, adaptação dos casos de uso, correção do cronograma|Allan Pereira, Jessica Suzuki|
+|1.4|25/10/2015|Atualização Cronograma|Jessica Suzuki|
+
+h2. 1. Introdução
+
+h3. 1.1 Finalidade
+
+Este documento de plano de iteração tem como objetivo descrever as atividades em um tempo cronológico, ou seja, planejar o projeto em iterações.
+
+h3. 1.2 Escopo
+
+O projeto é realizado na disciplina de Desenho de Software da Faculdade do Gama (FGA - UnB) no segundo semestre de 2015. O plano de iterações é para o projeto que irá desenvolver o sistema “sushizuki”.
+
+h2. 2. Plano
+    
+O projeto seguirá a abordagem RUP ágil, ou seja, seguirá as fases da abordagem RUP com seus artefatos porém irá sempre ter um software executável para mostrar para o cliente como segue a abordagem ágil. Este software será sempre incrementado a cada ciclo agregando valor ao cliente. As sprints (iterações) serão de 2 semanas
+
+|_\2. Iteração 1 - 24/08 a 06/09/2015 |
+|_\2. Semana 1|
+|_. Fase: |Concepção|
+|_/5. Atividades: | Definir tema|
+|Fazer Documento de Visão|
+|Criar Glossário|
+|Elaborar Diagrama de Casos de Uso|
+|Especificar Casos de Uso|
+|_\2. Semana 2|
+|_. Fase: |Concepção|
+|_/2. Atividades: | Elaborar Especificação Suplementar|
+|Criar Documento de Regras de Negócio|
+|_. Fase: |Elaboração|
+|_. Atividades: | Definir Modelo de Domínio|
+
+***
+
+|_\2. Iteração 2 - 07/09 a 20/09/2015 |
+|_\2. Semana 1|
+|_. Fase: |Elaboração|
+|_/3. Atividades: |Criar Diagrama de Classes|
+|Criar Diagrama de Sequência|
+|Elaborar Contrato de Operações|
+|_. Fase: |Construção|
+|_. Atividades: | Construir Layout|
+|_\2. MARCO: 14/09 Entrega 1 |
+|_\2. Semana 2|
+|_. Fase: |Concepção|
+|_. Atividades: | Refinar todos os artefatos|
+|_. Fase: |Elaboração|
+|_/2. Atividades: | Criar Documento de Arquitetura|
+| Refinar artefatos|
+
+***
+
+|_\2. Iteração 3 - 21/09 a 04/10/2015 |
+|_\2. Semana 1|
+|_.Fase: |Concepção e Elaboração |
+|_/4.Atividades: |Corrigir artefatos solicitados |
+|Criar Modelo de Banco de Dados |
+|Definir diagrama de sequência do UC01 - Manter Produto (Fluxo principal) |
+|Definir diagrama de sequência do UC02 - Manter Cadastro  (Fluxo principal) |
+|_.Fase: |Construção |
+|_/2.Atividades: |Implementar UC01 - Manter Produto  |
+|Implementar UC02 - Manter Cadastro  |
+|_\2. Semana 2 |
+|_.Fase: |Construção |
+|_/3.Atividades: |Implementar UC01 - Manter Produto  |
+|Implementar UC02 - Manter Cadastro  |
+
+***
+
+|_\2. Iteração 4 - 05/10 a 18/10/2015 |
+|_\2. Semana 1 |
+|_.Fase: |Elaboração |
+|_/2.Atividades: |Refinar artefatos de acordo com a implementação. |
+|Definir diagrama de sequência do UC05 - Fazer Pedido (Fluxo principal) |
+|_.Fase: |Construção |
+|_.Atividades: |Refinar e finalizar UC01 e UC02|
+|_\2. MARCO: 09/10 Entrega 2 |
+|_\2. Semana 2 |
+|_.Fase: |Construção |
+|_/3.Atividades: |Implementar UC05 - Fazer Pedido e includes (UC06, UC07, UC08) |
+
+***
+
 |_\2. Iteração 5 - 19/10 a 01/11/2015 |
- |_\2. Semana 1 |
- |_.Fase: |Elaboração |
--|_/3.Atividades: |Refinar artefatos de acordo com a implementação. |
--|Definir diagrama de sequência do UC03 - Realizar Login (Fluxo principal) |
--|Definir diagrama de sequência do UC04 - Visualizar Pedidos (Fluxo principal) |
-+|_.Atividades: |Refinar artefatos de acordo com a implementação. |
- |_.Fase: |Construção |
+|_\2. Semana 1 |
+|_.Fase: |Elaboração |
+|_/3.Atividades: |Refinar artefatos de acordo com a implementação. |
+|Definir diagrama de sequência do UC03 - Realizar Login (Fluxo principal) |
+|Definir diagrama de sequência do UC04 - Visualizar Pedidos (Fluxo principal) |
+|_.Fase: |Construção |
  |_/2. Atividades: |Implementar UC05 - Fazer pedido e includes|
  |Aplicar padrões de projeto. |
  |_\2. MARCO: 26/10 Entrega 3 |
