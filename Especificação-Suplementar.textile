@@ -75,3 +75,4 @@ h2. 6. Restrições de Design
 *6.2* O frontend deverá utilizar bootstrap para sua composição.
 *6.3* O processo a ser seguido deverá ser o RUP ágil.
 
+h2. 7. TESTEEEESS
