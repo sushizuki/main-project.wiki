@@ -8,6 +8,7 @@
 ##1.3. Comentarios
 ##1.4. Statements (Declaracoes)
 ##1.5. Praticas de Programação
+##1.6. Praticas de Commit
 
 
 #2. Convencoes Java .java
