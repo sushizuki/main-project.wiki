@@ -7,7 +7,7 @@
 3. [Nomeação](#nomeacao)
 4. [Comentários](#comentarios)
 5. [Classes](#classes)
-6. [Exceções](#exceco
+6. [Exceções](#excecoes)
 7. [Strings](#strings)
 10. [Coleções](#colecoes)
 11. [Percent Literals](#percent-literals)
