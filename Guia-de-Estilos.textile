@@ -1,0 +1,83 @@
+!https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
+
+h1. Guia de Estilos
+
+Este documento descreve os padrões, convenções, práticas e técnicas de código para desenvolvimento do projeto Sushizuki. 
+
+Para qualquer item não coberto aqui deve ser consultado as seguintes fontes:
+* "Convenções de código Java":http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html
+* "Convenções Java Server Pages":http://www.oracle.com/technetwork/articles/javase/code-convention-138726.html
+* "Convenções Web por W3C":https//www.w3.org/standards/
+* "Convenções Web pela Mozilla Development Network":https://developer.mozilla.org/en-US/docs/Web_Standards
+
+h2. 1. Convenções Gerais e Obediência ao Padrão Arquitetural
+
+h3. 1.1. Nomenclatura de arquivos
+
+Todos os nomes de arquivos devem estar escrito em língua inglesa e serem preferencialmente substantivos. Tente manter nomes simples e descritivos, evite o uso de preposições e conjunções (como of, that, in), usualmente substantivos e verbos são suficientes para manter clareza e concisão.
+
+Caracteres de espaço, de pontuação (exceto ponto .), acentuação, caracteres especiais (como ç), e símbolos são proibidos em qualquer nome de arquivo. Somente são permitidos letras, números, hifens e underscores. A tabela abaixo complementa as regras de nomenclatura:
+
+|_.Tipo de arquivo|_.Extensão|_.Regra para nomenclatura|
+|Código fonte Java| .java|Seguir convenção java. A primeira letra de cada palavra deve ser maiúscula. Use palavras inteiras, evite siglas e abreviaturas (a menos que a abreviatura seja muito mais usada do que a forma longa, como em URL ou HTML).|
+|Código Java Server Page| .jsp|A primeira letra deve iniciar minúscula e cada palavra posterior deve iniciar com letra maiúscula. Use palavras inteiras, evite siglas e abreviaturas (a menos que a abreviatura seja muito mais usada do que a forma longa, como em URL ou HTML).|
+|Folha de estilo| .css|Utilizar somente letras minúsculas. Dividir cada palavra com uso de hifens. Versões devem ser omitidas no nome do arquivo, se necessário utilizar um comentário descritivo  da versão no início do arquivo. A expressão '.min' deve ser mantida caso existente no nome do arquivo, pois indica que aquele é uma versão 'minified' (minimizada para compressão do seu tamanho)|
+|Script Javascript| .js|Utilizar somente letras minúsculas. Utilizar hífen como divisor entre palavras. Versões devem ser explicitadas no nome do arquivo, posicionando-as ao final do arquivos fazendo uso de pontos. A expressão '.min' deve ser mantida caso existente no nome do arquivo, pois indica que aquele é uma versão 'minified' (minimizada para compressão do seu tamanho). Ex.: jquery-1.9.1.min.js|
+|Imagem| .png, .jpg, .gif|Preferencialmente usar imagens .png evitando as demais extensões. Utilizar somente caracteres minúsculos, priorizar concisão abreviando quando necessário, porém mantendo um nome significativo. Utilizar hífen como divisor entre palavras.|
+|Linguagem de marcação| .html, .xml|Utilizar mesma regra de arquivos .jsp, não utilizar a extensão .htm em hipótese alguma.|
+|Bibliotecas java| .jar|Utilizar mesma regra de arquivos .js (Javascript)|
+
+h3. 1.2. Organização de arquivos para representação das camadas de arquitetura
+
+!https://raw.githubusercontent.com/sushizuki/main-project/master/ImagesWIKI/dir.PNG!
+
+A imagem acima descreve a estrutura de diretórios do Sushizuki, construída de forma a facilitar e nortear a implementação do padrão de arquitetura de software MVC (_Model View Controller_). Obviamente uma camada na arquitetura de software não é representada somente por uma estrutura de diretórios bem definida, porém deve-se fazer refletir as diferentes camadas concentradas em diferentes diretórios de forma a manter consistência entre os arquivos.
+
+A camada _View_ está concentrada sob o diretório WebContent, as camadas _Model_ e _Controller_ sob o diretório **src**. _Controller_ especificamente contém um diretório de mesmo nome sob src.
+
+h4. 1.2.1. Java
+
+Todos os arquivos Java deverão estar sob o diretório **src** o qual contém 3 outros diretórios, ditos como pacotes, controller, dao e domain. Deve-se sob tal estrutura codificar as camadas _Model_ e _Controller_
+
+Todas as **Java Servlets**, basicamente implementando a camada Controller, são responsáveis pelo manejo inicial de formulários e redirecionamentos, além de também ser responsável por gerenciar as informações de sucesso, erro ou informações gerais resultadas de processamentos internos. Tais arquivos deverão estar estruturados sob o diretório **src > controller**.
+
+Bibliotecas devem estar sob o diretório **WebContent > WEB-INF > lib**
+
+h4. 1.2.2. JSP
+
+Os arquivos JSP, basicamente implementando a camada View, estarão sob o diretório **WebContent** e 
+**WebContent > adm**, este segundo contendo a parte privada, a qual somente o administrador tem acesso após login.
+
+h4. 1.2.3. CSS
+
+Os arquivos CSS estarão contidos em **WebContent > css**.
+
+h4. 1.2.4. JS
+
+Os arquivos Javascript (.js) estarão contidos em **WebContent > js**.
+
+h3. 1.3. Comentários
+
+h3. 1.4. Statements (Declarações)
+
+h3. 1.5. Práticas de Programação
+
+h3. 1.6. Práticas de Commit
+
+
+h2. 2. Convenções Java .java
+
+
+h2. 3. Convenções Java Server Pages .jsp
+
+h3. 3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP) 
+
+h3. 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)  
+
+
+h2. 4. Convenções Cascading Style Sheets .css
+
+"Falar aqui também do uso do bootstrap, especialmente aplicação de grid columns, para implementar o layout responsivo"
+
+
+h2. 5. Convenções Javascript .js
