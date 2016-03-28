@@ -86,9 +86,9 @@ h5. Comentários de Métodos e Construtores
 <pre>
     ...
     /**
-     * getAdministratorById to get an Administrator User with provided id
-     * @param id 
-     * @return administrator
+     * getAdministratorById to get an Administrator User with a provided id
+     * @param id an integer number representing the administrator id
+     * @return the administrator object
      *
      */
     private Administrator getAdministratorById(int id){
