@@ -58,6 +58,57 @@ Os arquivos Javascript (.js) estarão contidos em **WebContent > js**.
 
 h3. 1.3. Comentários
 
+h4. Comentários Java
+
+Deve-ser fazer uso de _Doc Comments_ para uso da ferramenta Javadoc para gerar futura documentação. Sendo assim, comentários precisam anteceder classes, interfaces, atributos, construtores e declarações de métodos. Deve ser constituído de duas partes: **descrição** e em seguida **tags**. Exemplo de tags são @param, @return, e @see.
+
+h5. Comentários de cabeçalho (Classes e Interfaces)
+
+Devem anteceder a declaração de pacote e classe e descrever sucintamente o propósito da mesma. Exemplo:
+
+<pre>
+  /**
+   * Client.java to define Client 
+   * Used for client users objects.
+   *
+   */
+
+    package domain;
+
+    public class Client extends User {
+    ...
+</pre>
+
+Não utilizar as tags @author e @version.
+
+h5. Comentários de Métodos e Construtores
+
+<pre>
+    ...
+    /**
+     * getAdministratorById to get an Administrator User with provided id
+     * @param id 
+     * @return administrator
+     *
+     */
+    private Administrator getAdministratorById(int id){
+        ...
+        return administrator;
+    }
+</pre>
+
+h5. Comentários de Atributos
+
+Não são obrigatórios e devem somente ser utilizados quando necessário maior esclarecimento a respeito do atributo.
+
+h4. Comentários HTML, XML
+
+h4. Comentários JSP, JSTL
+
+h4. Comentários CSS
+
+h4. Comentários Javascript
+
 h3. 1.4. Statements (Declarações)
 
 h3. 1.5. Práticas de Programação
