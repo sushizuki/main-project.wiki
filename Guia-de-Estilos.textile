@@ -58,11 +58,11 @@ Os arquivos Javascript (.js) estarão contidos em **WebContent > js**.
 
 h3. 1.3. Comentários
 
-h4. Comentários Java
+h4. 1.3.1 Comentários Java
 
 Deve-ser fazer uso de _Doc Comments_ para uso da ferramenta Javadoc para gerar futura documentação. Sendo assim, comentários precisam anteceder classes, interfaces, atributos, construtores e declarações de métodos. Deve ser constituído de duas partes: **descrição** e em seguida **tags**. Exemplo de tags são @param, @return, e @see.
 
-h5. Comentários de cabeçalho (Classes e Interfaces)
+h5. 1.3.1.1 Comentários de cabeçalho (Classes e Interfaces)
 
 Devem anteceder a declaração de pacote e classe e descrever sucintamente o propósito da mesma. Exemplo:
 
@@ -81,7 +81,9 @@ Devem anteceder a declaração de pacote e classe e descrever sucintamente o pro
 
 Não utilizar as tags @author e @version.
 
-h5. Comentários de Métodos e Construtores
+h5. 1.3.1.2 Comentários de Métodos e Construtores
+
+Devem anteceder a declaração do método ou construtor. A primeira linha deve conter o nome do método e uma breve descrição de sua funcionalidade. Caso o método contenha parâmetros, valor de retorno ou lance exceção deverão obrigatoriamente ser utilizadas a tags @param, @return, @throws respectivamente descrevendo os parâmetros, o valor de retorno e os tipos de exceções que podem ocorrer.
 
 <pre>
     ...
@@ -89,9 +91,11 @@ h5. Comentários de Métodos e Construtores
      * getAdministratorById to get an Administrator User with a provided id
      * @param id an integer number representing the administrator id
      * @return the administrator object
-     *
+     * @throws UserNotFoundException if the method can't find an administrator 
+     *                               with the provided id
      */
-    private Administrator getAdministratorById(int id){
+
+    private Administrator getAdministratorById(int id) throws UserNotFoundException{
         ...
         return administrator;
     }
