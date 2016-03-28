@@ -229,8 +229,11 @@ Ao codificar as classes e interfaces Java, as seguintes regras de formatação d
 
 Os métodos são separados por uma linha em branco
 
+
 h3. 1.5. Práticas de Programação
-h4. 1.5.1 Java 
+
+h4. 1.5.1 Java
+ 
 h5. 1.5.1.1 Permitindo acesso á Instâncias e Variáveis de Classes
 
 Não faça nenhuma instância ou variáveis de classes publicas sem um bom motivo.  
