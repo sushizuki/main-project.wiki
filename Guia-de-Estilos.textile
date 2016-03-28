@@ -111,9 +111,52 @@ h4. Comentários JSP, JSTL
 
 h4. Comentários CSS
 
+Agrupe seções por um comentário com o nome da seção. 
+Separe seções com nova linha. 
+Por exemplo : 
+
+<pre>
+    
+    /* Header */
+
+    #adw-header {}
+
+    /* Footer */
+
+   #adw-footer {}
+
+  /* Gallery */
+
+  .adw-gallery {}
+
+</pre>
 h4. Comentários Javascript
 
 h3. 1.4. Statements (Declarações)
+
+h4. 1.4.1 Java 
+
+- Faça uma declaração por linha, já que isso incentiva a comentar. 
+Em outras palavras: 
+
+<pre>
+int level; // indentation level
+int size;  // size of table
+</pre>
+
+is preferred over
+
+<pre>
+int level, size;
+</pre>
+
+- Não coloque diferentes tipos em uma mesma linha: 
+
+<pre>
+int level, size;
+</pre>
+
+
 
 h3. 1.5. Práticas de Programação
 
