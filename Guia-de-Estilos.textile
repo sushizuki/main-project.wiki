@@ -134,7 +134,9 @@ h4. Comentários Javascript
 
 h3. 1.4. Statements (Declarações)
 
-- Faça uma declaração por linha, já que isso incentiva a comentar. 
+h4. 1.4.1 Número por linha
+
+Faça uma declaração por linha, já que isso incentiva a comentar. 
 Em outras palavras: 
 
 <pre>
@@ -154,9 +156,11 @@ int level, size;
  int foo,  fooarray[]; //WRONG!
 </pre>
 
-- Sempre inicialize variáveis locais quando declaradas.
+h4. 1.4.2 Inicialização
+Sempre inicialize variáveis locais quando declaradas.
 
-- Coloque declarações apenas no início de blocos. Não espere para declarar variáveis apenas quando precisar utilizar pela primeira vez, já que isso pode confundir o programador. 
+h4. 1.4.3 Localização 
+Coloque declarações apenas no início de blocos. Não espere para declarar variáveis apenas quando precisar utilizar pela primeira vez, já que isso pode confundir o programador. 
 
 <prev>
   void myMethod() {
@@ -169,13 +173,16 @@ int level, size;
   }
 </prev>
 
-- A única exceção para regra acima são índices de for loops, que em Java podem ser declarados dentro do próprio for: 
+
+A única exceção para regra acima são índices de for loops, que em Java podem ser declarados dentro do próprio for: 
+
+
 <prev>
     for (int i = 0; i < maxLoops; i++) { ... }
 </prev>
 
 
-- Evite declarações locais que escondam declarações de níveis mais altos. Por exemplo, não declare o mesmo nome de variável dentro de um if: 
+Evite declarações locais que escondam declarações de níveis mais altos. Por exemplo, não declare o mesmo nome de variável dentro de um if: 
 
 <prev>
   int count;
@@ -189,13 +196,16 @@ int level, size;
   }
 </prev>
 
-- Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
-   Não há espaço entre um nome do método e o parêntese"(" para coemçar sua lista de parâmetros. 
+h4. 1.4.3 Declarações de Classes e Interfaces
 
-   Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
+Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
-   Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
+   1. Não há espaço entre um nome do método e o parêntese"(" para coemçar sua lista de parâmetros. 
+
+   2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
+
+   3. Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
 
 <pre>
     class Sample extends Object {
@@ -214,7 +224,8 @@ int level, size;
 
 </pre>
 
-- Os métodos são separados por uma linha em branco
+
+Os métodos são separados por uma linha em branco
 
 h3. 1.5. Práticas de Programação
 
