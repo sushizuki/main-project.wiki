@@ -160,7 +160,8 @@ h4. 1.4.2 Inicialização
 
 Sempre inicialize variáveis locais quando declaradas.
 
-h4. 1.4.3 Localização 
+h4. 1.4.3 Localização
+
 Coloque declarações apenas no início de blocos. Não espere para declarar variáveis apenas quando precisar utilizar pela primeira vez, já que isso pode confundir o programador. 
 
 <prev>
@@ -172,8 +173,6 @@ Coloque declarações apenas no início de blocos. Não espere para declarar var
              ...
         }
  }
-
-
 </prev>
 
 
