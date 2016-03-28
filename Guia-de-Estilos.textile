@@ -150,13 +150,14 @@ int size;  // size of table
 int level, size;
 </pre>
 
-- Não coloque diferentes tipos em uma mesma linha: 
+Não coloque diferentes tipos em uma mesma linha: 
 
 <pre>
  int foo,  fooarray[]; //WRONG!
 </pre>
 
 h4. 1.4.2 Inicialização
+
 Sempre inicialize variáveis locais quando declaradas.
 
 h4. 1.4.3 Localização 
@@ -164,13 +165,15 @@ Coloque declarações apenas no início de blocos. Não espere para declarar var
 
 <prev>
   void myMethod() {
-      int int1 = 0;         // beginning of method block
+        int int1 = 0;         // beginning of method block
 
-      if (condition) {
-         int int2 = 0;     // beginning of "if" block
-        ...
-      }
-  }
+        if (condition) {
+             int int2 = 0;     // beginning of "if" block
+             ...
+        }
+ }
+
+
 </prev>
 
 
@@ -201,7 +204,7 @@ h4. 1.4.3 Declarações de Classes e Interfaces
 
 Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
-   1. Não há espaço entre um nome do método e o parêntese"(" para coemçar sua lista de parâmetros. 
+   1. Não há espaço entre um nome do método e o parêntese"(" para começar sua lista de parâmetros. 
 
    2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
 
