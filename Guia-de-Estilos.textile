@@ -164,7 +164,7 @@ h4. 1.4.3 Localização
 
 Coloque declarações apenas no início de blocos. Não espere para declarar variáveis apenas quando precisar utilizar pela primeira vez, já que isso pode confundir o programador. 
 
-<prev>
+<pre>
   void myMethod() {
         int int1 = 0;         // beginning of method block
 
@@ -173,20 +173,20 @@ Coloque declarações apenas no início de blocos. Não espere para declarar var
              ...
         }
  }
-</prev>
+</pre>
 
 
 A única exceção para regra acima são índices de for loops, que em Java podem ser declarados dentro do próprio for: 
 
 
-<prev>
+<pre>
     for (int i = 0; i < maxLoops; i++) { ... }
-</prev>
+</pre>
 
 
 Evite declarações locais que escondam declarações de níveis mais altos. Por exemplo, não declare o mesmo nome de variável dentro de um if: 
 
-<prev>
+<pre>
   int count;
   ...
   myMethod() {
@@ -196,7 +196,7 @@ Evite declarações locais que escondam declarações de níveis mais altos. Por
      }
       ...
   }
-</prev>
+</pre>
 
 
 h4. 1.4.3 Declarações de Classes e Interfaces
