@@ -134,8 +134,6 @@ h4. Comentários Javascript
 
 h3. 1.4. Statements (Declarações)
 
-h4. 1.4.1 Java 
-
 - Faça uma declaração por linha, já que isso incentiva a comentar. 
 Em outras palavras: 
 
@@ -144,7 +142,7 @@ int level; // indentation level
 int size;  // size of table
 </pre>
 
-is preferred over
+é preferível a
 
 <pre>
 int level, size;
@@ -153,10 +151,70 @@ int level, size;
 - Não coloque diferentes tipos em uma mesma linha: 
 
 <pre>
-int level, size;
+ int foo,  fooarray[]; //WRONG!
 </pre>
 
+- Sempre inicialize variáveis locais quando declaradas.
 
+- Coloque declarações apenas no início de blocos. Não espere para declarar variáveis apenas quando precisar utilizar pela primeira vez, já que isso pode confundir o programador. 
+
+<prev>
+  void myMethod() {
+      int int1 = 0;         // beginning of method block
+
+      if (condition) {
+         int int2 = 0;     // beginning of "if" block
+        ...
+      }
+  }
+</prev>
+
+- A única exceção para regra acima são índices de for loops, que em Java podem ser declarados dentro do próprio for: 
+<prev>
+    for (int i = 0; i < maxLoops; i++) { ... }
+</prev>
+
+
+- Evite declarações locais que escondam declarações de níveis mais altos. Por exemplo, não declare o mesmo nome de variável dentro de um if: 
+
+<prev>
+  int count;
+  ...
+  myMethod() {
+     if (condition) {
+         int count = 0;     // AVOID!
+          ...
+     }
+      ...
+  }
+</prev>
+
+- Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
+
+   Não há espaço entre um nome do método e o parêntese"(" para coemçar sua lista de parâmetros. 
+
+   Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
+
+   Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
+
+<pre>
+    class Sample extends Object {
+    int ivar1;
+    int ivar2;
+
+    Sample(int i, int j) {
+        ivar1 = i;
+        ivar2 = j;
+    }
+
+    int emptyMethod() {}
+
+    ...
+}
+
+</pre>
+
+- Os métodos são separados por uma linha em branco
 
 h3. 1.5. Práticas de Programação
 
