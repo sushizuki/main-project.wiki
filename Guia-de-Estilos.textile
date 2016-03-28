@@ -247,6 +247,8 @@ Constantes numéricas não devem ser codificadas diretamente, com exceção de -
 
 h3. 1.6. Práticas de Commit
 
+Todos os commits devem ser escritos em inglês e com um comentário informando o que foi alterado.
+
 h2. 2. Convenções Java .java
 
 
