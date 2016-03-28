@@ -230,9 +230,19 @@ Ao codificar as classes e interfaces Java, as seguintes regras de formatação d
 Os métodos são separados por uma linha em branco
 
 h3. 1.5. Práticas de Programação
+h4. 1.5.1 Java 
+h5. 1.5.1.1 Permitindo acesso á Instâncias e Variáveis de Classes
+
+Não faça nenhuma instância ou variáveis de classes publicas sem um bom motivo.  
+
+Um exemplo do uso apropriado  de  variáveis públicas é o caso em que a classe é essencialmente uma estrutura de dados, sem comportamento. Em outras palavras, se você teria usado uma struct em vez de uma classe, então é apropriado fazer variáveis públicas.
+
+h5. 1.5.1.2 Constantes
+
+Constantes numéricas não devem ser codificadas diretamente, com exceção de -1, 0, e 1. Estes podem aparecer dentro em foor loops como valores de contagem.   
+
 
 h3. 1.6. Práticas de Commit
-
 
 h2. 2. Convenções Java .java
 
