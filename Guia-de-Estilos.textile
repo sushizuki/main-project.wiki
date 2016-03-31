@@ -95,7 +95,7 @@ Devem anteceder a declaração do método ou construtor. A primeira linha deve c
      *                               with the provided id
      */
 
-    private Administrator getAdministratorById(int id) throws UserNotFoundException{
+   private Administrator getAdministratorById(int id) throws UserNotFoundException{
         ...
         return administrator;
     }
@@ -169,14 +169,14 @@ Todas as declarações devam ser feitas no início dos blocos em que serão util
 <pre>
    void doGet(HttpServletRequest request, HttpServletResponse response){
 		
-		  RequestDispatcher view = null;                    // beginning of method block
-		  HttpSession session = request.getSession(true);
-	          String action = request.getParameter("action");
+     RequestDispatcher view = null; // beginning of method block
+     HttpSession session = request.getSession(true);
+     String action = request.getParameter("action");
 			
-        	  if(action == null || action.isEmpty()){
-        		  action = "getOrder";                     // beginning of "if" block
-                          ...
-        	  }
+       if(action == null || action.isEmpty()){
+         action = "getOrder"; // beginning of "if" block
+         ...
+       }
   }
 </pre>
 
