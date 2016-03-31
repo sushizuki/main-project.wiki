@@ -27,8 +27,7 @@ h1. Sumário
 **** 1.5.1.1. Permitindo acesso á Instâncias e Variáveis de Classes
 **** 1.5.1.2. Constantes
 **** 1.5.1.3. Atribuições de Variáveis
-**** 1.5.1.4. Parênteses
-**** 1.5.1.5. Valores de Retorno
+**** 1.5.1.4. Valores de Retorno
 ** 1.6. Práticas de Commit
 * 2. Convenções Java .java
 ** 2.1. Nomenclatura
@@ -289,21 +288,10 @@ h5. 1.5.1.3 Atribuições de Variáveis
 
 Evite atribuir o mesmo valor para várias variáveis em uma mesma instrução. Isso dificulta legibilidade do código.
 
-Não use o operador de atribuição em um lugar onde ele pode ser facilmente confundido com o operador de igualdade. Exemplo:
-
-h5. 1.5.1.4 Parênteses
-
-Deixe esclarecido entre parênteses expressões envolvendo operações mistas para evitar problemas de precedência de operador. Mesmo se a precedência do operador parece claro para você, pode não ser para os outros, você não deve presumir que outros programadores sabem precedência, assim como você faz.
-
-<pre>
-
-  if(action == null || action.isEmpty())       // AVOID!
-  if((action == null) || (action.isEmpty()))   // RIGHT
-
-</pre>
+Não use o operador de atribuição em um lugar onde ele pode ser facilmente confundido com o operador de igualdade.
 
 
-h5. 1.5.1.5 Valores de Retorno
+h5. 1.5.1.4 Valores de Retorno
 
 Toda função deve conter apenas um retorno no final do seu escopo.
 Não faça o exemplo a seguir:
