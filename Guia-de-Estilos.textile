@@ -1,5 +1,43 @@
 !https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
 
+h1. Sumário
+1. Convenções Gerais e Obediência ao Padrão Arquitetural
+  1.1. Nomenclatura de arquivos
+  1.2. Organização de arquivos para representação das camadas de arquitetura
+    1.2.1. Java
+    1.2.2. JSP
+    1.2.3. CSS
+    1.2.4. JS
+  1.3. Comentários
+    1.3.1. Comentários Java
+      1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)
+      1.3.1.2. Comentários de Métodos e Construtores
+      1.3.1.3. Comentários de Atributos
+    1.3.2. Comentários HTML, XML
+    1.3.3. Comentários JSP, JSTL
+    1.3.4. Comentários CSS
+    1.3.5. Comentários Javascript
+  1.4. Statements (Declarações)
+    1.4.1. Número por linha
+    1.4.2. Inicialização
+    1.4.3. Localização
+    1.4.4. Declarações de Classes e Interfaces
+  1.5. Práticas de Programação
+    1.5.1. Java
+      1.5.1.1. Permitindo acesso á Instâncias e Variáveis de Classes
+      1.5.1.2. Constantes
+      1.5.1.3. Atribuições de Variáveis
+      1.5.1.4. Parênteses
+      1.5.1.5. Valores de Retorno
+  1.6. Práticas de Commit
+2. Convenções Java .java
+  2.1. Nomenclatura
+3. Convenções Java Server Pages .jsp
+  3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP)
+  3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)
+4. Convenções Cascading Style Sheets .css
+5. Convenções Javascript .js
+
 h1. Guia de Estilos
 
 Este documento descreve os padrões, convenções, práticas e técnicas de código para desenvolvimento do projeto Sushizuki. 
@@ -101,15 +139,15 @@ Devem anteceder a declaração do método ou construtor. A primeira linha deve c
     }
 </pre>
 
-h5. Comentários de Atributos
+h5. 1.3.1.3. Comentários de Atributos
 
 Não são obrigatórios e devem somente ser utilizados quando necessário maior esclarecimento a respeito do atributo.
 
-h4. Comentários HTML, XML
+h4. 1.3.2. Comentários HTML, XML
 
-h4. Comentários JSP, JSTL
+h4. 1.3.3. Comentários JSP, JSTL
 
-h4. Comentários CSS
+h4. 1.3.4. Comentários CSS
 
 Agrupe seções por um comentário com o nome da seção. 
 Separe seções com nova linha. 
@@ -130,7 +168,7 @@ Por exemplo :
   .adw-gallery {}
 
 </pre>
-h4. Comentários Javascript
+h4. 1.3.5. Comentários Javascript
 
 h3. 1.4. Statements (Declarações)
 
@@ -189,7 +227,7 @@ A única exceção para regra acima são índices de for loops, que em Java pode
 </pre>
 
 
-h4. 1.4.3 Declarações de Classes e Interfaces
+h4. 1.4.4. Declarações de Classes e Interfaces
 
 Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
