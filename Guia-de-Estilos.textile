@@ -294,6 +294,27 @@ h2. 3. Convenções Java Server Pages .jsp
 
 h3. 3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP) 
 
+Sempre declarar o tipo do documento na primeira linha.
+<pre>
+<!DOCTYPE HTML>
+</pre>
+
+O nome dos elementos deve ser escrito com todas as letras minúsculas.
+<pre>
+<button>Confirmar Pedido</button>
+</pre>
+
+O HTML aceita não finalizar alguns elementos, mas nesse trabalho todos os elementos devem ser fechados (</>)).
+<pre>
+<a href="shopping-cart">
+  <b>
+    <span id="items-in-cart">
+      <c:out value="${order.items.size() }"></c:out>
+    </span> itens
+  </b>
+</a>
+</pre>
+
 h3. 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)  
 
 
