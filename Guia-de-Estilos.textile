@@ -36,6 +36,8 @@ h1. Sumário
 ** 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)
 * 4. Convenções Cascading Style Sheets .css
 * 5. Convenções Javascript .js
+**5.1 Nomenclatura
+**5.2 Formatação do Código
 
 h1. Guia de Estilos
 
@@ -391,3 +393,16 @@ Deve-se sempre fazer uso da estrutura de colunas do bootstrap, implementada atra
 
 
 h2. 5. Convenções Javascript .js
+
+h3. 5.1. Nomenclatura
+
+|Tipo|Descrição|Exemplo|
+|Funções|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|<pre>function setHookCallBack(){}</pre>|
+|Variáveis|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|var hookCallBack|
+|Constantes|O nome deve ser significativo.Todas as letras devem ser maiúsculas,caso haja mais de uma palavra, elas devem ser separadas por underline |<pre> CONST_VALUE</pre>|
+|Nomes de Arquivos|O nome deve sempre ser minúsculo para evitar confusões em plataformas case-sensitive, caso haja mais de uma palavra, elas devem ser separadas por um traço "-" |<pre> main-menu.js </pre>|
+
+
+h3. 5.1. Formatação de Código
+
+
