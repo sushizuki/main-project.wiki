@@ -7,7 +7,7 @@ Este documento descreve os padrões, convenções, práticas e técnicas de cód
 Para qualquer item não coberto aqui deve ser consultado as seguintes fontes:
 * "Convenções de código Java":http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html
 * "Convenções Java Server Pages":http://www.oracle.com/technetwork/articles/javase/code-convention-138726.html
-* "Convenções Web por W3C":https//www.w3.org/standards/
+* "Convenções Web por W3C":https://www.w3.org/standards/
 * "Convenções Web pela Mozilla Development Network":https://developer.mozilla.org/en-US/docs/Web_Standards
 
 h2. 1. Convenções Gerais e Obediência ao Padrão Arquitetural
