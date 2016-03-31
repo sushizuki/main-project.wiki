@@ -286,7 +286,9 @@ h2. 2. Convenções Java .java
 h3. 2.1. Nomenclatura
 
 |Tipo|Descrição|Exemplo|
-|Classe|A primeira letra da palavra deve ser maiúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte também deve ser maiúscula. Não utilizar underline.|<pre>Classe ProductController{}</pre>|
+|Classe|O nome deve ser significativo. A primeira letra da palavra deve ser maiúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte também deve ser maiúscula. Não utilizar underline e abreviações.|<pre>class ProductController{}</pre>|
+|Atributo|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|<pre>private User user;</pre>|
+|Método|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|<pre>	public HttpSession getSession(){}</pre>|
 
 h2. 3. Convenções Java Server Pages .jsp
 
