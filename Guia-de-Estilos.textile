@@ -136,8 +136,8 @@ h3. 1.4. Statements (Declarações)
 
 h4. 1.4.1 Número por linha
 
-Faça uma declaração por linha, já que isso incentiva a comentar. 
-Em outras palavras: 
+Faça uma declaração por linha, já que facilita quando for necessário comentar. 
+Como por exemplo: 
 
 <pre>
    private int id; // product code 
@@ -145,7 +145,7 @@ Em outras palavras:
    private String description; // description of the product
 </pre>
 
-é preferível a
+Não faça isso:
 
 <pre>
    private String name, description; // WRONG! 
@@ -153,11 +153,18 @@ Em outras palavras:
 
 h4. 1.4.2 Inicialização
 
-Sempre inicialize variáveis locais quando declaradas.
+Sempre inicialize variáveis quando declaradas.
+
+<pre>
+   private int id = 0; // product code 
+   private String name =  null; // name of the product
+   private String description = null; // description of the product
+   
+</pre>
 
 h4. 1.4.3 Localização
 
-Coloque declarações apenas no início de blocos. Não espere para declarar variáveis apenas quando precisar utilizar pela primeira vez, já que isso pode confundir o programador. 
+Todas as declarações devam ser feitas no início dos blocos em que serão utilizadas. 
 
 <pre>
    void doGet(HttpServletRequest request, HttpServletResponse response){
@@ -245,20 +252,28 @@ h5. 1.5.1.4 Parênteses
 
 h5. 1.5.1.5 Valores de Retorno
 
-Tente fazer a estrutura de seu programa parecer com: 
+Toda função deve conter apenas um retorno no final do seu escopo.
+Não faça o exemplo a seguir:
 
 <pre>
-  if (booleanExpression) {
-      return true;
-  } else {
-      return false;
+  public Command getCommand(String name) {
+    if (this.commands.containsKey(name)) {
+      return this.commands.get(name);
+    }
+    return null;
   }
 </pre>          
 
-em vez de ser escrito como: 
+O correto é: 
 
 <pre>
-  return booleanExpression;
+  public Command getCommand(String name) {
+    Command command = null;   
+    if (this.commands.containsKey(name)) {
+      command = this.commands.get(name);
+    }
+    return command;
+  }
 </pre>
          
 
