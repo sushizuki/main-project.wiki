@@ -146,6 +146,23 @@ Não são obrigatórios e devem somente ser utilizados quando necessário maior 
 
 h4. 1.3.2. Comentários HTML, XML
 
+A não ser que se esteja extremamente claro e visível seu início e fim, blocos de fechamento de @<div>@ devem ser seguidos na mesma linha de um comentário indicando qual @<div>@ está sendo fechada. Exemplo:
+
+<pre>
+    <div class="content">
+        ...
+    </div><!-- End content--!>
+</pre>
+
+Começo e fim de seções, div ou qualquer bloco lógico-semântico também devem ser descritas, com um comentário visível acima do bloco. Exemplo:
+
+<pre>
+    <!--Navigation bar--!>
+    <nav id="mainmenu" class="mainmenu">
+        ...
+    </nav><!--End navigation bar --!>
+</pre> 
+
 h4. 1.3.3. Comentários JSP, JSTL
 
 h4. 1.3.4. Comentários CSS
@@ -273,13 +290,13 @@ Constantes numéricas não devem ser codificadas diretamente, com exceção de -
 
 h5. 1.5.1.3 Atribuições de Variáveis
 
-Evite atribuir o mesmo valor para várias variáveis em uma mesma instrução. Isso torna o código difícil de ler.
+Evite atribuir o mesmo valor para várias variáveis em uma mesma instrução. Isso dificulta legibilidade do código.
 
 Não use o operador de atribuição em um lugar onde ele pode ser facilmente confundido com o operador de igualdade. Exemplo:
 
 h5. 1.5.1.4 Parênteses
 
-É geralmente uma boa ideia usar parênteses em expressões envolvendo operações mistas para evitar problemas de precedência de operador. Mesmo se a precedência do operador parece claro para você, pode não ser para os outros, você não deve presumir que outros programadores sabem precedência, assim como você faz.
+Deixe esclarecido entre parênteses expressões envolvendo operações mistas para evitar problemas de precedência de operador. Mesmo se a precedência do operador parece claro para você, pode não ser para os outros, você não deve presumir que outros programadores sabem precedência, assim como você faz.
 
 <pre>
 
@@ -318,7 +335,7 @@ O correto é:
 
 h3. 1.6. Práticas de Commit
 
-Todos os commits devem ser escritos em inglês e com um comentário informando o que foi alterado.
+Todos os commits devem ser escritos em inglês com um comentário sucinto informando o que foi alterado.
 
 h2. 2. Convenções Java .java
 
@@ -333,23 +350,25 @@ h2. 3. Convenções Java Server Pages .jsp
 
 h3. 3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP) 
 
-Sempre declarar o tipo do documento na primeira linha.
+Utilizar sempre a tag DOCTYPE (tipo do documento) na primeira linha.
 
 @<!DOCTYPE HTML>@
 
-O nome dos elementos deve ser escrito com todas as letras minúsculas.
+As tags devem ser escritas em letras minúsculas, com exceção da tag DOCTYPE, que por convenção geral utiliza-se maiúscula.
 
 @<button>Confirmar Pedido</button>@
 
-O HTML aceita não finalizar alguns elementos, mas nesse trabalho todos os elementos devem ser fechados (</>).
+Todas as tags devem ser fechadas (</>), inclusive meta tags e outras tags compostas somente de uma única combinação de <>.
 
 @<p>Informe a data e horário para coleta do seu pedido.</p>@
+
+@<meta charset="utf-8" />@
 
 Linhas em branco devem ser utilizadas apenas para separar blocos lógicos. 
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/blocosHTML.png!
 
-Tentar ao máximo abrir e fechar os elementos na mesma linha, caso não caiba em uma única linha na tela, é preciso quebrar em mais linhas e abrir o elemento na mesma linha em que se inicia e fechar o elemento na mesma linha que se encerra o elemento. Exceto quando há dentro do elemento, mais de um elemento.
+Tentar ao máximo abrir e fechar os elementos na mesma linha, caso não caiba em uma única linha na tela, é preciso quebrar em mais linhas e abrir o elemento na mesma linha em que se inicia e fechar o elemento na mesma linha que se encerra o elemento. Exceto quando há dentro do elemento, mais de um elemento. Fazer da legibilidade uma regra.
 
 * Elemento abrindo e fechando na mesma linha
 @<p>Telefone: 88485738</p>@
