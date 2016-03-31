@@ -304,7 +304,24 @@ O nome dos elementos deve ser escrito com todas as letras minúsculas.
 
 O HTML aceita não finalizar alguns elementos, mas nesse trabalho todos os elementos devem ser fechados (</>).
 
-<pre><p>Informe a data e horário para coleta do seu pedido.</p></pre>
+@<p>Informe a data e horário para coleta do seu pedido.</p>@
+
+Linhas em branco devem ser utilizadas apenas para separar blocos lógicos. 
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/blocosHTML.png!
+
+Tentar ao máximo abrir e fechar os elementos na mesma linha, caso não caiba em uma única linha na tela, é preciso quebrar em mais linhas e abrir o elemento na mesma linha em que se inicia e fechar o elemento na mesma linha que se encerra o elemento. Exceto quando há dentro do elemento, mais de um elemento.
+
+* Elemento abrindo e fechando na mesma linha
+@<p>Telefone: 88485738</p>@
+* Elemento em mais de uma linha
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/elementoGrande.png!
+
+* Elemento com mais de um elemento dentro
+
+!https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/muitosElemento.png!
+
 
 
 h3. 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)  
