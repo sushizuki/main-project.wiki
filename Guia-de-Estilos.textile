@@ -282,7 +282,9 @@ h3. 1.6. Práticas de Commit
 Todos os commits devem ser escritos em inglês e com um comentário informando o que foi alterado.
 
 h2. 2. Convenções Java .java
-
+h3. 2.1. Nomenclatura
+|Tipo|Descrição|Exemplo|
+|Classe|A primeira letra da palavra deve ser maiúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte também deve ser maiúscula. Não utilizar underline.|<pre>Classe ProductController{}</pre>|
 
 h2. 3. Convenções Java Server Pages .jsp
 
