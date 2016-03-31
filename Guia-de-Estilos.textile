@@ -304,12 +304,8 @@ O nome dos elementos deve ser escrito com todas as letras minúsculas.
 
 O HTML aceita não finalizar alguns elementos, mas nesse trabalho todos os elementos devem ser fechados (</>).
 
-@
-<p class="alert-warning" style="padding:10px;">
-  <i class="glyphicon glyphicon-alert icon-dark"></i> 
-  Somente dias de Sexta-feira, Sábado ou Domingo!
-</p>
-@
+<pre><p>Informe a data e horário para coleta do seu pedido.</p></pre>
+
 
 h3. 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)  
 
