@@ -380,14 +380,28 @@ Tentar ao máximo abrir e fechar os elementos na mesma linha, caso não caiba em
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/muitosElemento.png!
 
+Agrupar com um comentário a inserção dos arquivos Javascript ao final do documento antes da tag de fechamento de body @</body>@. Caso não esteja explícito a funcionalidade que o arquivo javascript inserido produz, utilizar um comentário para informação. Exemplo:
 
+<pre>
+    <!-- Javascripts -->
+    <script src="js/jquery-1.9.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.sequence-min.js"></script> <!-- Slider -->
+</pre>
 
 h3. 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)  
 
+Tag libs devem sempre ser declaradas no início do arquivo, após a tag de encoding do JSP:
+
+<pre>
+    <%@page contentType="text/html; charset=UTF-8" %>
+    <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
+<pre>
 
 h2. 4. Convenções Cascading Style Sheets .css
 
-"Falar aqui também do uso do bootstrap, especialmente aplicação de grid columns, para implementar o layout responsivo"
+Deve-se sempre fazer uso da estrutura de colunas do bootstrap, implementada através das classes "col-md-_colunas_", "col-sm-_colunas_", "col-xs-_colunas_" em divs, em que _colunas_ é um inteiro entre 1 e 12 representando quantas colunas serão utilizadas em uma tela desktop convencional (md), tablet (sm), celular (xs), respectivamente. Ver: "http://getbootstrap.com/css/#grid-options":Bootstrap CSS Grids
+
 
 
 h2. 5. Convenções Javascript .js
