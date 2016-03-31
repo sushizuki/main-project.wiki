@@ -302,15 +302,13 @@ O nome dos elementos deve ser escrito com todas as letras minúsculas.
 
 @<button>Confirmar Pedido</button>@
 
-O HTML aceita não finalizar alguns elementos, mas nesse trabalho todos os elementos devem ser fechados (</>)).
+O HTML aceita não finalizar alguns elementos, mas nesse trabalho todos os elementos devem ser fechados (</>).
 
 @
-<a href="shopping-cart">
-  <b>
-    <span id="items-in-cart">
-    </span> itens
-  </b>
-</a>
+<p class="alert-warning" style="padding:10px;">
+  <i class="glyphicon glyphicon-alert icon-dark"></i> 
+  Somente dias de Sexta-feira, Sábado ou Domingo!
+</p>
 @
 
 h3. 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)  
