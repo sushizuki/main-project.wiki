@@ -2,7 +2,7 @@
 
 h1. Sumário
  
-* "1. Convenções Gerais":#1-conven%C3%A7%C3%B5es-gerais-e-obedi%C3%AAncia-ao-padr%C3%A3o-arquitetural
+* "1. Convenções Gerais":#1-convenções-gerais
 ** "1.1. Nomenclatura de arquivos":#11-nomenclatura-de-arquivos
 ** "1.2. Organização de arquivos e obediência ao padrão arquitetural":#12-organiza%C3%A7%C3%A3o-de-arquivos-para-representa%C3%A7%C3%A3o-das-camadas-de-arquitetura
 *** "1.2.1. Java":#121-java
