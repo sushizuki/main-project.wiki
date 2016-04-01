@@ -4,40 +4,40 @@ h1. Sumário
  
 * "1. Convenções Gerais":#1-convenções-gerais
 ** "1.1. Nomenclatura de arquivos":#11-nomenclatura-de-arquivos
-** "1.2. Organização de arquivos e obediência ao padrão arquitetural":#12-organiza%C3%A7%C3%A3o-de-arquivos-para-representa%C3%A7%C3%A3o-das-camadas-de-arquitetura
+** "1.2. Organização de arquivos e obediência ao padrão arquitetural":#12-organização-de-arquivos-para-representação-das-camadas-de-arquitetura
 *** "1.2.1. Java":#121-java
 *** "1.2.2. JSP":#122-jsp
 *** "1.2.3. CSS":#123-css
 *** "1.2.4. JS":#124-js
-** "1.3. Comentários":#13-coment%C3%A1rios
-*** "1.3.1. Comentários Java":#131-coment%C3%A1rios-java
-**** "1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)":#1311-coment%C3%A1rios-de-cabe%C3%A7alho-classes-e-interfaces
-**** "1.3.1.2. Comentários de Métodos e Construtores":#1312-coment%C3%A1rios-de-m%C3%A9todos-e-construtores
-**** "1.3.1.3. Comentários de Atributos":#1313-coment%C3%A1rios-de-atributos
-*** "1.3.2. Comentários HTML, XML":#132-coment%C3%A1rios-html-xml
-*** "1.3.3. Comentários CSS":#133-coment%C3%A1rios-css
-*** "1.3.4. Comentários Javascript":#134-coment%C3%A1rios-javascript
-** "1.4. Statements (Declarações)":#14-statements-declara%C3%A7%C3%B5es
-*** "1.4.1. Número por linha":#141-n%C3%BAmero-por-linha
-*** "1.4.2. Inicialização":#142-inicializa%C3%A7%C3%A3o
-*** "1.4.3. Localização":#143-localiza%C3%A7%C3%A3o
-*** "1.4.4. Declarações de Classes e Interfaces":
-** "1.5. Práticas de Programação":
-*** "1.5.1. Java":
-**** "1.5.1.1. Permitindo acesso á Instâncias e Variáveis de Classes":
-**** "1.5.1.2. Constantes":
-**** "1.5.1.3. Atribuições de Variáveis":
-**** "1.5.1.4. Valores de Retorno":
-** "1.6. Práticas de Commit":
-* "2. Convenções Java .java":
-** "2.1. Nomenclatura":
-* "3. Convenções Java Server Pages .jsp":
-** 3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP)
-** 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)
-* 4. Convenções Cascading Style Sheets .css
-* 5. Convenções Javascript .js
-** 5.1. Nomenclatura
-** 5.2. Formatação do Código
+** "1.3. Comentários":#13-comentários
+*** "1.3.1. Comentários Java":#131-comentários-java
+**** "1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)":#1311-comentários-de-cabeçalho-classes-e-interfaces
+**** "1.3.1.2. Comentários de Métodos e Construtores":#1312-comentários-de-métodos-e-construtores
+**** "1.3.1.3. Comentários de Atributos":#1313-comentários-de-atributos
+*** "1.3.2. Comentários HTML, XML":#132-comentários-html-xml
+*** "1.3.3. Comentários CSS":#133-comentários-css
+*** "1.3.4. Comentários Javascript":#134-comentários-javascript
+** "1.4. Statements (Declarações)":#14-statements-declarações
+*** "1.4.1. Número por linha":#141-número-por-linha
+*** "1.4.2. Inicialização":#142-inicialização
+*** "1.4.3. Localização":#143-localização
+*** "1.4.4. Declarações de Classes e Interfaces":#144-declarações-de-classes-e-interfaces
+** "1.5. Práticas de Programação":#15-práticas-de-programação
+*** "1.5.1. Java":#151-java
+**** "1.5.1.1. Permitindo acesso a Instâncias e Variáveis de Classes":#1511-permitindo-acesso-a-instâncias-e-variáveis-de-classes
+**** "1.5.1.2. Constantes":#1512-constantes
+**** "1.5.1.3. Atribuições de Variáveis":#1513-atribuição-de-variáveis
+**** "1.5.1.4. Valores de Retorno":#1514-valores-de-retorno
+** "1.6. Práticas de Commit":#16-práticas-de-commit
+* "2. Convenções Java .java":#2-convções-java-java
+** "2.1. Nomenclatura":#21-nomenclatura
+* "3. Convenções Java Server Pages .jsp":#3-convenções-java-server-pages-jsp
+** "3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP)":#31-convenções-hypertext-markup-language-html-inerentes-a-jsp
+** "3.2 Convenções Java Server Pages Standard Tag Library (JSTL)":#32-convenções-java-server-pages-standard-tag-library-jstl 
+* "4. Convenções Cascading Style Sheets .css":#4-convenções-cascading-style-sheets-css
+* "5. Convenções Javascript .js":#5-convenções-javascript-js
+** "5.1. Nomenclatura":#51-nomenclatura
+** "5.2. Formatação do Código":#52-formatação-do-código
 
 h1. Guia de Estilos
 
@@ -186,7 +186,7 @@ Por exemplo :
 </pre>
 h4. 1.3.4. Comentários Javascript
 
-h3. 1.4. Statements (Declarações)
+h3. 1.4. _Statements_ (Declarações)
 
 h4. 1.4.1. Número por linha
 
@@ -276,7 +276,7 @@ h3. 1.5. Práticas de Programação
 
 h4. 1.5.1. Java
  
-h5. 1.5.1.1. Permitindo acesso á Instâncias e Variáveis de Classes
+h5. 1.5.1.1. Permitindo acesso a instâncias e variáveis de classes
 
 Não faça nenhuma instância ou variáveis de classes publicas sem um bom motivo.  
 
@@ -286,14 +286,14 @@ h5. 1.5.1.2. Constantes
 
 Constantes numéricas não devem ser codificadas diretamente, com exceção de -1, 0, e 1. Estes podem aparecer dentro em foor loops como valores de contagem.   
 
-h5. 1.5.1.3. Atribuições de Variáveis
+h5. 1.5.1.3. Atribuições de variáveis
 
 Evite atribuir o mesmo valor para várias variáveis em uma mesma instrução. Isso dificulta legibilidade do código.
 
 Não use o operador de atribuição em um lugar onde ele pode ser facilmente confundido com o operador de igualdade.
 
 
-h5. 1.5.1.4. Valores de Retorno
+h5. 1.5.1.4. Valores de retorno
 
 Toda função deve conter apenas um retorno no final do seu escopo.
 Não faça o exemplo a seguir:
@@ -320,7 +320,7 @@ O correto é:
 </pre>
          
 
-h3. 1.6. Práticas de Commit
+h3. 1.6. Práticas de _commit_
 
 Todos os commits devem ser escritos em inglês com um comentário sucinto informando o que foi alterado.
 
@@ -333,9 +333,9 @@ h3. 2.1. Nomenclatura
 |Atributo|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|@private User user;@|
 |Método|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|<pre>public HttpSession getSession(){}</pre>|
 
-h2. 3. Convenções Java Server Pages .jsp
+h2. 3. Convenções _Java Server Pages_ .jsp
 
-h3. 3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP) 
+h3. 3.1. Convenções _Hypertext Markup Language HTML_ (inerentes a JSP) 
 
 Utilizar sempre a tag DOCTYPE (tipo do documento) na primeira linha.
 
@@ -376,7 +376,7 @@ Agrupar com um comentário a inserção dos arquivos Javascript ao final do docu
     <script src="js/jquery.sequence-min.js"></script> <!-- Slider -->
 </pre>
 
-h3. 3.2. Convenções JavaServer Pages Standard Tag Library (JSTL)  
+h3. 3.2. Convenções _Java Server Pages Standard Tag Library_ (JSTL)  
 
 Tag libs devem sempre ser declaradas no início do arquivo, após a tag de encoding do JSP:
 
@@ -385,7 +385,7 @@ Tag libs devem sempre ser declaradas no início do arquivo, após a tag de encod
     <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
 </pre>
 
-h2. 4. Convenções Cascading Style Sheets .css
+h2. 4. Convenções _Cascading Style Sheets_ .css
 
 Deve-se sempre fazer uso da estrutura de colunas do bootstrap, implementada através das classes "col-md-_colunas_", "col-sm-_colunas_", "col-xs-_colunas_" em divs, em que _colunas_ é um inteiro entre 1 e 12 representando quantas colunas serão utilizadas em uma tela desktop convencional (md), tablet (sm), celular (xs), respectivamente. Ver: "http://getbootstrap.com/css/#grid-options":Bootstrap CSS Grids
 
