@@ -4,7 +4,7 @@ h1. Sumário
  
 * "1. Convenções Gerais":#1-conven%C3%A7%C3%B5es-gerais-e-obedi%C3%AAncia-ao-padr%C3%A3o-arquitetural
 ** "1.1. Nomenclatura de arquivos":#11-nomenclatura-de-arquivos
-** "1.2. Organização de arquivos e obediência ao padrão Arquitetural":#12-organiza%C3%A7%C3%A3o-de-arquivos-para-representa%C3%A7%C3%A3o-das-camadas-de-arquitetura
+** "1.2. Organização de arquivos e obediência ao padrão arquitetural":#12-organiza%C3%A7%C3%A3o-de-arquivos-para-representa%C3%A7%C3%A3o-das-camadas-de-arquitetura
 *** "1.2.1. Java":#121-java
 *** "1.2.2. JSP":#122-jsp
 *** "1.2.3. CSS":#123-css
@@ -49,7 +49,7 @@ Para qualquer item não coberto aqui deve ser consultado as seguintes fontes:
 * "Convenções Web por W3C":https://www.w3.org/standards/
 * "Convenções Web pela Mozilla Development Network":https://developer.mozilla.org/en-US/docs/Web_Standards
 
-h2. 1. Convenções Gerais e Obediência ao Padrão Arquitetural
+h2. 1. Convenções Gerais
 
 h3. 1.1. Nomenclatura de arquivos
 
@@ -66,7 +66,7 @@ Caracteres de espaço, de pontuação (exceto ponto .), acentuação, caracteres
 |Linguagem de marcação| .html, .xml|Utilizar mesma regra de arquivos .jsp, não utilizar a extensão .htm em hipótese alguma.|
 |Bibliotecas java| .jar|Utilizar mesma regra de arquivos .js (Javascript)|
 
-h3. 1.2. Organização de arquivos para representação das camadas de arquitetura
+h3. 1.2. Organização de arquivos e obediência ao padrão arquitetural
 
 !https://raw.githubusercontent.com/sushizuki/main-project/master/ImagesWIKI/dir.PNG!
 
