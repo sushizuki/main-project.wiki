@@ -2,36 +2,36 @@
 
 h1. Sumário
  
-* 1. Convenções Gerais e Obediência ao Padrão Arquitetural
-** 1.1. Nomenclatura de arquivos
-** 1.2. Organização de arquivos para representação das camadas de arquitetura
-*** 1.2.1. Java
-*** 1.2.2. JSP
-*** 1.2.3. CSS
-*** 1.2.4. JS
-** 1.3. Comentários
-*** 1.3.1. Comentários Java
-**** 1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)
-**** 1.3.1.2. Comentários de Métodos e Construtores
-**** 1.3.1.3. Comentários de Atributos
-*** 1.3.2. Comentários HTML, XML
-*** 1.3.3. Comentários CSS
-*** 1.3.4. Comentários Javascript
-** 1.4. Statements (Declarações)
-*** 1.4.1. Número por linha
-*** 1.4.2. Inicialização
-*** 1.4.3. Localização
-*** 1.4.4. Declarações de Classes e Interfaces
-** 1.5. Práticas de Programação
-*** 1.5.1. Java
-**** 1.5.1.1. Permitindo acesso á Instâncias e Variáveis de Classes
-**** 1.5.1.2. Constantes
-**** 1.5.1.3. Atribuições de Variáveis
-**** 1.5.1.4. Valores de Retorno
-** 1.6. Práticas de Commit
-* 2. Convenções Java .java
-** 2.1. Nomenclatura
-* 3. Convenções Java Server Pages .jsp
+* "1. Convenções Gerais":#1-conven%C3%A7%C3%B5es-gerais-e-obedi%C3%AAncia-ao-padr%C3%A3o-arquitetural
+** "1.1. Nomenclatura de arquivos":#11-nomenclatura-de-arquivos
+** "1.2. Organização de arquivos e obediência ao padrão Arquitetural":#12-organiza%C3%A7%C3%A3o-de-arquivos-para-representa%C3%A7%C3%A3o-das-camadas-de-arquitetura
+*** "1.2.1. Java":#121-java
+*** "1.2.2. JSP":#122-jsp
+*** "1.2.3. CSS":#123-css
+*** "1.2.4. JS":#124-js
+** "1.3. Comentários":#13-coment%C3%A1rios
+*** "1.3.1. Comentários Java":#131-coment%C3%A1rios-java
+**** "1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)":#1311-coment%C3%A1rios-de-cabe%C3%A7alho-classes-e-interfaces
+**** "1.3.1.2. Comentários de Métodos e Construtores":#1312-coment%C3%A1rios-de-m%C3%A9todos-e-construtores
+**** "1.3.1.3. Comentários de Atributos":#1313-coment%C3%A1rios-de-atributos
+*** "1.3.2. Comentários HTML, XML":#132-coment%C3%A1rios-html-xml
+*** "1.3.3. Comentários CSS":#133-coment%C3%A1rios-css
+*** "1.3.4. Comentários Javascript":#134-coment%C3%A1rios-javascript
+** "1.4. Statements (Declarações)":#14-statements-declara%C3%A7%C3%B5es
+*** "1.4.1. Número por linha":#141-n%C3%BAmero-por-linha
+*** "1.4.2. Inicialização":#142-inicializa%C3%A7%C3%A3o
+*** "1.4.3. Localização":#143-localiza%C3%A7%C3%A3o
+*** "1.4.4. Declarações de Classes e Interfaces":
+** "1.5. Práticas de Programação":
+*** "1.5.1. Java":
+**** "1.5.1.1. Permitindo acesso á Instâncias e Variáveis de Classes":
+**** "1.5.1.2. Constantes":
+**** "1.5.1.3. Atribuições de Variáveis":
+**** "1.5.1.4. Valores de Retorno":
+** "1.6. Práticas de Commit":
+* "2. Convenções Java .java":
+** "2.1. Nomenclatura":
+* "3. Convenções Java Server Pages .jsp":
 ** 3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP)
 ** 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)
 * 4. Convenções Cascading Style Sheets .css
@@ -416,4 +416,3 @@ h3. 5.1. Formatação de Código
 - Parênteses: Devem ser usados com moderação e apenas quando requerido pela sintaxe e semântica, e nunca use parênteses para operadores unários, como delete, typeof e void. 
 
 - Strings: Para consistência use aspas simples (') em vez de aspas duplas (").
-
