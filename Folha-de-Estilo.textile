@@ -403,7 +403,7 @@ h3. 5.1. Nomenclatura
 |Nomes de Arquivos|O nome deve sempre ser minúsculo para evitar confusões em plataformas case-sensitive, caso haja mais de uma palavra, elas devem ser separadas por um hífen "-" |<pre> main-menu.js </pre>|
 
 
-h3. 5.1. Formatação de Código
+h3. 5.2. Formatação de Código
 
 - Chaves: Sempre abra chaves "{" na mesma linha que o comando de declaração da classe ou função. Faça como o exemplo: 
 
