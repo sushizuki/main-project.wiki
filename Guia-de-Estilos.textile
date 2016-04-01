@@ -97,11 +97,11 @@ Os arquivos Javascript (.js) estarão contidos em **WebContent > js**.
 
 h3. 1.3. Comentários
 
-h4. 1.3.1 Comentários Java
+h4. 1.3.1. Comentários Java
 
 Deve-ser fazer uso de _Doc Comments_ para uso da ferramenta Javadoc para gerar futura documentação. Sendo assim, comentários precisam anteceder classes, interfaces, atributos, construtores e declarações de métodos. Deve ser constituído de duas partes: **descrição** e em seguida **tags**. Exemplo de tags são @param, @return, e @see.
 
-h5. 1.3.1.1 Comentários de cabeçalho (Classes e Interfaces)
+h5. 1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)
 
 Devem anteceder a declaração de pacote e classe e descrever sucintamente o propósito da mesma. Exemplo:
 
@@ -120,7 +120,7 @@ Devem anteceder a declaração de pacote e classe e descrever sucintamente o pro
 
 Não utilizar as tags @author e @version.
 
-h5. 1.3.1.2 Comentários de Métodos e Construtores
+h5. 1.3.1.2. Comentários de Métodos e Construtores
 
 Devem anteceder a declaração do método ou construtor. A primeira linha deve conter o nome do método e uma breve descrição de sua funcionalidade. Caso o método contenha parâmetros, valor de retorno ou lance exceção deverão obrigatoriamente ser utilizadas a tags @param, @return, @throws respectivamente descrevendo os parâmetros, o valor de retorno e os tipos de exceções que podem ocorrer.
 
@@ -188,7 +188,7 @@ h4. 1.3.4. Comentários Javascript
 
 h3. 1.4. Statements (Declarações)
 
-h4. 1.4.1 Número por linha
+h4. 1.4.1. Número por linha
 
 Faça uma declaração por linha para facilitar quando for necessário comentar. 
 Como por exemplo: 
@@ -205,7 +205,7 @@ Não faça isso:
    private String name, description; // WRONG! 
 </pre>
 
-h4. 1.4.2 Inicialização
+h4. 1.4.2. Inicialização
 
 Sempre inicialize variáveis quando declaradas.
 
@@ -216,7 +216,7 @@ Sempre inicialize variáveis quando declaradas.
    
 </pre>
 
-h4. 1.4.3 Localização
+h4. 1.4.3. Localização
 
 Todas as declarações devam ser feitas no início dos blocos em que serão utilizadas. 
 
@@ -274,26 +274,26 @@ Os métodos são separados por uma linha em branco
 
 h3. 1.5. Práticas de Programação
 
-h4. 1.5.1 Java
+h4. 1.5.1. Java
  
-h5. 1.5.1.1 Permitindo acesso á Instâncias e Variáveis de Classes
+h5. 1.5.1.1. Permitindo acesso á Instâncias e Variáveis de Classes
 
 Não faça nenhuma instância ou variáveis de classes publicas sem um bom motivo.  
 
 Um exemplo do uso apropriado  de  variáveis públicas é o caso em que a classe é essencialmente uma estrutura de dados, sem comportamento. Em outras palavras, se você teria usado uma struct em vez de uma classe, então é apropriado fazer variáveis públicas.
 
-h5. 1.5.1.2 Constantes
+h5. 1.5.1.2. Constantes
 
 Constantes numéricas não devem ser codificadas diretamente, com exceção de -1, 0, e 1. Estes podem aparecer dentro em foor loops como valores de contagem.   
 
-h5. 1.5.1.3 Atribuições de Variáveis
+h5. 1.5.1.3. Atribuições de Variáveis
 
 Evite atribuir o mesmo valor para várias variáveis em uma mesma instrução. Isso dificulta legibilidade do código.
 
 Não use o operador de atribuição em um lugar onde ele pode ser facilmente confundido com o operador de igualdade.
 
 
-h5. 1.5.1.4 Valores de Retorno
+h5. 1.5.1.4. Valores de Retorno
 
 Toda função deve conter apenas um retorno no final do seu escopo.
 Não faça o exemplo a seguir:
@@ -376,7 +376,7 @@ Agrupar com um comentário a inserção dos arquivos Javascript ao final do docu
     <script src="js/jquery.sequence-min.js"></script> <!-- Slider -->
 </pre>
 
-h3. 3.2 Convenções JavaServer Pages Standard Tag Library (JSTL)  
+h3. 3.2. Convenções JavaServer Pages Standard Tag Library (JSTL)  
 
 Tag libs devem sempre ser declaradas no início do arquivo, após a tag de encoding do JSP:
 
