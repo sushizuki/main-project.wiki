@@ -4,7 +4,7 @@ h1. Sumário
  
 * "1. Convenções Gerais":#1-convenções-gerais
 ** "1.1. Nomenclatura de arquivos":#11-nomenclatura-de-arquivos
-** "1.2. Organização de arquivos e obediência ao padrão arquitetural":#12-organização-de-arquivos-para-representação-das-camadas-de-arquitetura
+** "1.2. Organização de arquivos e obediência ao padrão arquitetural":#12-organização-de-arquivos-e-obediência-ao-padrão-arquitetural
 *** "1.2.1. Java":#121-java
 *** "1.2.2. JSP":#122-jsp
 *** "1.2.3. CSS":#123-css
@@ -26,10 +26,10 @@ h1. Sumário
 *** "1.5.1. Java":#151-java
 **** "1.5.1.1. Permitindo acesso a Instâncias e Variáveis de Classes":#1511-permitindo-acesso-a-instâncias-e-variáveis-de-classes
 **** "1.5.1.2. Constantes":#1512-constantes
-**** "1.5.1.3. Atribuições de Variáveis":#1513-atribuição-de-variáveis
+**** "1.5.1.3. Atribuições de Variáveis":#1513-atribuições-de-variáveis
 **** "1.5.1.4. Valores de Retorno":#1514-valores-de-retorno
 ** "1.6. Práticas de Commit":#16-práticas-de-commit
-* "2. Convenções Java .java":#2-convções-java-java
+* "2. Convenções Java .java":#2-convenções-java-java
 ** "2.1. Nomenclatura":#21-nomenclatura
 * "3. Convenções Java Server Pages .jsp":#3-convenções-java-server-pages-jsp
 ** "3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP)":#31-convenções-hypertext-markup-language-html-inerentes-a-jsp
@@ -37,7 +37,7 @@ h1. Sumário
 * "4. Convenções Cascading Style Sheets .css":#4-convenções-cascading-style-sheets-css
 * "5. Convenções Javascript .js":#5-convenções-javascript-js
 ** "5.1. Nomenclatura":#51-nomenclatura
-** "5.2. Formatação do Código":#52-formatação-do-código
+** "5.2. Formatação de Código":#52-formatação-de-código
 
 h1. Guia de Estilos
 
