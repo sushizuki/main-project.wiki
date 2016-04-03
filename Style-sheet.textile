@@ -1,19 +1,20 @@
 !https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
 
 h1. Summary
- 
-* "1. Convenções Gerais":#1-convenções-gerais
-** "1.1. Nomenclatura de arquivos":#11-nomenclatura-de-arquivos
-** "1.2. Localização de arquivos e obediência ao padrão arquitetural":#12-localização-de-arquivos-e-obediência-ao-padrão-arquitetural
-*** "1.2.1. Localização de arquivos Java":#121-localização-de-arquivos-java
-*** "1.2.2. Localização de arquivos JSP":#122-localização-de-arquivos-jsp
-*** "1.2.3. Localização de arquivos CSS":#123-localização-de-arquivos-css
-*** "1.2.4. Localização de arquivos JS":#124-localização-de-arquivos-js
-** "1.3. Indentação":#13-indentação
-** "1.4. Comentários":#14-comentários
-*** "1.4.1. Comentários Java":#141-comentários-java
-**** "1.4.1.1. Comentários de cabeçalho (Classes e Interfaces)":#1411-comentários-de-cabeçalho-classes-e-interfaces
-**** "1.4.1.2. Comentários de Métodos e Construtores":#1412-comentários-de-métodos-e-construtores
+
+* 1. General Conventions
+** 1.1. File naming
+** 1.2. File location and Architechtural Pattern pursue
+*** 1.2.1. Java files location
+*** 1.2.2. JSP files location
+***1.2.3. CSS files location
+***1.2.4. Localização de arquivos JS
+**1.3. Indentation
+**1.4. Comments
+***1.4.1. Java comments
+****1.4.1.1. Header comments (Classes and Interfaces)
+****1.4.1.2. Methods and constructors comments
+
 **** "1.4.1.3. Comentários de Atributos":#1413-comentários-de-atributos
 *** "1.4.2. Comentários HTML, XML":#142-comentários-html-xml
 *** "1.4.3. Comentários CSS":#143-comentários-css
