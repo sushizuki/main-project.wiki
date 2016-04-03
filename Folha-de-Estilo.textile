@@ -9,25 +9,26 @@ h1. Sumário
 *** "1.2.2. JSP":#122-jsp
 *** "1.2.3. CSS":#123-css
 *** "1.2.4. JS":#124-js
-** "1.3. Comentários":#13-comentários
-*** "1.3.1. Comentários Java":#131-comentários-java
-**** "1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)":#1311-comentários-de-cabeçalho-classes-e-interfaces
-**** "1.3.1.2. Comentários de Métodos e Construtores":#1312-comentários-de-métodos-e-construtores
-**** "1.3.1.3. Comentários de Atributos":#1313-comentários-de-atributos
-*** "1.3.2. Comentários HTML, XML":#132-comentários-html-xml
-*** "1.3.3. Comentários CSS":#133-comentários-css
-*** "1.3.4. Comentários Javascript":#134-comentários-javascript
-** "1.4. Statements (Declarações)":#14-statements-declarações
-*** "1.4.1. Número por linha":#141-número-por-linha
-*** "1.4.2. Inicialização":#142-inicialização
-*** "1.4.3. Localização":#143-localização
-*** "1.4.4. Declarações de Classes e Interfaces":#144-declarações-de-classes-e-interfaces
-** "1.5. Práticas de Programação":#15-práticas-de-programação
-*** "1.5.1. Java":#151-java
-**** "1.5.1.1. Permitindo acesso a Instâncias e Variáveis de Classes":#1511-permitindo-acesso-a-instâncias-e-variáveis-de-classes
-**** "1.5.1.2. Constantes":#1512-constantes
-**** "1.5.1.3. Atribuições de Variáveis":#1513-atribuições-de-variáveis
-**** "1.5.1.4. Valores de Retorno":#1514-valores-de-retorno
+** "1.3. Indentação":#13-indentação
+** "1.4. Comentários":#14-comentários
+*** "1.4.1. Comentários Java":#141-comentários-java
+**** "1.4.1.1. Comentários de cabeçalho (Classes e Interfaces)":#1411-comentários-de-cabeçalho-classes-e-interfaces
+**** "1.4.1.2. Comentários de Métodos e Construtores":#1412-comentários-de-métodos-e-construtores
+**** "1.4.1.3. Comentários de Atributos":#1413-comentários-de-atributos
+*** "1.4.2. Comentários HTML, XML":#142-comentários-html-xml
+*** "1.4.3. Comentários CSS":#143-comentários-css
+*** "1.4.4. Comentários Javascript":#144-comentários-javascript
+** "1.5. Statements (Declarações)":#15-statements-declarações
+*** "1.5.1. Número por linha":#151-número-por-linha
+*** "1.5.2. Inicialização":#152-inicialização
+*** "1.5.3. Localização":#153-localização
+*** "1.5.4. Declarações de Classes e Interfaces":#154-declarações-de-classes-e-interfaces
+** "1.6. Práticas de Programação":#16-práticas-de-programação
+*** "1.6.1. Java":#161-java
+**** "1.6.1.1. Permitindo acesso a Instâncias e Variáveis de Classes":#1611-permitindo-acesso-a-instâncias-e-variáveis-de-classes
+**** "1.6.1.2. Constantes":#1612-constantes
+**** "1.6.1.3. Atribuições de Variáveis":#1613-atribuições-de-variáveis
+**** "1.6.1.4. Valores de Retorno":#1614-valores-de-retorno
 ** "1.6. Práticas de Commit":#16-práticas-de-commit
 * "2. Convenções Java .java":#2-convenções-java-java
 ** "2.1. Nomenclatura":#21-nomenclatura
@@ -95,13 +96,17 @@ h4. 1.2.4. JS
 
 Os arquivos Javascript (.js) estarão contidos em **WebContent > js**.
 
-h3. 1.3. Comentários
+h3. 1.3. Indentação
 
-h4. 1.3.1. Comentários Java
+A indentação padrão (uma tabulação TAB) é equivalente a 4 espaços simples, exceto para código HTML e XML, em que uma tabulação deve ser equivalente a 2 espaços simples, pois tais códigos acabam formando uma estrutura aninhada mais extensa. 
+
+h3. 1.4. Comentários
+
+h4. 1.4.1. Comentários Java
 
 Deve-ser fazer uso de _Doc Comments_ para uso da ferramenta Javadoc para gerar futura documentação. Sendo assim, comentários precisam anteceder classes, interfaces, atributos, construtores e declarações de métodos. Deve ser constituído de duas partes: **descrição** e em seguida **tags**. Exemplo de tags são @param, @return, e @see.
 
-h5. 1.3.1.1. Comentários de cabeçalho (Classes e Interfaces)
+h5. 1.4.1.1. Comentários de cabeçalho (Classes e Interfaces)
 
 Devem anteceder a declaração de pacote e classe e descrever sucintamente o propósito da mesma. Exemplo:
 
@@ -120,7 +125,7 @@ Devem anteceder a declaração de pacote e classe e descrever sucintamente o pro
 
 Não utilizar as tags @author e @version.
 
-h5. 1.3.1.2. Comentários de Métodos e Construtores
+h5. 1.4.1.2. Comentários de Métodos e Construtores
 
 Devem anteceder a declaração do método ou construtor. A primeira linha deve conter o nome do método e uma breve descrição de sua funcionalidade. Caso o método contenha parâmetros, valor de retorno ou lance exceção deverão obrigatoriamente ser utilizadas a tags @param, @return, @throws respectivamente descrevendo os parâmetros, o valor de retorno e os tipos de exceções que podem ocorrer.
 
@@ -140,11 +145,11 @@ Devem anteceder a declaração do método ou construtor. A primeira linha deve c
     }
 </pre>
 
-h5. 1.3.1.3. Comentários de Atributos
+h5. 1.4.1.3. Comentários de Atributos
 
 Não são obrigatórios e devem somente ser utilizados quando necessário maior esclarecimento a respeito do atributo.
 
-h4. 1.3.2. Comentários HTML, XML
+h4. 1.4.2. Comentários HTML, XML
 
 A não ser que se esteja extremamente claro e visível seu início e fim, blocos de fechamento de @<div>@ devem ser seguidos na mesma linha de um comentário indicando qual @<div>@ está sendo fechada. Exemplo:
 
@@ -163,7 +168,7 @@ Começo e fim de seções, div ou qualquer bloco lógico-semântico também deve
     </nav><!--End navigation bar --!>
 </pre> 
 
-h4. 1.3.3. Comentários CSS
+h4. 1.4.3. Comentários CSS
 
 Agrupe seções por um comentário com o nome da seção. 
 Separe seções com nova linha. 
@@ -184,11 +189,11 @@ Por exemplo :
   .adw-gallery {}
 
 </pre>
-h4. 1.3.4. Comentários Javascript
+h4. 1.4.4. Comentários Javascript
 
-h3. 1.4. _Statements_ (Declarações)
+h3. 1.5. _Statements_ (Declarações)
 
-h4. 1.4.1. Número por linha
+h4. 1.5.1. Número por linha
 
 Faça uma declaração por linha para facilitar quando for necessário comentar. 
 Como por exemplo: 
@@ -205,7 +210,7 @@ Não faça isso:
    private String name, description; // WRONG! 
 </pre>
 
-h4. 1.4.2. Inicialização
+h4. 1.5.2. Inicialização
 
 Sempre inicialize variáveis quando declaradas.
 
@@ -216,7 +221,7 @@ Sempre inicialize variáveis quando declaradas.
    
 </pre>
 
-h4. 1.4.3. Localização
+h4. 1.5.3. Localização
 
 Todas as declarações devam ser feitas no início dos blocos em que serão utilizadas. 
 
@@ -243,7 +248,7 @@ A única exceção para regra acima são índices de for loops, que em Java pode
 </pre>
 
 
-h4. 1.4.4. Declarações de Classes e Interfaces
+h4. 1.5.4. Declarações de Classes e Interfaces
 
 Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
@@ -272,28 +277,28 @@ Ao codificar as classes e interfaces Java, as seguintes regras de formatação d
 Os métodos são separados por uma linha em branco
 
 
-h3. 1.5. Práticas de Programação
+h3. 1.6. Práticas de Programação
 
-h4. 1.5.1. Java
+h4. 1.6.1. Java
  
-h5. 1.5.1.1. Permitindo acesso a instâncias e variáveis de classes
+h5. 1.6.1.1. Permitindo acesso a instâncias e variáveis de classes
 
 Não faça nenhuma instância ou variáveis de classes publicas sem um bom motivo.  
 
 Um exemplo do uso apropriado  de  variáveis públicas é o caso em que a classe é essencialmente uma estrutura de dados, sem comportamento. Em outras palavras, se você teria usado uma struct em vez de uma classe, então é apropriado fazer variáveis públicas.
 
-h5. 1.5.1.2. Constantes
+h5. 1.6.1.2. Constantes
 
 Constantes numéricas não devem ser codificadas diretamente, com exceção de -1, 0, e 1. Estes podem aparecer dentro em foor loops como valores de contagem.   
 
-h5. 1.5.1.3. Atribuições de variáveis
+h5. 1.6.1.3. Atribuições de variáveis
 
 Evite atribuir o mesmo valor para várias variáveis em uma mesma instrução. Isso dificulta legibilidade do código.
 
 Não use o operador de atribuição em um lugar onde ele pode ser facilmente confundido com o operador de igualdade.
 
 
-h5. 1.5.1.4. Valores de retorno
+h5. 1.6.1.4. Valores de retorno
 
 Toda função deve conter apenas um retorno no final do seu escopo.
 Não faça o exemplo a seguir:
@@ -320,7 +325,7 @@ O correto é:
 </pre>
          
 
-h3. 1.6. Práticas de _commit_
+h3. 1.7. Práticas de _commit_
 
 Todos os commits devem ser escritos em inglês com um comentário sucinto informando o que foi alterado.
 
