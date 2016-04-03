@@ -4,11 +4,11 @@ h1. Sumário
  
 * "1. Convenções Gerais":#1-convenções-gerais
 ** "1.1. Nomenclatura de arquivos":#11-nomenclatura-de-arquivos
-** "1.2. Organização de arquivos e obediência ao padrão arquitetural":#12-organização-de-arquivos-e-obediência-ao-padrão-arquitetural
-*** "1.2.1. Java":#121-java
-*** "1.2.2. JSP":#122-jsp
-*** "1.2.3. CSS":#123-css
-*** "1.2.4. JS":#124-js
+** "1.2. Localização de arquivos e obediência ao padrão arquitetural":#12-localização-de-arquivos-e-obediência-ao-padrão-arquitetural
+*** "1.2.1. Localização de arquivos Java":#121-localização-de-arquivos-java
+*** "1.2.2. Localização de arquivos JSP":#122-localização-de-arquivos-jsp
+*** "1.2.3. Localização de arquivos CSS":#123-localização-de-arquivos-css
+*** "1.2.4. Localização de arquivos JS":#124-localização-de-arquivos-js
 ** "1.3. Indentação":#13-indentação
 ** "1.4. Comentários":#14-comentários
 *** "1.4.1. Comentários Java":#141-comentários-java
@@ -67,7 +67,7 @@ Caracteres de espaço, de pontuação (exceto ponto .), acentuação, caracteres
 |Linguagem de marcação| .html, .xml|Utilizar mesma regra de arquivos .jsp, não utilizar a extensão .htm em hipótese alguma.|
 |Bibliotecas java| .jar|Utilizar mesma regra de arquivos .js (Javascript)|
 
-h3. 1.2. Organização de arquivos e obediência ao padrão arquitetural
+h3. 1.2. Localização de arquivos e obediência ao padrão arquitetural
 
 !https://raw.githubusercontent.com/sushizuki/main-project/master/ImagesWIKI/dir.PNG!
 
@@ -75,7 +75,7 @@ A imagem acima descreve a estrutura de diretórios do Sushizuki, construída de 
 
 A camada _View_ está concentrada sob o diretório WebContent, as camadas _Model_ e _Controller_ sob o diretório **src**. _Controller_ especificamente contém um diretório de mesmo nome sob src.
 
-h4. 1.2.1. Java
+h4. 1.2.1. Localização de arquivos Java
 
 Todos os arquivos Java deverão estar sob o diretório **src** o qual contém 3 outros diretórios, ditos como pacotes, controller, dao e domain. Deve-se sob tal estrutura codificar as camadas _Model_ e _Controller_
 
@@ -83,16 +83,16 @@ Todas as **Java Servlets**, basicamente implementando a camada Controller, são 
 
 Bibliotecas devem estar sob o diretório **WebContent > WEB-INF > lib**
 
-h4. 1.2.2. JSP
+h4. 1.2.2. Localização de arquivos JSP
 
 Os arquivos JSP, basicamente implementando a camada View, estarão sob o diretório **WebContent** e 
 **WebContent > adm**, este segundo contendo a parte privada, a qual somente o administrador tem acesso após login.
 
-h4. 1.2.3. CSS
+h4. 1.2.3. Localização de arquivos CSS
 
 Os arquivos CSS estarão contidos em **WebContent > css**.
 
-h4. 1.2.4. JS
+h4. 1.2.4. Localização de arquivos JS
 
 Os arquivos Javascript (.js) estarão contidos em **WebContent > js**.
 
@@ -252,11 +252,11 @@ h4. 1.5.4. Declarações de Classes e Interfaces
 
 Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
-   *1. Não há espaço entre um nome do método e o parêntese"(" para começar sua lista de parâmetros. 
+   * 1. Não há espaço entre um nome do método e o parêntese"(" para começar sua lista de parâmetros. 
 
-   *2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
+   * 2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
 
-   *3. Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
+   * 3. Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
 
 <pre>
         public Client(Address address){
