@@ -2,24 +2,23 @@
 
 h1. Summary
 
-* 1. General Conventions
-** 1.1. File naming
-** 1.2. File location and Architechtural Pattern pursue
-*** 1.2.1. Java files location
-*** 1.2.2. JSP files location
-***1.2.3. CSS files location
-***1.2.4. Localização de arquivos JS
-**1.3. Indentation
-**1.4. Comments
-***1.4.1. Java comments
-****1.4.1.1. Header comments (Classes and Interfaces)
-****1.4.1.2. Methods and constructors comments
-
-**** "1.4.1.3. Comentários de Atributos":#1413-comentários-de-atributos
-*** "1.4.2. Comentários HTML, XML":#142-comentários-html-xml
-*** "1.4.3. Comentários CSS":#143-comentários-css
+* "1. General Conventions":#1-convenções-gerais
+** "1.1. File naming":#11-nomenclatura-de-arquivos
+** "1.2. File location and Architechtural Pattern pursue":#12-localização-de-arquivos-e-obediência-ao-padrão-arquitetural
+*** "1.2.1. Java files location":#121-localização-de-arquivos-java
+*** "1.2.2. JSP files location":#122-localização-de-arquivos-jsp
+*** "1.2.3. CSS files location":#123-localização-de-arquivos-css
+*** "1.2.4. Localização de arquivos JS":#124-localização-de-arquivos-js
+** "1.3. Indentation":#13-indentação
+** "1.4. Comments":#14-comentários
+*** "1.4.1. Java comments":#141-comentários-java
+**** "1.4.1.1. Header comments (Classes and Interfaces)":#1411-comentários-de-cabeçalho-classes-e-interfaces
+**** "1.4.1.2. Methods and constructors comments":#1412-comentários-de-métodos-e-construtores
+**** "1.4.1.3. Field comments":#1413-comentários-de-atributos
+*** "1.4.2. HTML, XML comments":#142-comentários-html-xml
+*** "1.4.3. CSS comments":#143-comentários-css
 *** "1.4.4. Comentários Javascript":#144-comentários-javascript
-** "1.5. Statements (Declarações)":#15-statements-declarações
+** "1.5. Statements":#15-statements-declarações
 *** "1.5.1. Número por linha":#151-número-por-linha
 *** "1.5.2. Inicialização":#152-inicialização
 *** "1.5.3. Localização":#153-localização
