@@ -17,6 +17,7 @@
 # "Especificação Suplementar":https://github.com/sushizuki/main-project/wiki/Especificação-Suplementar
 # "Documento de Regras de Negócio":https://github.com/sushizuki/main-project/wiki/Regras-de-Negócio
 # "Folha de Estilo":https://github.com/sushizuki/main-project/wiki/Folha-de-Estilo
+# "Style Sheet":https://github.com/sushizuki/main-project/wiki/Style-sheet
 
 *Fase de Elaboração*
 # "Modelo de Banco de Dados":https://github.com/sushizuki/main-project/wiki/Modelo-de-Banco-de-Dados
