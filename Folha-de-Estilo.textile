@@ -252,11 +252,11 @@ h4. 1.5.4. Declarações de Classes e Interfaces
 
 Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
-   1. Não há espaço entre um nome do método e o parêntese"(" para começar sua lista de parâmetros. 
+   *1. Não há espaço entre um nome do método e o parêntese"(" para começar sua lista de parâmetros. 
 
-   2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
+   *2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
 
-   3. Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
+   *3. Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
 
 <pre>
         public Client(Address address){
