@@ -191,6 +191,23 @@ Por exemplo :
 </pre>
 h4. 1.4.4. Comentários Javascript
 
+Precisam anteceder funções, variáveis, e blocos de código funcionais (quando necessário) informando brevemente o propósito e/ou como é utilizado. Exemplo:
+
+<pre>
+    //Check if input's content is a valid email
+    function isEmail(email) {
+        var pattern = new RegExp(/^([\w-\.]+@([\w-]+\.)+[\w-]{2,4})?$/);
+        return pattern.test(email);
+    }
+</pre>
+
+Quando uma variável ou função não é extremamente clara sobre seu propósito, deve-se obrigatoriamente utilizar um comentário descritivo.
+
+<pre>
+    // construct a Date from relative date, and offset's time
+    var time = new Date(relative_date);
+</pre>
+
 h3. 1.5. _Statements_ (Declarações)
 
 h4. 1.5.1. Número por linha
