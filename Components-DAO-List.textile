@@ -1,5 +1,8 @@
 h1. Summary
 
+* 1. AddressDAO
+* 2. Connection
+
 h1. 1. AddressDAO
 
 h2. 1.1. Class
@@ -88,3 +91,15 @@ h3. 1.3.5.1. delete variables
 |Name|Type|Description|
 |sql|String||
 |stmt|PreparedStatement||
+
+h1. 2. Connection
+
+h2. 2.1. Interface
+
+|Name|Privacy|Description|
+|Connection|Public|Interface to implement a database connection|
+
+h2 2.2. Methods
+
+|Name|Privacy|Return|Parameter|Description|
+|getConnection|Public|java.sql.Connection|-||
