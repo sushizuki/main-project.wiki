@@ -56,7 +56,7 @@ h3. 1.1. File naming
 
 Every file name must be written in English and be nouns, preferably. Try to keep simple and descritive file names, avoid using prepositions and conjunctions (like of, that, in...), usually nouns and verbs are enough to keep it clear and concise. 
 
-Space, symbols, punctuation (except dot .) and any other special character (like ç), are forbidden in any file name. It's only allowed letters, numbers, hifens and underscores. The following table adds up the file naming rules:
+Space, symbols, punctuation (except dot .) and any other special character (like ç), are forbidden in any file name. It's only allowed letters, numbers, hyphens and underscores. The following table adds up the file naming rules:
 
 |_.File type|_.Extension|_.Naming rule|
 |Java code| .java|Follow Java conventions. First letter of every word must be uppercase. Use whole words, avoid acronyms and abreviations (unless the abbreviation is much more widely used than the long form, such as URL or HTML).|
@@ -127,7 +127,7 @@ DO NOT use @author and @version tags.
 
 h5. 1.4.1.2. Methods and constructors comments
 
-Devem anteceder a declaração do método ou construtor. A primeira linha deve conter o nome do método e uma breve descrição de sua funcionalidade. Caso o método contenha parâmetros, valor de retorno ou lance exceção deverão obrigatoriamente ser utilizadas a tags @param, @return, @throws respectivamente descrevendo os parâmetros, o valor de retorno e os tipos de exceções que podem ocorrer.
+Must preceed the method and constructor declarations. The first line must have the method's name and a brief description of its functionality. In case of parameters, return values or exception their fitting tags (@param, @return, @throws) must be used.
 
 <pre>
     ...
