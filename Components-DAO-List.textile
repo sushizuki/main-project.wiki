@@ -2,6 +2,7 @@ h1. Summary
 
 * 1. AddressDAO
 * 2. Connection
+* 3. ConnectionFactory
 
 h1. 1. AddressDAO
 
@@ -103,3 +104,15 @@ h2 2.2. Methods
 
 |Name|Privacy|Return|Parameter|Description|
 |getConnection|Public|java.sql.Connection|-||
+
+h1. 3. ConnectionFactory
+
+h2. 2.1. Class
+
+|Name|Privacy|Description|
+|ConnectionFactory|Public|Class to implements the interface Connection|
+
+h2. 2.1. Methods
+
+|Name|Privacy|Return|Parameter|Description|
+|getConnection|Public|Connection|-|Establishes a connection with the database|
