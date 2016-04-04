@@ -37,6 +37,7 @@ h3. 1.3.3. getAddress
 |Public|Address|String addr|Select an Address from the Database|
 
 h4. 1.3.3.1. getAddress variables
+
 |Name|Type|Description|
 |address|Address||
 |cep|String||
@@ -46,27 +47,47 @@ h4. 1.3.3.1. getAddress variables
 |stmt|PreparedStatement||
 |rs|ResultSet||
 
-	id = Integer.parseInt(rs.getString("idAddress"));
-	cep = rs.getString("cep");
-	addr = rs.getString("address");
-	complement = rs.getString("addressComplement");
+h3. 1.3.4. getAddressById
 
-public Address getAddressById(int addressId) {
+|Privacy|Return|Parameter|Description|
+|Public|Address|int addressId|Select an Address from the Database by an address Id|
 
-        Address address = null;
-        String cep
-	String addr
-	String complement
-        int id
-        String sql
-        PreparedStatement stmt
-        ResultSet rs
-	
-public void update(Address address)
 
-	String sql
-	PreparedStatement stmt
+h3. 1.3.4.1. getAddressById variables
 
+|Name|Type|Description|
+|address|Address||
+|cep|String||
+|addr|String||
+|complement|String||
+|id|int||
+|sql|String||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+
+h3. 1.3.5. update
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Address|Update an Address into the Database|
+
+
+h3. 1.3.5.1. update variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+
+h3. 1.3.6. delete
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Address|delete an Address into the Database|
+
+
+h3. 1.3.5.1. delete variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
 public void delete(Address address)
 
 	String sql
