@@ -142,24 +142,23 @@ h3. 2.3.4. @getProductById@
 |Privacy|Return|Parameter|Description|
 |Public|Products registered with an id|Product Id|Select a products from the Database by id|
 
-h4 2.3.4.1 @getProductById@ variables
+h4 2.3.4.1. @getProductById@ variables
 
 |Name|Type|Description|
-		Product product = new Product();
-        String sql = "select * from product where idProduct=?";
-        PreparedStatement stmt = null;
-        ResultSet rs = null;
-        
-        return product;
-    }
-	
-	public void update(Product product) {
-		
-		String sql = "update product set name=?, description=?, price=?," +
-		" Category_idCategory=? where idProduct=?";
-		PreparedStatement stmt = null;
-		
-		
+|product|Product|Product selected into the Database by id|
+|sql|String|SQL command to select the product by id|
+|stmt|PreparedStatement||
+|rs|ResultSet|SQL comand result|
+
+h3. 2.3.5. @update@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Product|Update a products from the Database|
+
+h4. 2.3.5.1.
+|Name|Type|Description|
+|sql|String|SQL command to update the product|		
+|stmt|PreparedStatement||
 	
 	public void updateImage(Product product) {
 		
