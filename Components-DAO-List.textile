@@ -18,29 +18,29 @@ h2. 1.2. Attribute
 
 h2. 1.3. Methods
 
-h3. 1.3.1. AddressDAO
+h3. 1.3.1. @AddressDAO@
 
 |Privacy|Return|Parameter|Description|
 |Public|Instance of AddressDAO|-|Object constructor|
 
-h3. 1.3.2. insert
+h3. 1.3.2. @insert@
 
 |Privacy|Return|Parameter|Description|
 |Public|int|Address address|Inserts an Address into the Database|
 
-h4. 1.3.2.1. insert variables
+h4. 1.3.2.1. @insert@ variables
 
 |Name|Type|Description|
 |sql|String|SQL command to insert the data into the Database|
 |stmt|PreparedStatement||
 |generatedKeys|ResultSet||
  
-h3. 1.3.3. getAddress
+h3. 1.3.3. @getAddress@
 
 |Privacy|Return|Parameter|Description|
 |Public|Address|String addr|Select an Address from the Database|
 
-h4. 1.3.3.1. getAddress variables
+h4. 1.3.3.1. @getAddress@ variables
 
 |Name|Type|Description|
 |address|Address||
@@ -51,13 +51,13 @@ h4. 1.3.3.1. getAddress variables
 |stmt|PreparedStatement||
 |rs|ResultSet||
 
-h3. 1.3.4. getAddressById
+h3. 1.3.4. @getAddressById@
 
 |Privacy|Return|Parameter|Description|
 |Public|Address|int addressId|Select an Address from the Database by an address Id|
 
 
-h3. 1.3.4.1. getAddressById variables
+h3. 1.3.4.1. @getAddressById@ variables
 
 |Name|Type|Description|
 |address|Address||
@@ -69,50 +69,164 @@ h3. 1.3.4.1. getAddressById variables
 |stmt|PreparedStatement||
 |rs|ResultSet||
 
-h3. 1.3.5. update
+h3. 1.3.5. @update@
 
 |Privacy|Return|Parameter|Description|
 |Public|void|Address|Update an Address into the Database|
 
 
-h3. 1.3.5.1. update variables
+h3. 1.3.5.1. @update@ variables
 
 |Name|Type|Description|
 |sql|String||
 |stmt|PreparedStatement||
 
-h3. 1.3.6. delete
+h3. 1.3.6. @delete@
 
 |Privacy|Return|Parameter|Description|
 |Public|void|Address|Delete an Address into the Database|
 
 
-h3. 1.3.5.1. delete variables
+h3. 1.3.5.1. @delete@ variables
 
 |Name|Type|Description|
 |sql|String||
 |stmt|PreparedStatement||
 
-h1. 2. Connection
-
-h2. 2.1. Interface
-
-|Name|Privacy|Description|
-|Connection|Public|Interface to implement a database connection|
-
-h2 2.2. Methods
-
-|Name|Privacy|Return|Parameter|Description|
-|getConnection|Public|java.sql.Connection|-||
-
-h1. 3. ConnectionFactory
+h1. 2. ProductDAO
 
 h2. 2.1. Class
 
 |Name|Privacy|Description|
-|ConnectionFactory|Public|Class to implements the interface Connection|
+|ProductDAO|Public|Class to persist the Product object into the Database|
 
-h2. 2.1. Methods
+h2. 2.2. Attribute
+
+|Name|Type|Privacy|Description|
+|con|Connection|Private||
+
+h2. 2.3. Methods
+
+h3. 1.3.1. @ProductDAO@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of ProductDAO|-|Object constructor|
+
+h3. 2.3.2. @insert@
+
+|Privacy|Return|Parameter|Description|
+|Public|int|Product address|Inserts an Product into the Database|
+
+h4. 2.3.2.1. @insert@ variables
+
+|Name|Type|Description|
+|sql|String|SQL command to insert the data into the Database|
+|stmt|PreparedStatement||
+
+h3 2.3.3. @getList@
+
+|Privacy|Return|Parameter|Description|
+|Public|List of all products|-|Select all products from the Database|
+
+h4 2.3.3.1. @getList@ variables
+
+|Name|Type|Description|
+|sql|String|SQL command to select all products from the Database|
+|stmt|PreparedStatement||
+|productList|List<Prodct>|List to add all products registered into the Database|
+|rs|ResultSet|SQL comand result|
+
+h3. 2.3.4. @getProductById@
+		
+|Privacy|Return|Parameter|Description|
+|Public|Products registered with an id|Product Id|Select a products from the Database by id|
+
+h4 2.3.4.1 @getProductById@ variables
+
+|Name|Type|Description|
+		Product product = new Product();
+        String sql = "select * from product where idProduct=?";
+        PreparedStatement stmt = null;
+        ResultSet rs = null;
+        
+        return product;
+    }
+	
+	public void update(Product product) {
+		
+		String sql = "update product set name=?, description=?, price=?," +
+		" Category_idCategory=? where idProduct=?";
+		PreparedStatement stmt = null;
+		
+		
+	
+	public void updateImage(Product product) {
+		
+		String sql = "update product set image=? where idProduct=?";
+		PreparedStatement stmt = null;
+		
+	public void delete(Product product) {
+		
+		String sql = "delete from product where idProduct=?";
+		PreparedStatement stmt = null;
+		
+	private Path convertImagePath(Product product){
+		String path = getClass().getResource("/").getPath();
+		
+	
+	public void deleteImageProduct(Product product){
+		Path path = convertImagePath(product);
+		
+	
+	private void deleteImageProduct(Path path){
+		
+	
+	public List<String> getProductCategoryList() throws SQLException{
+		
+		String sql = "select name from category";
+
+		PreparedStatement stmt = con.prepareStatement(sql);
+		List<String> categoryList = new ArrayList<String>(); 
+
+		ResultSet rs = null;
+		
+		
+	public List<String> getProductExtraList() throws SQLException{
+		String sql = "select name from extra";
+
+		PreparedStatement stmt = con.prepareStatement(sql);
+		List<String> extraList = new ArrayList<String>(); 
+
+		ResultSet rs = null;
+		
+		
+
+
+h1. 3. Connection
+
+h2. 3.1. Interface
+
+|Name|Privacy|Description|
+|Connection|Public|Interface to implement a database connection|
+
+h2 3.2. Methods
+
+h3. 3.2.1. @getConnectio@
 
 |Name|Privacy|Return|Parameter|Description|
+|getConnection|Public|java.sql.Connection|-||
+
+h1. 4. ConnectionFactory
+
+h2. 4.1. Class
+
+|Name|Privacy|Description|
+|ConnectionFactory|Public|Class to implements the interface Connection|
+
+h2. 4.1. Methods
+
+h3. 4.1.1. @getConnection@
+|Name|Privacy|Return|Parameter|Description|
 |getConnection|Public|Connection|-|Establishes a connection with the database|
+
+
