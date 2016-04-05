@@ -1,3 +1,7 @@
+h1. Introduction
+
+This file shows all domain classes and their attributes. Each attribute has two methods: get and set.
+
 h1. 1. Additional
 
 h2. 1.1. Class
@@ -98,12 +102,19 @@ h1. 8. Order
 h2. 8.1. Class
 
 |Name|Privacy|Description|
-|Administrator|Public|Class to represent the administrator|
+|Order|Public|Class to represent the Japanese food order|
 
 h2. 8.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the administrator's id|
+|id|int|Private|Attribute to reference the order's id|
+|client|Client|Private|Attribute referencing the client to order|
+|items|HashMap<Product, Integer>|Private|Attribute to reference the products in the order| 
+|additionals|List<Additional>|Private|Attribute to reference the additional|
+|totalPrice|double|Private|Attribute referencing the total price of the order|
+|receiving|Receiving|Private|??????????|
+|payment|Payment|Private|Attribute referencing the payment type|
+|status|String|Private|Attribute to reference the order status|
 
 h1. 9. Payment
 
