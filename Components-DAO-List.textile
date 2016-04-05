@@ -433,81 +433,153 @@ h4. 4.3.6.1. @saveProductsToOrder@ variables
 |sql|String||
 |stmt|PreparedStatement||
 |qtd|int||
-	
-	private void saveAdditionalsToOrder(Order order) {
-		String sql
-		PreparedStatement stmt 
-	
-	private HashMap<Product,Integer> setExtraFromProductsInOrder(HashMap<Product,Integer> mapProductList, Order order) throws SQLException{
-				
-		Product p : mapProductList.keySet()
-		Connection c2 = new ConnectionFactory().getConnection();
-		String sql 
-		PreparedStatement stmt = null;
-		ResultSet rs = null;
-		return mapProductList; 
-	
-	public HashMap<Product, Integer> getProductsFromOrder(Order order) throws SQLException{
-		Connection c = new ConnectionFactory().getConnection();
-		ProductDAO prodDao = new ProductDAO();
-		HashMap<Product,Integer> map = new HashMap<Product,Integer>();
-		String sql
-		PreparedStatement stmt = null;
-		ResultSet rs = null;
-		return map; 
-	
-	private List<Additional> assignAdditionalsToOrder(Order order) throws SQLException{
-		Connection c2 = new ConnectionFactory().getConnection();
-		List<Additional> list = new ArrayList<Additional>();
-		String sql
-		PreparedStatement stmt = null;
-		ResultSet rs = null;
-		
-	
-	public List<Order> getList() throws SQLException {
-		String sql
-		PreparedStatement stmt = con.prepareStatement(sql);
-		List<Order> orderList = new ArrayList<Order>(); 
-		ResultSet rs = null;
-		
-	
-	public List<Additional> getAdditionalsList() {
-		String sql = "SELECT * FROM `additional`";
-		List<Additional> list = new ArrayList<Additional>(); 
-		PreparedStatement stmt = null;
-		ResultSet rs = null;
-		
-	public Additional getAdditionalById(int idAdditional) {
-		
-        	Additional additional = new Additional();
-        	String sql = "select * from additional where idadditional=?";
-        	PreparedStatement stmt = null;
-		ResultSet rs = null;
-        
-	private Payment getPaymentFromOrder(int idPayment) {
-		String paymentType, change;
-        	String sql = "select * from payment where idpayment=?";
-        	Payment p = null;
-        	PreparedStatement stmt = null;
-		ResultSet rs = null;
-        
 
-	public Order getOrderById(int orderId) throws ParseException {
-	        Order order = new Order();
-		UserDAO userDao = new UserDAO();
-	        String sql = "select * from order where idProduct=?";
-	        PreparedStatement stmt = null;
-		ResultSet rs = null;
-			
-	public void delete(Order order) {
-		String sql = "delete from order where idOrder=?";
-		PreparedStatement stmt = null;
-	
-	public List<String> getPaymentTypes() throws SQLException{
-		String sql = "select payment from payment_type";
-		PreparedStatement stmt = con.prepareStatement(sql);
-		List<String> paymentTypes = new ArrayList<String>(); 
-		ResultSet rs = null;
+h3. 4.3.7. @saveAdditionalsToOrder@
+
+|Privacy|Return|Parameter|Description|
+|Private|void|Order||
+
+h4. 4.3.7.1. @saveAdditionalsToOrder@ variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+
+h3. 4.3.8. @setExtraFromProductsInOrder@
+
+|Privacy|Return|Parameter|Description|
+|Private|HashMap<Product,Integer>|HashMap<Product,Integer>, Order||
+
+h4. 4.3.8.1. @setExtraFromProductsInOrder@ variables
+
+|Name|Type|Description|
+|p|Product||
+|c2|Connection||
+|sql|String||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+|mapProductList|HashMap<Product,Integer>||
+
+h3. 4.3.9. @getProductsFromOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|HashMap<Product,Integer>|Order||
+
+h4. 4.3.9.1. @getProductsFromOrder@ variables
+
+|Name|Type|Description|
+|c|Connection||
+|prodDao|ProductDAO||
+|map|HashMap<Product,Integer>||
+|sql|String||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+
+h3. 4.3.10. @assignAdditionalsToOrder@
+
+|Privacy|Return|Parameter|Description|
+|Private|List<Adicional>|Order||
+
+h4. 4.3.10.1. @assignAdditionalsToOrder@ variables
+
+|Name|Type|Description|
+|c2|Connection||
+|list|List<Addicional>||
+|sql|String||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+
+h3. 4.3.11. @getList@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<Order>|-||
+
+h4. 4.3.11.1. @getList@ variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+|orderList|List<Addicional>||
+|rs|ResultSet||
+
+h3. 4.3.12. @getAdditionalsList@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<Addicional>|-||
+
+h4. 4.3.12.1. @getAdditionalsList@ variables
+
+|Name|Type|Description|
+|sql|String||
+|list|List<Additional>||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+
+h3. 4.3.13. @getAdditionalById@
+
+|Privacy|Return|Parameter|Description|
+|Public|Additional|int - idAdditional||
+
+h4. 4.3.13.1. @getAdditionalsList@ variables
+
+|Name|Type|Description|
+|additional|Additional||
+|sql|String||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+
+h3. 4.3.14. @getPaymentFromOrder@
+
+|Privacy|Return|Parameter|Description|
+|Private|Payment|int - idPayment||
+
+h4. 4.3.14.1. @getPaymentFromOrder@ variables
+
+|Name|Type|Description|
+|paymentType|String||
+|change|String||
+|sql|String||
+|p|Payment||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+
+h3. 4.3.15. @getOrderById@
+
+|Privacy|Return|Parameter|Description|
+|Public|Order|int - orderId||
+
+h4. 4.3.15.1. @getOrderById@ variables
+
+|Name|Type|Description|
+|order|Order||
+|userDao|UserDAO||
+|sql|String||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+
+h3. 4.3.16. @delete@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order||
+
+h4. 4.3.16.1. @delete@ variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+
+h3. 4.3.17. @getPaymentTypes@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<String>- |-||
+
+h4. 4.3.17.1. @getPaymentTypes@ variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+|paymentTypes|List<String>||
+|rs|ResultSet||
 
 h1. 5. Connection
 
