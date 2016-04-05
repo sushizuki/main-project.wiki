@@ -18,7 +18,7 @@
 # "Documento de Regras de Negócio":https://github.com/sushizuki/main-project/wiki/Regras-de-Negócio
 # "Folha de Estilo":https://github.com/sushizuki/main-project/wiki/Folha-de-Estilo
 # "Style Sheet":https://github.com/sushizuki/main-project/wiki/Style-sheet
-#"Components List":https://github.com/sushizuki/main-project/wiki/Components-List
+# "Components List":https://github.com/sushizuki/main-project/wiki/Components-List
 
 *Fase de Elaboração*
 # "Modelo de Banco de Dados":https://github.com/sushizuki/main-project/wiki/Modelo-de-Banco-de-Dados
