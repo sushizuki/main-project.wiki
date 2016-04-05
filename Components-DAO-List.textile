@@ -364,60 +364,76 @@ h2. 4.2. Attribute
 
 h2. 4.3. Methods
 
-h3. 3.3.1. @OrderDAO@
+h3. 4.3.1. @OrderDAO@
 
 |Privacy|Return|Parameter|Description|
 |Public|Instance of OrderDAO|-|Object constructor|
 
-h3. 3.3.2. @insert@
+h3. 4.3.2. @saveDeliveryAddress@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Order|Inserts an Order into the Database|
+|Public|int - |Address||
 
-h4. 3.3.2.1. @insert@ variables
+h4. 4.3.2.1. @saveDeliveryAddress@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to insert an order into the Database|
-|stmt|PreparedStatement|SQL statement command to insert an order into the Database|
-public class OrderDAO {
-	private Connection con;
+|addressDao|AddressDAO||
+|addr|Address||
 
-	public OrderDAO() {
-	}
-	
-	private int saveDeliveryAddress(Address a) {
-		AddressDAO addressDao = new AddressDAO();
-		Address addr = addressDao.getAddress(a.getAddress());
-		
-	
-	private Receiving getReceivingFromOrder(int addressId){
-		String address, cep, complement;
-        	String sql = "select * from address where idAddress=?";
-        	Receiving r = null;
-        	PreparedStatement stmt = null;
-        	ResultSet rs = null;
-        	Address add = new Address(addressId, cep, address, complement);
-		return r;
-	
-	private int savePayment(Payment p) {
-		
-		String sql		
-		PreparedStatement stmt = null;
-		int affectedRows = stmt.executeUpdate();
-	        return (int) generatedKeys.getLong(1);
-	        
-	
-	public void insert(Order order) {
-		
-		String sql
-		PreparedStatement stmt
-		int affectedRows = stmt.executeUpdate();
-	
-	private void saveProductsToOrder(Order order) {
-		String sql
-		PreparedStatement stmt
-		int qtd
+h3. 4.3.3. @getReceivingFromOrder@
 
+|Privacy|Return|Parameter|Description|
+|Private|Receivin |int- addressId||
+
+h4. 4.3.3.1. @getReceivingFromOrder@ variables
+
+|Name|Type|Description|
+|address|String||
+|cep|String||
+|complement|String||
+|sql|String||
+|r|Receivin||
+|stmt|PreparedStatement||
+|rs|ResultSet||
+|add|Address||
+
+
+h3. 4.3.4. @savePayment@
+
+|Privacy|Return|Parameter|Description|
+|Private|int- |Paymant||
+
+h4. 4.3.4.1. @savePayment@ variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+|affectedRows|int||
+
+h3. 4.3.5. @insert@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order||
+
+h4. 4.3.5.1. @insert@ variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+|affectedRows|int||
+
+h3. 4.3.6. @saveProductsToOrder@
+
+|Privacy|Return|Parameter|Description|
+|Private|void|Order||
+
+h4. 4.3.6.1. @saveProductsToOrder@ variables
+
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+|qtd|int||
+	
 	private void saveAdditionalsToOrder(Order order) {
 		String sql
 		PreparedStatement stmt 
