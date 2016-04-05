@@ -2,8 +2,10 @@ h1. Summary
 
 * "1. AddressDAO":#1-addressdao
 * "2. ProductDAO":#2-productdao
-* "3. Connection":#3-connection
-* "4. ConnectionFactory":#4-connectionfactory
+* "3. UserDao":#3-userdao
+* "4. OrderDao":#4-orderdao
+* "5. Connection":#5-connection
+* "6. ConnectionFactory":#6-connectionfactory
 
 h1. 1. AddressDAO
 
@@ -157,7 +159,7 @@ h3. 2.3.5. @update@
 h4. 2.3.5.1. @update@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to update a product|		
+|sql|String|SQL query to update a product|
 |stmt|PreparedStatement|SQL statement command to update a product|
 
 h3. 2.3.6. @updateImage@
@@ -165,10 +167,10 @@ h3. 2.3.6. @updateImage@
 |Privacy|Return|Parameter|Description|
 |Public|void|Product|Update a products image from the Database|
 
-h4. 2.3.6.1.
+h4. 2.3.6.1. @updateImage@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to update a product image|		
+|sql|String|SQL query to update a product image|
 |stmt|PreparedStatement|SQL statement command to update a product image|
 
 h3. 2.3.7. @delete@
@@ -176,10 +178,10 @@ h3. 2.3.7. @delete@
 |Privacy|Return|Parameter|Description|
 |Public|void|Product|Delete a products from the Database|
 
-h4. 2.3.5.1. @delete@ variables
+h4. 2.3.7.1. @delete@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to delete a product|		
+|sql|String|SQL query to delete a product|
 |stmt|PreparedStatement|SQL statement command to delete a product|
 		
 h3. 2.3.8. @convertImagePath@
@@ -233,7 +235,88 @@ h4. 2.3.12.1. @getProductExtraList@ variebles
 |extraList|List<String>||
 |rs|ResultSet||
 
-h1. 3. Connection
+h1. 3. UserDao
+
+h2. 1.1. Class
+
+|Name|Privacy|Description|
+|UserDao|Public|Class to persist the User object into the Database|
+
+
+	private Connection con;
+
+	public UserDAO() {
+
+	}
+	
+	public void insert(Client user) {
+		String sql
+		PreparedStatement stmt = null;
+		
+	
+	private int saveAddress(Address a) {
+		
+		String sql
+		PreparedStatement stmt = null;
+		
+		int affectedRows = stmt.executeUpdate();
+	return int Id
+
+	public void update(User user) {
+		String sql
+		PreparedStatement stmt = null;
+		
+	
+	private void updateAddress(Address a) {
+		String sql
+		PreparedStatement stmt = null;
+		
+	
+	public User login(String email, String password) throws SQLException{
+		
+		String sql
+		PreparedStatement preparedStatement = null;
+		ResultSet rs = null;
+		
+    	  User usr = null;
+	  	  return usr;        	  
+          }
+		
+	public User getUserById(int userId) {
+		String sql = "select * from user where iduser=?";
+		PreparedStatement preparedStatement = null;
+		ResultSet rs = null;
+		
+		
+    	  User usr = null;
+          
+	
+	public boolean isUserClient(int idUser){
+		String sql = "select 1 from client where user_iduser=?";
+		PreparedStatement preparedStatement = null;
+		ResultSet rs = null;		
+		
+		
+	
+	private Client getClientById(int id){
+		
+	String sql = "select address_idAddress from client where user_iduser=?";
+	PreparedStatement preparedStatement = null;
+	ResultSet rs = null;
+	
+	private Administrator getAdmById(int id){
+		String sql = "select 1 from administrator where user_iduser=?";
+		PreparedStatement preparedStatement = null;
+		ResultSet rs = null;
+
+h1. 4. OrderDAO
+
+h2. 1.1. Class
+
+|Name|Privacy|Description|
+|OrderDAO|Public|Class to persist the Order object into the Database|
+
+h1. 5. Connection
 
 h2. 3.1. Interface
 
@@ -247,7 +330,7 @@ h3. 3.2.1. @getConnectio@
 |Name|Privacy|Return|Parameter|Description|
 |getConnection|Public|java.sql.Connection|-||
 
-h1. 4. ConnectionFactory
+h1. 6. ConnectionFactory
 
 h2. 4.1. Class
 
@@ -257,6 +340,6 @@ h2. 4.1. Class
 h2. 4.1. Methods
 
 h3. 4.1.1. @getConnection@
+
 |Name|Privacy|Return|Parameter|Description|
 |getConnection|Public|Connection|-|Establishes a connection with the database|
-
