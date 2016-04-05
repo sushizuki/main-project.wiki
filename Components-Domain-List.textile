@@ -9,8 +9,6 @@ h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
 |id|int|Private|Attribute reference to the additional's id|
-
-|Name|Type|Privacy|Description|
 |name|String|Private|Attribute reference to the additional's name|
 
 h2. 1.3. Methods
