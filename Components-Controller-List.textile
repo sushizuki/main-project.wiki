@@ -1,1 +1,36 @@
-h1. ProductController
+h1. Introduction
+
+This file is reponsible to list all components from the package Controller, however inside these package there is a folder called: command. Which is named that way because contains the classes applying the design pattern 'Command'.
+
+h1. 1. ProductController
+
+h2. 1.1. Class
+
+|Name|Privacy|Description|
+|ProductController|Public|????????????????|
+
+
+h2. 1.2. Attribute
+
+|Name|Type|Privacy|Description|
+|serialVersionUID|long|Private|?????????????|
+|cf|CommandFactory|Private|?????????????|
+
+h2. 1.3. Methods
+
+h3. 1.3.1. @ProductController@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of ProductController|-|Object constructor|
+
+h3. 1.3.2. @doGet@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|HttpServletRequest e HttpServletResponse|?????????|
+
+h4. 1.3.2.1. @doGet@ variables
+
+|Name|Type|Description|
+|view|RequestDispatcher|??????????????|
+|action|String|????|
+|command|Command|????|
