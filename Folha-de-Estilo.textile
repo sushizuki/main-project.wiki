@@ -22,7 +22,7 @@ h1. Sumário
 *** "1.5.1. Número por linha":#151-número-por-linha
 *** "1.5.2. Inicialização":#152-inicialização
 *** "1.5.3. Localização":#153-localização
-*** "1.5.4. Declarações de Classes e Interfaces":#154-declarações-de-classes-e-interfaces
+*** "1.5.4. Espaçamentos":#154-espaçamentos
 *** "1.5.5. Estruturas Condicionais":#155-estruturas-condicionais
 *** "1.5.6. Estruturas de Repetição":#156-estruturas-de-repetição
 ** "1.6. Práticas de Programação":#16-práticas-de-programação
@@ -252,23 +252,24 @@ Todas as declarações devam ser feitas no início dos blocos em que serão util
      HttpSession session = request.getSession(true);
      String action = request.getParameter("action");
 			
-       if(action == null || action.isEmpty()){
+     if(action == null || action.isEmpty()){
          action = "getOrder"; // beginning of "if" block
          ...
-       }
+     }
   }
 </pre>
 
 
-A única exceção para regra acima são índices de for loops, que em Java podem ser declarados dentro do próprio for: 
+Declarações @else@ devem seguir na mesma linha de fechamento do @if@.
+Exceção para regra acima são índices de for loops, que em Java podem ser declarados dentro do próprio for: 
 
 
 <pre>
-    for (int i = 0; i < maxLoops; i++) { ... }
+    for(int i = 0; i < maxLoops; i++) { ... }
 </pre>
 
 
-h4. 1.5.4. Declarações de Classes e Interfaces
+h4. 1.5.4. Espaçamentos
 
 Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
 
@@ -277,6 +278,8 @@ Ao codificar as classes e interfaces Java, as seguintes regras de formatação d
    * 2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
 
    * 3. Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
+
+   * 4. Colocar espaço antes e depois de operadores, como: !, +, !=, ==, ||, &&, +=, etc.
 
 <pre>
         public Client(Address address){
@@ -294,9 +297,53 @@ Ao codificar as classes e interfaces Java, as seguintes regras de formatação d
 </pre>
 
 
-Os métodos são separados por uma linha em branco
+Os métodos são separados por uma linha em branco.
 
 h4. 1.5.5 Estruturas Condicionais
+
+As estruturas condicionais são compostas obrigatoriamente por um bloco condicional seguido de respectivo bloco antagônico, mesmo que somente um deles performe alguma ação. Exemplo:
+
+<pre>
+    if(statement != null) {
+        statement.close();
+    } else {
+        //nothing to do
+    }
+</pre>
+
+O fluxo principal deve estar no bloco condicional em preferência ao bloco antagônico.
+
+Não utilizar operador ternário. 
+
+@switch case@ deve ser utilizado em caso de aninhamento de blocos condicionais. 
+
+<pre>
+    //WRONG
+
+    if(command == null){//Invalid command passed, go to default command
+         ...
+    } else {
+        if(command == 1){
+	    ...
+	}
+    }
+</pre>
+
+Faça desta forma:
+
+<pre>
+    switch(command){
+        case null:
+            ...
+            break;
+        case 1:
+            ...
+            break;
+        default:
+            ... //or do nothing
+            break;
+    }
+</pre>
 
 h4. 1.5.6 Estruturas de Repetição
 
