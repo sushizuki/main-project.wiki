@@ -5,7 +5,88 @@ h2. 1.1. Class
 |Name|Privacy|Description|
 |Additional|Public|Class to represent the items that could be added to the order|
 
+h2. 1.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute reference to the additional's id|
+
+|Name|Type|Privacy|Description|
+|name|String|Private|Attribute reference to the additional's name|
+
+h2. 1.3. Methods
+
+h3. 1.3.1. @Additional@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of Additional|-|Object constructor|
+
+h3. 1.3.2. @Additional@
+
+|Privacy|Return|Parameter|Description|
+|Public|-|int e String|Object constructor with all attributes|
+
+h3. 1.3.3. @getId@
+
+|Privacy|Return|Parameter|Description|
+|Public|int|-|Method to get the additional's id|
+
+h3. 1.3.4. @setId@
+
+|Privacy|Return|Parameter|Description|
+|Public|-|int|Method to set the additional's id|
+
+h3. 1.3.5. @getName@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the additional's name|
+
+h3. 1.3.6. @setName@
+
+|Privacy|Return|Parameter|Description|
+|Public|-|String|Method to set the additional's name|
+
 h1. 2. Address
+
+h2. 2.1. Class
+
+|Name|Privacy|Description|
+|Address|Public|Class to represent the client's address|
+
+h2. 2.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute reference to the address's id|
+
+|Name|Type|Privacy|Description|
+|cep|String|Private|Attribute reference to cep|
+
+|Name|Type|Privacy|Description|
+|address|String|Private|Attribute reference to the address|
+
+|Name|Type|Privacy|Description|
+|complement|String|Private|Attribute reference to the address' complement|
+
+h2. 2.3. Methods
+
+h3. 2.3.1. @Address@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of Address|int, String, String e String|Object constructor with all attributes|
+
+h3. 2.3.2. @Address@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of Address|int, String, String e String|Object constructor without the attribute id|
+
+h3. 2.3.3. @getId@
+
+|Privacy|Return|Parameter|Description|
+|Public|int|-|Method to get the address' id|
+
+h3. 2.3.4. @setId@
+
+|Privacy|Return|Parameter|Description|
+|Public|-|int|Method to set the address' id|
 
 h1. 3. Administrator
 
