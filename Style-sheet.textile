@@ -170,9 +170,9 @@ Começo e fim de seções, div ou qualquer bloco lógico-semântico também deve
 
 h4. 1.4.3. Comentários CSS
 
-Agrupe seções por um comentário com o nome da seção. 
-Separe seções com nova linha. 
-Por exemplo : 
+Group sections by a comment with the name of the section.
+Separate sections with new line.
+For example :
 
 <pre>
     
@@ -189,7 +189,8 @@ Por exemplo :
   .adw-gallery {}
 
 </pre>
-h4. 1.4.4. Comentários Javascript
+
+h4. 1.4.4. Javascript Comments
 
 Precisam anteceder funções, variáveis, e blocos de código funcionais (quando necessário) informando brevemente o propósito e/ou como é utilizado. Exemplo:
 
