@@ -142,7 +142,7 @@ h3. 2.3.4. @getProductById@
 |Privacy|Return|Parameter|Description|
 |Public|Products registered with an id|Product Id|Select a products from the Database by id|
 
-h4 2.3.4.1. @getProductById@ variables
+h4. 2.3.4.1. @getProductById@ variables
 
 |Name|Type|Description|
 |product|Product|Product selected into the Database by id|
