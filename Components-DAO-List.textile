@@ -15,7 +15,7 @@ h2. 1.1. Class
 h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
-|con|Connection|Private||
+|con|Connection|Private|Object to establish a connection with the database|
 
 h2. 1.3. Methods
 
@@ -27,14 +27,13 @@ h3. 1.3.1. @AddressDAO@
 h3. 1.3.2. @insert@
 
 |Privacy|Return|Parameter|Description|
-|Public|int|Address address|Inserts an Address into the Database|
+|Public|void|Address address|Inserts an Address into the Database|
 
 h4. 1.3.2.1. @insert@ variables
 
 |Name|Type|Description|
-|sql|String|SQL command to insert the data into the Database|
-|stmt|PreparedStatement||
-|generatedKeys|ResultSet||
+|sql|String|SQL query to insert an Address into the Database|
+|stmt|PreparedStatement|SQL statement command to insert as Addres into the Database|
  
 h3. 1.3.3. @getAddress@
 
@@ -44,13 +43,13 @@ h3. 1.3.3. @getAddress@
 h4. 1.3.3.1. @getAddress@ variables
 
 |Name|Type|Description|
-|address|Address||
-|cep|String||
-|complement|String||
-|id|int||
-|sql|String||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|address|Address|Address object selected from the Database|
+|cep|String|Postal code address field|
+|complement|String|Compelmente address field|
+|id|int|Id addres field|
+|sql|String|SQL query to select an Address from the Database|
+|stmt|PreparedStatement|SQL statement command to select an Address from the Database|
+|rs|ResultSet|SQL query result|
 
 h3. 1.3.4. @getAddressById@
 
@@ -61,14 +60,14 @@ h3. 1.3.4. @getAddressById@
 h3. 1.3.4.1. @getAddressById@ variables
 
 |Name|Type|Description|
-|address|Address||
-|cep|String||
+|address|Address|Address object selected from the Database by Id|
+|cep|String|Postal code address field|
 |addr|String||
-|complement|String||
-|id|int||
-|sql|String||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|complement|String|Complement address field|
+|id|int|Id address field|
+|sql|String|SQL query to select an Address from the Database by Id|
+|stmt|PreparedStatement|SQL statement command to select an Address from the Database by Id|
+|rs|ResultSet|SQL query result|
 
 h3. 1.3.5. @update@
 
@@ -79,8 +78,8 @@ h3. 1.3.5. @update@
 h3. 1.3.5.1. @update@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
+|sql|String|SQL query to update an Address from the Database|
+|stmt|PreparedStatement|SQL statement command to update an Address from the Database|
 
 h3. 1.3.6. @delete@
 
@@ -91,8 +90,8 @@ h3. 1.3.6. @delete@
 h3. 1.3.5.1. @delete@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
+|sql|String|SQL query to delete an Address from the Database|
+|stmt|PreparedStatement|SQL statement command to delete an Address from the Database|
 
 h1. 2. ProductDAO
 
@@ -104,7 +103,7 @@ h2. 2.1. Class
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|con|Connection|Private||
+|con|Connection|Private|Object to establish a connection with the database|
 
 h2. 2.3. Methods
 
@@ -121,8 +120,8 @@ h3. 2.3.2. @insert@
 h4. 2.3.2.1. @insert@ variables
 
 |Name|Type|Description|
-|sql|String|SQL command to insert the data into the Database|
-|stmt|PreparedStatement||
+|sql|String|SQL query to insert a product into the Database|
+|stmt|PreparedStatement|SQL statement command to insert a product into the Database|
 
 h3. 2.3.3. @getList@
 
@@ -132,10 +131,10 @@ h3. 2.3.3. @getList@
 h4. 2.3.3.1. @getList@ variables
 
 |Name|Type|Description|
-|sql|String|SQL command to select all products from the Database|
-|stmt|PreparedStatement||
+|sql|String|SQL query to select all products from the Database|
+|stmt|PreparedStatement|SQL statement command to select all products from the Database|
 |productList|List<Prodct>|List to add all products registered into the Database|
-|rs|ResultSet|SQL comand result|
+|rs|ResultSet|SQL query result|
 
 h3. 2.3.4. @getProductById@
 		
@@ -146,61 +145,93 @@ h4. 2.3.4.1. @getProductById@ variables
 
 |Name|Type|Description|
 |product|Product|Product selected into the Database by id|
-|sql|String|SQL command to select the product by id|
-|stmt|PreparedStatement||
-|rs|ResultSet|SQL comand result|
+|sql|String|SQL query to select a product by id|
+|stmt|PreparedStatement|SQL statement command to select a product by id|
+|rs|ResultSet|SQL query result|
 
 h3. 2.3.5. @update@
 
 |Privacy|Return|Parameter|Description|
 |Public|void|Product|Update a products from the Database|
 
-h4. 2.3.5.1.
+h4. 2.3.5.1. @update@ variables
+
 |Name|Type|Description|
-|sql|String|SQL command to update the product|		
+|sql|String|SQL query to update a product|		
+|stmt|PreparedStatement|SQL statement command to update a product|
+
+h3. 2.3.6. @updateImage@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Product|Update a products image from the Database|
+
+h4. 2.3.6.1.
+
+|Name|Type|Description|
+|sql|String|SQL query to update a product image|		
+|stmt|PreparedStatement|SQL statement command to update a product image|
+
+h3. 2.3.7. @delete@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Product|Delete a products from the Database|
+
+h4. 2.3.5.1. @delete@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to delete a product|		
+|stmt|PreparedStatement|SQL statement command to delete a product|
+		
+h3. 2.3.8. @convertImagePath@
+
+|Privacy|Return|Parameter|Description|
+|Public|Path|Product||
+
+h4. 2.3.8.1. @convertImagePath@ variables
+
+|Name|Type|Description|
+|path|String||
+
+h3. 2.3.9. @deleteImageProduct@
+	
+|Privacy|Return|Parameter|Description|
+|Public|void|Product||
+
+h4. 2.3.9.1. @deleteImageProduct@ variables
+
+|Name|Type|Description|
+|path|Path||
+
+h3. 2.3.10. @deleteImageProduct@
+	
+|Privacy|Return|Parameter|Description|
+|Public|void|Path||
+
+h3. 2.3.11. @getProductCategoryList@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<String>|-||
+
+h4. 2.3.11.1. @getProductCategoryList@ variebles
+
+|Name|Type|Description|
+|sql|String||
 |stmt|PreparedStatement||
-	
-	public void updateImage(Product product) {
-		
-		String sql = "update product set image=? where idProduct=?";
-		PreparedStatement stmt = null;
-		
-	public void delete(Product product) {
-		
-		String sql = "delete from product where idProduct=?";
-		PreparedStatement stmt = null;
-		
-	private Path convertImagePath(Product product){
-		String path = getClass().getResource("/").getPath();
-		
-	
-	public void deleteImageProduct(Product product){
-		Path path = convertImagePath(product);
-		
-	
-	private void deleteImageProduct(Path path){
-		
-	
-	public List<String> getProductCategoryList() throws SQLException{
-		
-		String sql = "select name from category";
+|categoryList|List<String>||
+|rs|ResultSet||
 
-		PreparedStatement stmt = con.prepareStatement(sql);
-		List<String> categoryList = new ArrayList<String>(); 
+h3. 2.3.12. @getProductExtraList@
 
-		ResultSet rs = null;
-		
-		
-	public List<String> getProductExtraList() throws SQLException{
-		String sql = "select name from extra";
+|Privacy|Return|Parameter|Description|
+|Public|List<String>|-||
 
-		PreparedStatement stmt = con.prepareStatement(sql);
-		List<String> extraList = new ArrayList<String>(); 
+h4. 2.3.12.1. @getProductExtraList@ variebles
 
-		ResultSet rs = null;
-		
-		
-
+|Name|Type|Description|
+|sql|String||
+|stmt|PreparedStatement||
+|extraList|List<String>||
+|rs|ResultSet||
 
 h1. 3. Connection
 
@@ -228,5 +259,4 @@ h2. 4.1. Methods
 h3. 4.1.1. @getConnection@
 |Name|Privacy|Return|Parameter|Description|
 |getConnection|Public|Connection|-|Establishes a connection with the database|
-
 
