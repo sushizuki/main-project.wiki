@@ -313,25 +313,42 @@ h4. 3.3.5.1. @getUserById@ variables
 |preparedStatement|PreparedStatement|SQL statement command to ...|
 |rs|ResultSet||
 |usr|User||
-	  	
-	
-	public boolean isUserClient(int idUser){
-		String sql = "select 1 from client where user_iduser=?";
-		PreparedStatement preparedStatement = null;
-		ResultSet rs = null;		
-		
-		
-	
-	private Client getClientById(int id){
-		
-	String sql = "select address_idAddress from client where user_iduser=?";
-	PreparedStatement preparedStatement = null;
-	ResultSet rs = null;
-	
-	private Administrator getAdmById(int id){
-		String sql = "select 1 from administrator where user_iduser=?";
-		PreparedStatement preparedStatement = null;
-		ResultSet rs = null;
+
+h3. 3.3.6. @isUserClient@
+
+|Privacy|Return|Parameter|Description|
+|Public|Boolean|int- User Id||
+
+h4. 3.3.6.1. @isUserClient@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to...|
+|preparedStatement|PreparedStatement|SQL statement command to ...|
+|rs|ResultSet||
+
+h3. 3.3.7. @getClientById@
+
+|Privacy|Return|Parameter|Description|
+|Private|Client|int- User Id||
+
+h4. 3.3.7.1. @getClientById@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to...|
+|preparedStatement|PreparedStatement|SQL statement command to ...|
+|rs|ResultSet||
+
+h3. 3.3.8. @getAdmById@
+
+|Privacy|Return|Parameter|Description|
+|Private|Administrator|int- User Id||
+
+h4. 3.3.7.1. @getAdmById@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to...|
+|preparedStatement|PreparedStatement|SQL statement command to ...|
+|rs|ResultSet||
 
 h1. 4. OrderDAO
 
