@@ -9,39 +9,7 @@ h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
 |id|int|Private|Attribute reference to the additional's id|
-|name|String|Private|Attribute reference to the additional's name|
-
-h2. 1.3. Methods
-
-h3. 1.3.1. @Additional@
-
-|Privacy|Return|Parameter|Description|
-|Public|Instance of Additional|-|Object constructor|
-
-h3. 1.3.2. @Additional@
-
-|Privacy|Return|Parameter|Description|
-|Public|-|int e String|Object constructor with all attributes|
-
-h3. 1.3.3. @getId@
-
-|Privacy|Return|Parameter|Description|
-|Public|int|-|Method to get the additional's id|
-
-h3. 1.3.4. @setId@
-
-|Privacy|Return|Parameter|Description|
-|Public|-|int|Method to set the additional's id|
-
-h3. 1.3.5. @getName@
-
-|Privacy|Return|Parameter|Description|
-|Public|String|-|Method to get the additional's name|
-
-h3. 1.3.6. @setName@
-
-|Privacy|Return|Parameter|Description|
-|Public|-|String|Method to set the additional's name|
+|name|String|Private|Attribute to reference the additional's name|
 
 h1. 2. Address
 
@@ -53,55 +21,134 @@ h2. 2.1. Class
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute reference to the address's id|
-
-|Name|Type|Privacy|Description|
-|cep|String|Private|Attribute reference to cep|
-
-|Name|Type|Privacy|Description|
-|address|String|Private|Attribute reference to the address|
-
-|Name|Type|Privacy|Description|
-|complement|String|Private|Attribute reference to the address' complement|
-
-h2. 2.3. Methods
-
-h3. 2.3.1. @Address@
-
-|Privacy|Return|Parameter|Description|
-|Public|Instance of Address|int, String, String e String|Object constructor with all attributes|
-
-h3. 2.3.2. @Address@
-
-|Privacy|Return|Parameter|Description|
-|Public|Instance of Address|int, String, String e String|Object constructor without the attribute id|
-
-h3. 2.3.3. @getId@
-
-|Privacy|Return|Parameter|Description|
-|Public|int|-|Method to get the address' id|
-
-h3. 2.3.4. @setId@
-
-|Privacy|Return|Parameter|Description|
-|Public|-|int|Method to set the address' id|
+|id|int|Private|Attribute to reference the address's id|
+|cep|String|Private|Attribute to reference the cep|
+|address|String|Private|Attribute to reference the address|
+|complement|String|Private|Attribute to reference the address' complement|
 
 h1. 3. Administrator
 
+h2. 3.1. Class
+
+|Name|Privacy|Description|
+|Administrator|Public|Class to represent the administrator|
+
+h2. 3.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference the administrator's id|
+
 h1. 4. Client
+
+h2. 4.1. Class
+
+|Name|Privacy|Description|
+|Client|Public|Class to represent the client|
+
+h2. 4.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference to the client's id|
+|address|Adress|Private|Attribute to reference the client's address|
 
 h1. 5. Collect
 
+h2. 5.1. Class
+
+|Name|Privacy|Description|
+|Collect|Public|Class to represent when the client wants to collect the order|
+
+h2. 5.2. Attribute
+
+|Name|Type|Privacy|Description|
+|sushizukiLocation|Address|Public|Attribute to reference the location to collect the order|
+|address|Address|Private|?????|
+|time|Calendar|Private|Attribute refereeing the time to collect the order|
+
 h1. 6. Delivery
+
+h2. 6.1. Class
+
+|Name|Privacy|Description|
+|Delivery|Public|Class to represent when the client wants to delivery the order|
+
+h2. 6.2. Attribute
+
+|Name|Type|Privacy|Description|
+|address|Address|Private|?????|
+|time|Calendar|Private|Attribute refereeing the time to delivery the order|
 
 h1. 7. Message
 
+h2. 7.1. Class
+
+|Name|Privacy|Description|
+|Message|Public|Class to represent the user message to the administrator|
+
+h2. 7.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference the message's id|
+|sender|Client|Private|Attribute to reference the client who is sending the message|
+|message|String|Private|Attribute to reference the client's message|
+|dateSent|Calendar|Private|Attribute to reference the date when the message was sent|
+
 h1. 8. Order
+
+h2. 8.1. Class
+
+|Name|Privacy|Description|
+|Administrator|Public|Class to represent the administrator|
+
+h2. 8.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference the administrator's id|
 
 h1. 9. Payment
 
+h2. 9.1. Class
+
+|Name|Privacy|Description|
+|Administrator|Public|Class to represent the administrator|
+
+h2. 9.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference the administrator's id|
+
 h1. 10. Product
+
+h2. 10.1. Class
+
+|Name|Privacy|Description|
+|Administrator|Public|Class to represent the administrator|
+
+h2. 10.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference the administrator's id|
 
 h1. 11. Receiving
 
+h2. 11.1. Class
+
+|Name|Privacy|Description|
+|Administrator|Public|Class to represent the administrator|
+
+h2. 11.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference the administrator's id|
+
 h1. 12. User
+
+h2. 12.1. Class
+
+|Name|Privacy|Description|
+|Administrator|Public|Class to represent the administrator|
+
+h2. 12.2. Attribute
+
+|Name|Type|Privacy|Description|
+|id|int|Private|Attribute to reference the administrator's id|
