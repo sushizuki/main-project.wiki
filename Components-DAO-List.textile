@@ -117,7 +117,7 @@ h3. 2.3.1. @ProductDAO@
 h3. 2.3.2. @insert@
 
 |Privacy|Return|Parameter|Description|
-|Public|int|Product address|Inserts an Product into the Database|
+|Public|int|Product address|Inserts a Product into the Database|
 
 h4. 2.3.2.1. @insert@ variables
 
@@ -237,59 +237,83 @@ h4. 2.3.12.1. @getProductExtraList@ variebles
 
 h1. 3. UserDao
 
-h2. 1.1. Class
+h2. 3.1. Class
 
 |Name|Privacy|Description|
 |UserDao|Public|Class to persist the User object into the Database|
 
+h2. 3.2. Attribute
 
-	private Connection con;
+|Name|Type|Privacy|Description|
+|con|Connection|Private|Object to establish a connection with the Database|
 
-	public UserDAO() {
+h2. 3.3. Methods
 
-	}
-	
-	public void insert(Client user) {
-		String sql
-		PreparedStatement stmt = null;
-		
-	
-	private int saveAddress(Address a) {
-		
-		String sql
-		PreparedStatement stmt = null;
-		
-		int affectedRows = stmt.executeUpdate();
-	return int Id
+h3. 3.3.1. @UserDao@
 
-	public void update(User user) {
-		String sql
-		PreparedStatement stmt = null;
-		
-	
-	private void updateAddress(Address a) {
-		String sql
-		PreparedStatement stmt = null;
-		
-	
-	public User login(String email, String password) throws SQLException{
-		
-		String sql
-		PreparedStatement preparedStatement = null;
-		ResultSet rs = null;
-		
-    	  User usr = null;
-	  	  return usr;        	  
-          }
-		
-	public User getUserById(int userId) {
-		String sql = "select * from user where iduser=?";
-		PreparedStatement preparedStatement = null;
-		ResultSet rs = null;
-		
-		
-    	  User usr = null;
-          
+|Privacy|Return|Parameter|Description|
+|Public|Instance of UserDao|-|Object constructor|
+
+h3. 3.3.2. @saveAddress@
+
+|Privacy|Return|Parameter|Description|
+|Public|int- Id address|Address||
+
+h4. 3.3.2.1. @saveAddress@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to save an address into the Database|
+|stmt|PreparedStatement|SQL statement command to save an address into the Database|
+|affectedRows|int||
+
+h3. 3.3.3. @update@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|User||
+
+h4. 3.3.3.1. @update@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to update an user into the Database|
+|stmt|PreparedStatement|SQL statement command to update an user into the Database|
+
+h3. 3.3.4. @updateAddress@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Address||
+
+h4. 3.3.4.1. @updateAddress@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to update an user address into the Database|
+|stmt|PreparedStatement|SQL statement command to update an user address into the Database|
+
+h3. 3.3.5. @login@
+
+|Privacy|Return|Parameter|Description|
+|Public|User|String email, String password||
+
+h4. 3.3.5.1. @login@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to...|
+|stmt|PreparedStatement|SQL statement command to ...|
+|rs|ResultSet||
+|usr|User||
+
+h3. 3.3.5. @getUserById@
+
+|Privacy|Return|Parameter|Description|
+|Public|User|int- userId||
+
+h4. 3.3.5.1. @getUserById@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to...|
+|preparedStatement|PreparedStatement|SQL statement command to ...|
+|rs|ResultSet||
+|usr|User||
+	  	
 	
 	public boolean isUserClient(int idUser){
 		String sql = "select 1 from client where user_iduser=?";
@@ -311,11 +335,33 @@ h2. 1.1. Class
 
 h1. 4. OrderDAO
 
-h2. 1.1. Class
+h2. 4.1. Class
 
 |Name|Privacy|Description|
 |OrderDAO|Public|Class to persist the Order object into the Database|
 
+h2. 4.2. Attribute
+
+|Name|Type|Privacy|Description|
+|con|Connection|Private|Object to establish a connection with the Database|
+
+h2. 4.3. Methods
+
+h3. 3.3.1. @OrderDAO@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of OrderDAO|-|Object constructor|
+
+h3. 3.3.2. @insert@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order|Inserts an Order into the Database|
+
+h4. 3.3.2.1. @insert@ variables
+
+|Name|Type|Description|
+|sql|String|SQL query to insert an order into the Database|
+|stmt|PreparedStatement|SQL statement command to insert an order into the Database|
 public class OrderDAO {
 	private Connection con;
 
