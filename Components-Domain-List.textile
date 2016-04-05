@@ -1,6 +1,6 @@
 h1. Introduction
 
-This file shows all domain classes and their attributes. Each attribute has two methods: get and set.
+This file shows all domain classes and their attributes. In every class there is a standard constructor and each attribute has two methods: get and set.
 
 h1. 1. Additional
 
@@ -109,11 +109,11 @@ h2. 8.2. Attribute
 |Name|Type|Privacy|Description|
 |id|int|Private|Attribute to reference the order's id|
 |client|Client|Private|Attribute referencing the client to order|
-|items|HashMap<Product, Integer>|Private|Attribute to reference the products in the order| 
+|items|HashMap<Product, Integer>|Private|Attribute to reference the products in the order|
 |additionals|List<Additional>|Private|Attribute to reference the additional|
 |totalPrice|double|Private|Attribute referencing the total price of the order|
 |receiving|Receiving|Private|??????????|
-|payment|Payment|Private|Attribute referencing the payment type|
+|payment|Payment|Private|Attribute referencing the payment|
 |status|String|Private|Attribute to reference the order status|
 
 h1. 9. Payment
@@ -121,45 +121,51 @@ h1. 9. Payment
 h2. 9.1. Class
 
 |Name|Privacy|Description|
-|Administrator|Public|Class to represent the administrator|
+|Payment|Public|Class to represent the payment|
 
 h2. 9.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the administrator's id|
+|id|int|Private|Attribute to reference the payment's id|
+|paymentType|String|Private|Attribute to reference the payment type|
+|change|String|Private|Attribute to reference the payment change|
 
 h1. 10. Product
 
 h2. 10.1. Class
 
 |Name|Privacy|Description|
-|Administrator|Public|Class to represent the administrator|
+|Product|Public|Class to represent the product|
 
 h2. 10.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the administrator's id|
+|id|int|Private|Attribute to reference the product's id|
+|name|String|Private|Attribute referencing the product's name|
+|price|double|Private|Attribute to reference the product price|
+|imgUrl|String|Private|Attribute referencing the product image url|
+|category|String|Private|Attribute to reference the product category (Sushi, temaki..)|
+|extra|String|Private|Attribute to reference the product extra (Cream cheese, green onion)|
 
 h1. 11. Receiving
 
-h2. 11.1. Class
+h2. 11.1. Interface
 
 |Name|Privacy|Description|
-|Administrator|Public|Class to represent the administrator|
-
-h2. 11.2. Attribute
-
-|Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the administrator's id|
+|Receiving|Public|Interface to describe the Users' methods of receiving their orders.|
 
 h1. 12. User
 
 h2. 12.1. Class
 
 |Name|Privacy|Description|
-|Administrator|Public|Class to represent the administrator|
+|User|Public|Class to represent user|
 
 h2. 12.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the administrator's id|
+|id|int|Private|Attribute to reference the user's id|
+|name|String|Private|Attribute to reference the user's name|
+|email|String|Private|Attribute to reference the user email|
+|password|String|Private|Attribute to reference the user password|
+|phone|String|Private|Attribute to reference the user's phone number|
