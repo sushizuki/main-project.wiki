@@ -1,0 +1,28 @@
+h1. 1. Additional
+
+h2. 1.1. Class
+
+|Name|Privacy|Description|
+|Additional|Public|Class to represent the items that could be added to the order|
+
+h1. 2. Address
+
+h1. 3. Administrator
+
+h1. 4. Client
+
+h1. 5. Collect
+
+h1. 6. Delivery
+
+h1. 7. Message
+
+h1. 8. Order
+
+h1. 9. Payment
+
+h1. 10. Product
+
+h1. 11. Receiving
+
+h1. 12. User
