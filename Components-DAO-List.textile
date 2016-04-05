@@ -108,7 +108,7 @@ h2. 2.2. Attribute
 
 h2. 2.3. Methods
 
-h3. 1.3.1. @ProductDAO@
+h3. 2.3.1. @ProductDAO@
 
 |Privacy|Return|Parameter|Description|
 |Public|Instance of ProductDAO|-|Object constructor|
@@ -124,12 +124,12 @@ h4. 2.3.2.1. @insert@ variables
 |sql|String|SQL command to insert the data into the Database|
 |stmt|PreparedStatement||
 
-h3 2.3.3. @getList@
+h3. 2.3.3. @getList@
 
 |Privacy|Return|Parameter|Description|
 |Public|List of all products|-|Select all products from the Database|
 
-h4 2.3.3.1. @getList@ variables
+h4. 2.3.3.1. @getList@ variables
 
 |Name|Type|Description|
 |sql|String|SQL command to select all products from the Database|
