@@ -1,8 +1,9 @@
 h1. Summary
 
-* 1. AddressDAO
-* 2. Connection
-* 3. ConnectionFactory
+* "1. AddressDAO":#1-addressdao
+* "2. ProductDAO":#2-productdao
+* "3. Connection":#3-connection
+* "4. ConnectionFactory":#4-connectionfactory
 
 h1. 1. AddressDAO
 
