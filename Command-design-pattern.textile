@@ -1,1 +1,7 @@
-h1. Summary
+h1. Introduction
+
+Proposing to organise the project, inside the folder command there are 3 others folders, product command, order command and user command. Each folder contains classes using the design patten command according to the folder title.
+
+"Order Command":https://github.com/sushizuki/main-project/wiki/Order-Commands
+"User Command":https://github.com/sushizuki/main-project/wiki/User-Commands
+"Product Command":https://github.com/sushizuki/main-project/wiki/Product-Commands
