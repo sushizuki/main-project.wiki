@@ -150,15 +150,14 @@ They are not mandatory and should only be used when necessary for further clarif
 
 h4. 1.4.2. HTML, XML Comments
 
-A não ser que se esteja extremamente claro e visível seu início e fim, blocos de fechamento de @<div>@ devem ser seguidos na mesma linha de um comentário indicando qual @<div>@ está sendo fechada. Exemplo:
-
+If it's not clear and visible beginning and end, closing blocks of @<div>@ should be followed in the same line of a comment indicating which @<div>@ is being closed. Example:
 <pre>
     <div class="content">
         ...
     </div><!-- End content--!>
 </pre>
 
-Começo e fim de seções, div ou qualquer bloco lógico-semântico também devem ser descritas, com um comentário visível acima do bloco. Exemplo:
+Beginning and end sections, div or any logical-semantic block must also be described, with a visible comment above the block. Example:
 
 <pre>
     <!--Navigation bar--!>
@@ -191,7 +190,7 @@ For example :
 
 h4. 1.4.4. Javascript Comments
 
-Precisam anteceder funções, variáveis, e blocos de código funcionais (quando necessário) informando brevemente o propósito e/ou como é utilizado. Exemplo:
+Comments must appear before variable functions, and functional blocks of code (as necessary) informing the purpose and/or it is used. Example:
 
 <pre>
     //Check if input's content is a valid email
@@ -201,7 +200,7 @@ Precisam anteceder funções, variáveis, e blocos de código funcionais (quando
     }
 </pre>
 
-Quando uma variável ou função não é extremamente clara sobre seu propósito, deve-se obrigatoriamente utilizar um comentário descritivo.
+When a variable or function is not extremely clear about its purpose, it's mandatory to use a descriptive comment.
 
 <pre>
     // construct a Date from relative date, and offset's time
