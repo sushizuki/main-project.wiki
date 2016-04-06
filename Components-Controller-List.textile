@@ -35,3 +35,89 @@ h4. 1.3.2.1. @doGet@ variables
 |view|RequestDispatcher|??????????????|
 |action|String|????|
 |command|Command|????|
+
+h3. 1.3.3 @doPost@
+
+|Privacy|Return|Parameter|Description|
+|Protected|void|HttpServletRequest, HttpServletResponse|????|
+
+h4. 1.3.3.1. @doPost@ variables
+
+|Name|Type|Description|
+|action|String|??|
+|view|RequestDispatcher|??|
+|product|Product|??|
+|command|Command|??|
+	
+h3. 1.3.4. @processProductForm@
+
+|Privacy|Return|Parameter|Description|
+|processProductForm|Product|HttpServletRequest, HttpServletResponse|
+
+h4. 1.3.4.1. @processProductForm@ variables
+
+|Name|Type|Description|
+|factory|DiskFileItemFactory|??|
+|contextRoot|String|??|
+|upload|ServletFileUpload|???|
+|items|List<FileItem>|???|
+|product|Product|???|
+|iter|Iterator<FileItem>|???|
+|name|String|Variable referencing to the product name|
+|description|String|Variable referencing to the product description|
+|imgUrl|String|Variable referencing to the image url in the project|
+|id|int|Variable referencing to the product id|
+|category|int|Variable referencing to the code that corresponds to the product category|
+|price|double|Variable referencing the product price|
+|fileName|String|??|
+|uploadDir|String|??|
+|saveFile|File|??|
+
+h1. 2. OrderController
+
+h2. 2.1. Class
+
+|Name|Privacy|Description|
+|OrderController|Public|???|
+
+h2. 2.2. Attribute
+
+|Name|Type|Privacy|Description|
+|serialVersionUID|long|Private|???|
+|cf|CommandFactory|Private|???|
+
+h2. 2.3. Methods
+
+h3. 2.3.1. @OrderController@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of OrderController|-|object constructor|
+
+h3. 2.3.2. @doGet@
+
+|Privacy|Return|Parameter|Description|
+|Protected|void|HttpServletRequest, HttpServletResponse|????|
+
+h4. 2.3.2.1. @doGet@ variables
+
+|Name|Type|Description|
+|view|RequestDispatcher|??|
+|session|HttpSession|????|
+|action|String|??|
+|command|Command|??|
+|command2|Command|??|
+
+h3. 2.3.3. @doPost@
+
+|Privacy|Return|Parameter|Description|
+|Protected|void|HttpServletRequest, HttpServletResponse|????|
+
+h4. 2.3.3.2. @doPost@ variables
+
+|Name|Type|Description|
+|view|RequestDispatcher|??|
+|session|HttpSession|????|
+|action|String|??|
+|command|Command|??|
+|command2|Command|??|
+|change|String|??|
