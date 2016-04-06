@@ -17,28 +17,28 @@ h1. Summary
 **** "1.4.1.3. Field comments":#1413-comentários-de-atributos
 *** "1.4.2. HTML, XML comments":#142-comentários-html-xml
 *** "1.4.3. CSS comments":#143-comentários-css
-*** "1.4.4. Comentários Javascript":#144-comentários-javascript
+*** "1.4.4. Javascript Comments":#144-comentários-javascript
 ** "1.5. Statements":#15-statements-declarações
-*** "1.5.1. Número por linha":#151-número-por-linha
-*** "1.5.2. Inicialização":#152-inicialização
-*** "1.5.3. Localização":#153-localização
-*** "1.5.4. Declarações de Classes e Interfaces":#154-declarações-de-classes-e-interfaces
-** "1.6. Práticas de Programação":#16-práticas-de-programação
+*** "1.5.1. Number Per Line":#151-número-por-linha
+*** "1.5.2. Initialization":#152-inicialização
+*** "1.5.3. Placement":#153-localização
+*** "1.5.4. Class and Interface Declarations":#154-declarações-de-classes-e-interfaces
+** "1.6. Programming Practices":#16-práticas-de-programação
 *** "1.6.1. Java":#161-java
-**** "1.6.1.1. Permitindo acesso a Instâncias e Variáveis de Classes":#1611-permitindo-acesso-a-instâncias-e-variáveis-de-classes
-**** "1.6.1.2. Constantes":#1612-constantes
-**** "1.6.1.3. Atribuições de Variáveis":#1613-atribuições-de-variáveis
-**** "1.6.1.4. Valores de Retorno":#1614-valores-de-retorno
-** "1.6. Práticas de Commit":#16-práticas-de-commit
-* "2. Convenções Java .java":#2-convenções-java-java
-** "2.1. Nomenclatura":#21-nomenclatura
-* "3. Convenções Java Server Pages .jsp":#3-convenções-java-server-pages-jsp
-** "3.1. Convenções Hypertext Markup Language HTML (inerentes a JSP)":#31-convenções-hypertext-markup-language-html-inerentes-a-jsp
-** "3.2 Convenções Java Server Pages Standard Tag Library (JSTL)":#32-convenções-java-server-pages-standard-tag-library-jstl 
-* "4. Convenções Cascading Style Sheets .css":#4-convenções-cascading-style-sheets-css
-* "5. Convenções Javascript .js":#5-convenções-javascript-js
-** "5.1. Nomenclatura":#51-nomenclatura
-** "5.2. Formatação de Código":#52-formatação-de-código
+**** "1.6.1.1. Providing Access to Instance and Class Variables":#1611-permitindo-acesso-a-instâncias-e-variáveis-de-classes
+**** "1.6.1.2. Constants":#1612-constantes
+**** "1.6.1.3. Variable Assignments":#1613-atribuições-de-variáveis
+**** "1.6.1.4. Returning Values":#1614-valores-de-retorno
+** "1.6. Commit Practices":#16-práticas-de-commit
+* "2. Java Conventions .java":#2-convenções-java-java
+** "2.1. Nomenclature":#21-nomenclatura
+* "3. Java Server Pages Conventions .jsp":#3-convenções-java-server-pages-jsp
+** "3.1. Hypertext Markup Language HTML Conventions (JSP)":#31-convenções-hypertext-markup-language-html-inerentes-a-jsp
+** "3.2 Java Server Pages Standard Tag Library Conventions (JSTL)":#32-convenções-java-server-pages-standard-tag-library-jstl 
+* "4. Cascading Style Sheets Conventions .css":#4-convenções-cascading-style-sheets-css
+* "5. Javascript Conventions .js":#5-convenções-javascript-js
+** "5.1. Nomenclature":#51-nomenclatura
+** "5.2. Code Formatting":#52-formatação-de-código
 
 h1. Style Sheet
 
