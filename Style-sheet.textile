@@ -292,6 +292,62 @@ When coding Java classes and interfaces, the following formatting rules should b
 
 Methods are separated by a blank line.
 
+h4. 1.5.5 Conditional Structures
+
+Conditional structures are necessarily composed of a conditional block followed by its antagonistic block, even if only one of them performe some action. Example:
+
+<pre>
+    if(statement != null) {
+        statement.close();
+    } else {
+        //nothing to do
+    }
+</pre>
+
+The main flux must be in the conditional block in preference to antagonistic block.
+
+Do not use ternary operator.
+
+@switch case @ should be used in case of nesting conditional blocks.
+
+<pre>
+    //WRONG
+
+    if(command == null){//Invalid command passed, go to default command
+         ...
+    } else {
+        if(command == 1){
+	    ...
+	}
+    }
+</pre>
+
+Do this:
+
+<pre>
+    switch(command){
+        case null:
+            ...
+            break;
+        case 1:
+            ...
+            break;
+        default:
+            ... //or do nothing
+            break;
+    }
+</pre>
+
+h4. 1.5.6 Repetition Structures
+
+* 1. Use @for@ e @while@ in preference to @do @ while, since the latter is less natural to read.
+
+* 2. Initialize the variables inside of the scope statement.
+
+* 3. Do not abbreviate auxiliary variables and accountants variables. Use short and full names.
+
+* 4.Do not use @break@ or @return@ to end the loop.
+
 
 h3. 1.6. Programming Practices
 
@@ -353,6 +409,23 @@ h3. 2.1. Nomenclature
 |Class| The name should be meaningful. The first letter of the word should be capitalized. If there is more than one word,  the first letter of the next word must also be capitalized. Do not use underline and abbreviations.|<pre>class ProductController{}</pre>|
 |Attribute| The name should be meaningful. The first letter of the word must be lower case. If there is more than one word, the first the letter of the next word should be capitalized. Do not use underline and abbreviations.|@private User user;@|
 |Method| The name should be meaningful. The first letter of the word must be lower case. If there is more than one word, the first the letter of the next word should be capitalized. Do not use underline and abbreviations.|<pre>public HttpSession getSession(){}</pre>|
+
+h3. 2.2. Error and Exceptions Handling
+
+Each layer must stick to possible errors and launch the necessary exceptions.
+_Controller_ should properly handle all exceptions and present appropriate messages to the user.
+Use custom exceptions, create your own exceptions and throw them properly, clearly and completely. 
+Do not do it:
+
+<pre>
+    //WRONG
+    try {
+        ...
+    }catch(Exception e){
+        System.err.println("ERROR while processing request: ");
+	e.printStackTrace();
+    }
+</pre>
 
 h2. 3. _Java Server Pages_  Conventions .jsp
 
