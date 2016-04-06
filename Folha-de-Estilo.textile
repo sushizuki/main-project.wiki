@@ -347,6 +347,14 @@ Faça desta forma:
 
 h4. 1.5.6 Estruturas de Repetição
 
+* 1. Use @for@ e @while@ em preferência a @do while@, pois este último é menos natural à leitura.
+
+* 2. Inicialize as variáveis dentro do escopo de declaração.
+
+* 3. Não abrevie variáveis auxiliares e contadoras. Utilize nomes claros e completos.
+
+* 4. Não faça uso de @break@ ou @return@ para finalizar o loop.
+
 h3. 1.6. Práticas de Programação
 
 h4. 1.6.1. Java
@@ -388,7 +396,7 @@ O correto é:
   public Command getCommand(String name) {
     Command command = null;   
     if (this.commands.containsKey(name)) {
-      command = this.commands.get(name);
+       command = this.commands.get(name);
     }
     return command;
   }
@@ -411,6 +419,18 @@ h3. 2.1. Nomenclatura
 h3. 2.2. Tratamento de Erros e Exceções
 
 Cada camada deve se ater aos possíveis erros e lançar as devidas exceções.
+ _Controller_ deverá tratar adequadamente todas as exceções e apresentar mensagens adequadas ao usuário.
+Use exceções personalizadas, crie suas próprias exceções e lance-as adequadamente, de forma clara e completa. Não faça isso:
+
+<pre>
+    //WRONG
+    try {
+        ...
+    }catch(Exception e){
+        System.err.println("ERROR while processing request: ");
+	e.printStackTrace();
+    }
+</pre>
 
 h2. 3. Convenções _Java Server Pages_ .jsp
 
