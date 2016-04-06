@@ -1,6 +1,7 @@
 h1. Introduction
 
 This file is reponsible to list all components from the package Controller, however inside these package there is a folder called: command. Which is named that way because contains the classes applying the design pattern 'Command'.
+"Command folder":https://github.com/sushizuki/main-project/wiki/Command-design-pattern
 
 h1. 1. ProductController
 
