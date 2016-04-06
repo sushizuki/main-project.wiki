@@ -24,3 +24,49 @@ h3. 1.2.2. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
 |Public|String|-|???|
+
+h1. 2. CommandFactory
+
+h2. 2.1. Class
+
+|Name|Privacy|Description|
+|CommandFactory|Public|????|
+
+h2. 2.2. Attribute
+
+|Name|Type|Privacy|Description|
+|commands|HashMap<String, Command>|Private|???|
+
+h2. 2.3. Methods
+
+h3. 2.3.1. @CommandFactory@
+
+|Privacy|Return|Parameter|Description|
+|Private|-|-|???|
+
+h3. 2.3.2. @addCommand@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String e Command|???|
+
+h3. 2.3.3. @getCommand@
+
+|Privacy|Return|Parameter|Description|
+|Public|Command|String|??|
+
+h3. 2.3.4. @listCommands@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|??|
+
+h3. 2.3.5. @init@
+
+|Privacy|Return|Parameter|Description|
+|Public|CommandFactory|-|???|
+
+h4. 2.3.5.1 @init@ variables
+
+|Name|Type|Description|
+|cf|CommandFactory|??|
+
+
