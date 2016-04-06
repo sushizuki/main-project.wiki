@@ -213,7 +213,7 @@ h3. 1.5. _Statements_
 
 h4. 1.5.1. Number Per Line
 
-One declaration per line is recommended since it encourages commenting.. 
+One declaration per line is recommended since it encourages commenting. 
 For example: 
 
 <pre>
@@ -230,7 +230,7 @@ Don't do it:
 
 h4. 1.5.2. Initialization
 
-Try to initialize local variables where they're declared.
+Try to initialize local variables where they're declared. For example:
 
 <pre>
    private int id = 0; // product code 
@@ -241,7 +241,7 @@ Try to initialize local variables where they're declared.
 
 h4. 1.5.3. Placement
 
-Put declarations only at the beginning of blocks. Don't wait to declare variables until their first use; 
+Put declarations only at the beginning of blocks. Don't wait to declare variables until their first use; For example:  
 
 <pre>
    void doGet(HttpServletRequest request, HttpServletResponse response){
@@ -343,22 +343,22 @@ The correct way is:
 </pre>
          
 
-h3. 1.7. Práticas de _commit_
+h3. 1.7. Commit Practices
 
-Todos os commits devem ser escritos em inglês com um comentário sucinto informando o que foi alterado.
+All commits should be written in English with a brief comment stating what has changed.
 
-h2. 2. Convenções Java .java
+h2. 2. Java Conventions .java
 
-h3. 2.1. Nomenclatura
+h3. 2.1. Nomenclature
 
-|Tipo|Descrição|Exemplo|
-|Classe|O nome deve ser significativo. A primeira letra da palavra deve ser maiúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte também deve ser maiúscula. Não utilizar underline e abreviações.|<pre>class ProductController{}</pre>|
-|Atributo|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|@private User user;@|
-|Método|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|<pre>public HttpSession getSession(){}</pre>|
+|Type|Description|Example|
+|Class| The name should be meaningful. The first letter of the word should be capitalized. If there is more than one word,  the first letter of the next word must also be capitalized. Do not use underline and abbreviations.|<pre>class ProductController{}</pre>|
+|Attribute| The name should be meaningful. The first letter of the word must be lower case. If there is more than one word, the first the letter of the next word should be capitalized. Do not use underline and abbreviations.|@private User user;@|
+|Method| The name should be meaningful. The first letter of the word must be lower case. If there is more than one word, the first the letter of the next word should be capitalized. Do not use underline and abbreviations.|<pre>public HttpSession getSession(){}</pre>|
 
-h2. 3. Convenções _Java Server Pages_ .jsp
+h2. 3. _Java Server Pages_  Conventions .jsp
 
-h3. 3.1. Convenções _Hypertext Markup Language HTML_ (inerentes a JSP) 
+h3. 3.1. _Hypertext Markup Language HTML_  Conventions (JSP) 
 
 Utilizar sempre a tag DOCTYPE (tipo do documento) na primeira linha.
 
