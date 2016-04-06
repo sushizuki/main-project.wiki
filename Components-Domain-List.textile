@@ -1,4 +1,4 @@
-h1. Sumário
+h1. Summary
 
 * "1. Additional":#1-additional
 * "2. Address":#2-address
