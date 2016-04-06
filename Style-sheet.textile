@@ -266,15 +266,15 @@ The one exception to the rule is indexes of for loops, which in Java can be decl
 </pre>
 
 
-h4. 1.5.4. Declarações de Classes e Interfaces
+h4. 1.5.4. Class and Interface Declarations
 
-Ao codificar as classes e interfaces Java, as seguintes regras de formatação devem ser seguidas:
+When coding Java classes and interfaces, the following formatting rules should be followed:
 
-   * 1. Não há espaço entre um nome do método e o parêntese"(" para começar sua lista de parâmetros. 
+   * 1. No space between a method name and the parenthesis "(" starting its parameter list. 
 
-   * 2. Abrir chaves "{" aparece no final da mesma linha que o comando de declaração da classe. 
+   * 2. Open brace "{" appears at the end of the same line as the declaration statement. 
 
-   * 3. Chave de fechamento "}" inicia uma linha por si só recuado para coincidir com a sua declaração de abertura correspondente, exceto quando é uma declaração nula a "}" deve aparecer imediatamente após o "{"
+   * 3. Closing brace "}" starts a line by itself indented to match its corresponding opening statement, except when it is a null statement the "}" should appear immediately after the "{".
 
 <pre>
         public Client(Address address){
@@ -292,34 +292,34 @@ Ao codificar as classes e interfaces Java, as seguintes regras de formatação d
 </pre>
 
 
-Os métodos são separados por uma linha em branco
+Methods are separated by a blank line.
 
 
-h3. 1.6. Práticas de Programação
+h3. 1.6. Programming Practices
 
 h4. 1.6.1. Java
  
-h5. 1.6.1.1. Permitindo acesso a instâncias e variáveis de classes
+h5. 1.6.1.1. Providing Access to Instance and Class Variables
 
-Não faça nenhuma instância ou variáveis de classes publicas sem um bom motivo.  
+Don't make any instance or class variable public without good reason.  
 
-Um exemplo do uso apropriado  de  variáveis públicas é o caso em que a classe é essencialmente uma estrutura de dados, sem comportamento. Em outras palavras, se você teria usado uma struct em vez de uma classe, então é apropriado fazer variáveis públicas.
+One example of appropriate public instance variables is the case where the class is essentially a data structure, with no behavior. In other words, if you would have used a struct instead of a class (if Java supported struct), then it's appropriate to make the class's instance variables public.
 
-h5. 1.6.1.2. Constantes
+h5. 1.6.1.2. Constants
 
-Constantes numéricas não devem ser codificadas diretamente, com exceção de -1, 0, e 1. Estes podem aparecer dentro em foor loops como valores de contagem.   
+Numerical constants (literals) should not be coded directly, except for -1, 0, and 1, which can appear in a for loop as counter values.  
 
-h5. 1.6.1.3. Atribuições de variáveis
+h5. 1.6.1.3. Variable Assignments
 
-Evite atribuir o mesmo valor para várias variáveis em uma mesma instrução. Isso dificulta legibilidade do código.
+Avoid assigning several variables to the same value in a single statement. It is hard to read.
 
-Não use o operador de atribuição em um lugar onde ele pode ser facilmente confundido com o operador de igualdade.
+Do not use the assignment operator in a place where it can be easily confused with the equality operator.
 
 
-h5. 1.6.1.4. Valores de retorno
+h5. 1.6.1.4. Returning Values
 
-Toda função deve conter apenas um retorno no final do seu escopo.
-Não faça o exemplo a seguir:
+Every function should contain only one return at the end of its scope.
+Don't do as the following example:
 
 <pre>
   public Command getCommand(String name) {
@@ -330,7 +330,7 @@ Não faça o exemplo a seguir:
   }
 </pre>          
 
-O correto é: 
+The correct way is: 
 
 <pre>
   public Command getCommand(String name) {
