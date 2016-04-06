@@ -209,12 +209,12 @@ Quando uma variável ou função não é extremamente clara sobre seu propósito
     var time = new Date(relative_date);
 </pre>
 
-h3. 1.5. _Statements_ (Declarações)
+h3. 1.5. _Statements_ 
 
-h4. 1.5.1. Número por linha
+h4. 1.5.1. Number Per Line
 
-Faça uma declaração por linha para facilitar quando for necessário comentar. 
-Como por exemplo: 
+One declaration per line is recommended since it encourages commenting.. 
+For example: 
 
 <pre>
    private int id; // product code 
@@ -222,15 +222,15 @@ Como por exemplo:
    private String description; // description of the product
 </pre>
 
-Não faça isso:
+Don't do it:
 
 <pre>
    private String name, description; // WRONG! 
 </pre>
 
-h4. 1.5.2. Inicialização
+h4. 1.5.2. Initialization
 
-Sempre inicialize variáveis quando declaradas.
+Try to initialize local variables where they're declared.
 
 <pre>
    private int id = 0; // product code 
@@ -239,9 +239,9 @@ Sempre inicialize variáveis quando declaradas.
    
 </pre>
 
-h4. 1.5.3. Localização
+h4. 1.5.3. Placement
 
-Todas as declarações devam ser feitas no início dos blocos em que serão utilizadas. 
+Put declarations only at the beginning of blocks. Don't wait to declare variables until their first use; 
 
 <pre>
    void doGet(HttpServletRequest request, HttpServletResponse response){
@@ -258,7 +258,7 @@ Todas as declarações devam ser feitas no início dos blocos em que serão util
 </pre>
 
 
-A única exceção para regra acima são índices de for loops, que em Java podem ser declarados dentro do próprio for: 
+The one exception to the rule is indexes of for loops, which in Java can be declared in the for statement: 
 
 
 <pre>
