@@ -1,5 +1,15 @@
 !https://github.com/sushizuki/main-project/blob/master/WebContent/img/sushi/sushizuki-logo.png!
 
+h1. Folha de Estilos
+
+Este documento descreve os padrões, convenções, práticas e técnicas de código para desenvolvimento do projeto Sushizuki. 
+
+Para qualquer item não coberto aqui deve ser consultado as seguintes fontes:
+* "Convenções de código Java":http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html
+* "Convenções Java Server Pages":http://www.oracle.com/technetwork/articles/javase/code-convention-138726.html
+* "Convenções Web por W3C":https://www.w3.org/standards/
+* "Convenções Web pela Mozilla Development Network":https://developer.mozilla.org/en-US/docs/Web_Standards
+
 h1. Sumário
  
 * "1. Convenções Gerais":#1-convenções-gerais
@@ -42,16 +52,6 @@ h1. Sumário
 * "5. Convenções Javascript .js":#5-convenções-javascript-js
 ** "5.1. Nomenclatura":#51-nomenclatura
 ** "5.2. Formatação de Código":#52-formatação-de-código
-
-h1. Guia de Estilos
-
-Este documento descreve os padrões, convenções, práticas e técnicas de código para desenvolvimento do projeto Sushizuki. 
-
-Para qualquer item não coberto aqui deve ser consultado as seguintes fontes:
-* "Convenções de código Java":http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html
-* "Convenções Java Server Pages":http://www.oracle.com/technetwork/articles/javase/code-convention-138726.html
-* "Convenções Web por W3C":https://www.w3.org/standards/
-* "Convenções Web pela Mozilla Development Network":https://developer.mozilla.org/en-US/docs/Web_Standards
 
 h2. 1. Convenções Gerais
 
