@@ -377,15 +377,15 @@ Blank lines should be used only to separate logical blocks.
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/blocosHTML.png!
 
-Tentar ao máximo abrir e fechar os elementos na mesma linha, caso não caiba em uma única linha na tela, é preciso quebrar em mais linhas e abrir o elemento na mesma linha em que se inicia e fechar o elemento na mesma linha que se encerra o elemento. Exceto quando há dentro do elemento, mais de um elemento. Fazer da legibilidade uma regra.
+Try your best to open and close the elements on the same line. If this is not possible, you need to break into more lines and open the element in the same line that starts and close the element on the same line that contains the element. Except when there is inside of the element more than one element. Make readability a rule.
 
-* Elemento abrindo e fechando na mesma linha
+* Opening and closing element on the same line
 @<p>Telefone: 88485738</p>@
-* Elemento em mais de uma linha
+* Element is in more than one row
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/elementoGrande.png!
 
-* Elemento com mais de um elemento dentro
+* Element with more than one component
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/muitosElemento.png!
 
