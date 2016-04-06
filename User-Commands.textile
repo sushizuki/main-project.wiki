@@ -1,0 +1,90 @@
+h1. Summary
+
+* "1. DoLogin":#1-dologin
+* "2. ProductDAO":#2-productdao
+* "3. UserDao":#3-userdao
+* "4. OrderDao":#4-orderdao
+* "5. Connection":#5-connection
+* "6. ConnectionFactory":#6-connectionfactory
+
+h1. 1. DoLogin
+
+h2. 1.1. Class
+
+|Name|Privacy|Description|
+|DoLogin|Public|Class to persist the Address object into the Database|
+
+h2. 1.2. Attribute
+
+|Name|Type|Privacy|Description|
+|userDao|UserDAO|Private||
+|user|User|Private||
+|password|String|Private||
+|email|String|Private||
+|pageToRedirect|String|Private||
+
+h2. 1.3. Methods
+
+h3. 1.3.1. @DoLogin@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of DoLogin|-|Object constructor|
+
+h3. 1.3.2. @getUser@
+
+|Privacy|Return|Parameter|Description|
+|Public|User|-||
+
+h3. 1.3.3. @setPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String- Page||
+
+h3. 1.3.4. @setEmail@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String- email||
+
+h3. 1.3.5. @setPassword@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String- password||
+
+h3. 1.3.6. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-||
+
+h3. 1.3.6. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-||
+ 
+public class CheckUserLogged implements Command 
+	
+	private User user;
+	private HttpSession session;
+	private String pageToRedirect;
+
+	public CheckUserLogged() 
+	public void setSession(HttpSession s)
+	public HttpSession getSession()
+	public void setPageToRedirect(String pageToRedirect)
+	public User getUser()
+	@Override
+	public void execute() throws Exception 
+	@Override
+	public String getPageToRedirect() 
+
+public class DoLogout implements Command {
+	
+	String pageToRedirect;
+	HttpSession session;
+
+	public DoLogout() 
+	public void setSession(HttpSession s)
+	@Override
+	public void execute() throws Exception
+	@Override
+	public String getPageToRedirect() 
+
