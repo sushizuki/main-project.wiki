@@ -2,10 +2,7 @@ h1. Summary
 
 * "1. DoLogin":#1-dologin
 * "2. CheckUserLogged":#2-checkuserlogged
-* "3. UserDao":#3-userdao
-* "4. OrderDao":#4-orderdao
-* "5. Connection":#5-connection
-* "6. ConnectionFactory":#6-connectionfactory
+* "3. DoLogout":#3-dologout
 
 h1. 1. DoLogin
 
@@ -110,16 +107,39 @@ h3. 2.3.8. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
 |Public|String|-||
-	
-public class DoLogout implements Command {
-	
-	String pageToRedirect;
-	HttpSession session;
 
-	public DoLogout() 
-	public void setSession(HttpSession s)
-	@Override
-	public void execute() throws Exception
-	@Override
-	public String getPageToRedirect() 
+h1. 3. DoLogout
 
+h2. 3.1. Class
+
+|Name|Privacy|Description|
+|DoLogout|Public||
+
+h2. 3.2. Attribute
+
+|Name|Type|Privacy|Description|
+|pageToRedirect|String|Private||
+|session|HttpSession|Private||
+
+
+h2. 3.3. Methods
+
+h3. 3.3.1. @DoLogout@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of DoLogout|-|Object constructor|
+
+h3. 3.3.2. @setSession@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|HttpSession||
+	
+h3. 2.3.3. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-||
+
+h3. 2.3.4. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-||
