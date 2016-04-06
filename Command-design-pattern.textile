@@ -5,3 +5,22 @@ Proposing to organise the project, inside the folder command there are 3 others 
 "Order Command":https://github.com/sushizuki/main-project/wiki/Order-Commands
 "User Command":https://github.com/sushizuki/main-project/wiki/User-Commands
 "Product Command":https://github.com/sushizuki/main-project/wiki/Product-Commands
+
+h1. 1. Command
+
+h2. 1.1. Interface
+
+|Name|Privacy|Description|
+|Command|Public|????|
+
+h2. 1.2. Methods
+
+h3. 1.2.1. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|???|
+
+h3. 1.2.2. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|???|
