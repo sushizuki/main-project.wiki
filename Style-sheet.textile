@@ -411,23 +411,23 @@ h2. 4. _Cascading Style Sheets_ Conventions .css
 
 Always make use of bootstrap column structure, that are implemented by classes, "col-md-_colunas_", "col-sm-_colunas_", "col-xs-_colunas_" in divs, where columns is an integer between 1 and 12 representing how many columns are used in a conventional desktop screen (md), tablet (sm), celular (xs), respectively. See: "http://getbootstrap.com/css/#grid-options":Bootstrap CSS Grids
 
-É preferível agrupar todo o código CSS em áreas relacionadas, de forma a centralizar os estilos para facilitar manutenção. Por exemplo, não espalhar pelo começo, meio e fim do arquivo css códigos que modificam o menu, o apropriado é reunir todo o código semelhante, fazer um agrupamento semântico e devidamente comentar o bloco.
+It is preferable to group all the CSS code in related areas, to centralize styles and easy maintenance. For example, do not spread through the beginning, middle and end of the css file codes that change the menu, the appropriate is to gather all similar code, make a semantic grouping and properly comment on the block.
 
 
-h2. 5. Convenções Javascript .js
+h2. 5. Javascript Conventions .js
 
-h3. 5.1. Nomenclatura
+h3. 5.1. Nomenclature
 
-|Tipo|Descrição|Exemplo|
-|Funções|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|<pre>function setHookCallBack(){}</pre>|
-|Variáveis|O nome deve ser significativo. A primeira letra da palavra deve ser minúscula, caso haja mais de uma palavra a primeira letra da palavra seguinte deve ser maiúscula. Não utilizar underline e abreviações.|var hookCallBack|
-|Constantes|O nome deve ser significativo.Todas as letras devem ser maiúsculas,caso haja mais de uma palavra, elas devem ser separadas por underline |<pre> CONST_VALUE</pre>|
-|Nomes de Arquivos|O nome deve sempre ser minúsculo para evitar confusões em plataformas case-sensitive, caso haja mais de uma palavra, elas devem ser separadas por um hífen "-" |<pre> main-menu.js </pre>|
+|Type|Description|Example|
+|Functions| The name should be meaningful. The first letter of the word must be lowercase. If there is more than one word, the first the letter of the next word should be capitalized. Do not use underline and abbreviations..|<pre>function setHookCallBack(){}</pre>|
+|Variables| The name should be meaningful. The first letter of the word must be lower case. If there is more than one word, the first the letter of the next word should be capitalized. Do not use underline and abbreviations.|var hookCallBack|
+|Constants|The name should be meaningful. All letters should be capitalized, if there is more than one word, they should be separated by underscores |<pre> CONST_VALUE</pre>|
+|File Name| The name should always be lowercase to avoid confusion in case-sensitive platforms, if more than one word, they must be separated by a hyphen "-" |<pre> main-menu.js </pre>|
 
 
-h3. 5.2. Formatação de Código
+h3. 5.2. Code Formatting
 
-- Chaves: Sempre abra chaves "{" na mesma linha que o comando de declaração da classe ou função. Faça como o exemplo: 
+- Braces: Always open braces "{" in the same line as the declaration statement of the class or function. Like the example:
 
 <pre>
    function isDate(){
@@ -435,6 +435,6 @@ h3. 5.2. Formatação de Código
 
 </pre> 
 
-- Parênteses: Devem ser usados com moderação e apenas quando requerido pela sintaxe e semântica, e nunca use parênteses para operadores unários, como delete, typeof e void. 
+- Parentheses: They should be used sparingly and only when required by the syntax and semantics, and never use parentheses for unary operators such as delete, typeof and void. 
 
-- Strings: Para consistência use aspas simples (') em vez de aspas duplas (").
+- Strings: For consistency use single quotes ( ') instead of double quotes ( ").
