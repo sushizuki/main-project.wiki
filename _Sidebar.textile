@@ -17,8 +17,6 @@
 # "Especificação Suplementar":https://github.com/sushizuki/main-project/wiki/Especificação-Suplementar
 # "Documento de Regras de Negócio":https://github.com/sushizuki/main-project/wiki/Regras-de-Negócio
 # "Folha de Estilo":https://github.com/sushizuki/main-project/wiki/Folha-de-Estilo
-# "Style Sheet":https://github.com/sushizuki/main-project/wiki/Style-sheet
-# "Components List":https://github.com/sushizuki/main-project/wiki/Components-List
 
 *Fase de Elaboração*
 # "Modelo de Banco de Dados":https://github.com/sushizuki/main-project/wiki/Modelo-de-Banco-de-Dados
@@ -28,3 +26,7 @@
 # "Contrato de Operações":https://github.com/sushizuki/main-project/wiki/Contrato-de-Operações
 # "Documento de Arquitetura":https://github.com/sushizuki/main-project/wiki/Documento-de-Arquitetura
 # "Padrões de Projeto":https://github.com/sushizuki/main-project/wiki/Padrões-de-Projeto
+
+*Documents in English*
+# "Style Sheet":https://github.com/sushizuki/main-project/wiki/Style-sheet
+# "Components List":https://github.com/sushizuki/main-project/wiki/Components-List
