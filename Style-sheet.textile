@@ -145,11 +145,10 @@ Must preceed the method and constructor declarations. The first line must have t
     }
 </pre>
 
-h5. 1.4.1.3. Comentários de Atributos
+h5. 1.4.1.3. Attributes Comments 
+They are not mandatory and should only be used when necessary for further clarification of the attribute.
 
-Não são obrigatórios e devem somente ser utilizados quando necessário maior esclarecimento a respeito do atributo.
-
-h4. 1.4.2. Comentários HTML, XML
+h4. 1.4.2. HTML, XML Comments
 
 A não ser que se esteja extremamente claro e visível seu início e fim, blocos de fechamento de @<div>@ devem ser seguidos na mesma linha de um comentário indicando qual @<div>@ está sendo fechada. Exemplo:
 
@@ -168,7 +167,7 @@ Começo e fim de seções, div ou qualquer bloco lógico-semântico também deve
     </nav><!--End navigation bar --!>
 </pre> 
 
-h4. 1.4.3. Comentários CSS
+h4. 1.4.3. CSS Comments
 
 Group sections by a comment with the name of the section.
 Separate sections with new line.
@@ -360,21 +359,21 @@ h2. 3. _Java Server Pages_  Conventions .jsp
 
 h3. 3.1. _Hypertext Markup Language HTML_  Conventions (JSP) 
 
-Utilizar sempre a tag DOCTYPE (tipo do documento) na primeira linha.
+Always use the DOCTYPE(document type) tag in the first row.
 
 @<!DOCTYPE HTML>@
 
-As tags devem ser escritas em letras minúsculas, com exceção da tag DOCTYPE, que por convenção geral utiliza-se maiúscula.
+The tags must be written in lowercase, except the DOCTYPE tag, which in general convention is used uppercase.
 
 @<button>Confirmar Pedido</button>@
 
-Todas as tags devem ser fechadas (</>), inclusive meta tags e outras tags compostas somente de uma única combinação de <>.
+All tags should be closed (</>), including meta tags and other tags that are only composed of a unique combination of <>.
 
 @<p>Informe a data e horário para coleta do seu pedido.</p>@
 
 @<meta charset="utf-8" />@
 
-Linhas em branco devem ser utilizadas apenas para separar blocos lógicos. 
+Blank lines should be used only to separate logical blocks.
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/blocosHTML.png!
 
