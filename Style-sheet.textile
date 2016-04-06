@@ -389,7 +389,7 @@ Try your best to open and close the elements on the same line. If this is not po
 
 !https://github.com/sushizuki/main-project/blob/master/ImagesWIKI/muitosElemento.png!
 
-Agrupar com um comentário a inserção dos arquivos Javascript ao final do documento antes da tag de fechamento de body @</body>@. Caso não esteja explícito a funcionalidade que o arquivo javascript inserido produz, utilizar um comentário para informação. Exemplo:
+Group with a comment the insertion of Javascript at the end of the document,  before the body closing tag </ body>. If not explicit the functionality that the inserted javascript file produces, use a comment for information. Example:
 
 <pre>
     <!-- Javascripts -->
@@ -398,18 +398,18 @@ Agrupar com um comentário a inserção dos arquivos Javascript ao final do docu
     <script src="js/jquery.sequence-min.js"></script> <!-- Slider -->
 </pre>
 
-h3. 3.2. Convenções _Java Server Pages Standard Tag Library_ (JSTL)  
+h3. 3.2. _Java Server Pages Standard Tag Library_ Conventions (JSTL)  
 
-Tag libs devem sempre ser declaradas no início do arquivo, após a tag de encoding do JSP:
+Tag libs should always be declared at the beginning of the file, after encoding tag of JSP:
 
 <pre>
     <%@page contentType="text/html; charset=UTF-8" %>
     <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
 </pre>
 
-h2. 4. Convenções _Cascading Style Sheets_ .css
+h2. 4. _Cascading Style Sheets_ Conventions .css
 
-Deve-se sempre fazer uso da estrutura de colunas do bootstrap, implementada através das classes "col-md-_colunas_", "col-sm-_colunas_", "col-xs-_colunas_" em divs, em que _colunas_ é um inteiro entre 1 e 12 representando quantas colunas serão utilizadas em uma tela desktop convencional (md), tablet (sm), celular (xs), respectivamente. Ver: "http://getbootstrap.com/css/#grid-options":Bootstrap CSS Grids
+Always make use of bootstrap column structure, that are implemented by classes, "col-md-_colunas_", "col-sm-_colunas_", "col-xs-_colunas_" in divs, where columns is an integer between 1 and 12 representing how many columns are used in a conventional desktop screen (md), tablet (sm), celular (xs), respectively. See: "http://getbootstrap.com/css/#grid-options":Bootstrap CSS Grids
 
 É preferível agrupar todo o código CSS em áreas relacionadas, de forma a centralizar os estilos para facilitar manutenção. Por exemplo, não espalhar pelo começo, meio e fim do arquivo css códigos que modificam o menu, o apropriado é reunir todo o código semelhante, fazer um agrupamento semântico e devidamente comentar o bloco.
 
