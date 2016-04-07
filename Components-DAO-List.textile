@@ -301,54 +301,54 @@ h4. 3.3.5.1. @login@ variables
 |rs|ResultSet|Result set of the SQL command above|
 |usr|User|User found|
 
-h3. 3.3.5. @getUserById@
+h3. 3.3.6. @getUserById@
 
 |Privacy|Return|Parameter|Description|
-|Public|User|int- userId||
+|Public|User|int- userId|User's id to be searched|
 
-h4. 3.3.5.1. @getUserById@ variables
+h4. 3.3.6.1. @getUserById@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to...|
-|preparedStatement|PreparedStatement|SQL statement command to ...|
-|rs|ResultSet||
-|usr|User||
+|sql|String|SQL query to select an user based on the parameter|
+|preparedStatement|PreparedStatement|SQL statement command to select the user|
+|rs|ResultSet|Result set of the SQL command above|
+|usr|User|User found|
 
 h3. 3.3.6. @isUserClient@
 
 |Privacy|Return|Parameter|Description|
-|Public|Boolean|int- User Id||
+|Public|Boolean|int- User Id|Client's id to be checked|
 
 h4. 3.3.6.1. @isUserClient@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to...|
-|preparedStatement|PreparedStatement|SQL statement command to ...|
-|rs|ResultSet||
+|sql|String|SQL query to select (if exists) a client user|
+|preparedStatement|PreparedStatement|SQL statement command to check if it's a client user|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 3.3.7. @getClientById@
 
 |Privacy|Return|Parameter|Description|
-|Private|Client|int- User Id||
+|Private|Client|int- User Id|Client's id to be searched|
 
 h4. 3.3.7.1. @getClientById@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to...|
-|preparedStatement|PreparedStatement|SQL statement command to ...|
-|rs|ResultSet||
+|sql|String|SQL query to select the client according to the parameter|
+|preparedStatement|PreparedStatement|SQL statement command to the query above|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 3.3.8. @getAdmById@
 
 |Privacy|Return|Parameter|Description|
-|Private|Administrator|int- User Id||
+|Private|Administrator|int- User Id|Administrator's id to be searched|
 
 h4. 3.3.7.1. @getAdmById@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to...|
-|preparedStatement|PreparedStatement|SQL statement command to ...|
-|rs|ResultSet||
+|sql|String|SQL query to select the administrator according to the parameter|
+|preparedStatement|PreparedStatement|SQL statement command to the query above|
+|rs|ResultSet|Result set of the SQL command above|
 
 h1. 4. OrderDAO
 
@@ -372,214 +372,214 @@ h3. 4.3.1. @OrderDAO@
 h3. 4.3.2. @saveDeliveryAddress@
 
 |Privacy|Return|Parameter|Description|
-|Public|int - |Address||
+|Public|int - |Address|Saves the delivery address of the order and returns it's saved id|
 
 h4. 4.3.2.1. @saveDeliveryAddress@ variables
 
 |Name|Type|Description|
-|addressDao|AddressDAO||
-|addr|Address||
+|addressDao|AddressDAO|Object to persist the order's delivery address|
+|addr|Address|Address object associated to the order|
 
 h3. 4.3.3. @getReceivingFromOrder@
 
 |Privacy|Return|Parameter|Description|
-|Private|Receivin |int- addressId||
+|Private|Receivin |int- addressId|Returns the saved sort of receiving of the order (Collect or Delivery)|
 
 h4. 4.3.3.1. @getReceivingFromOrder@ variables
 
 |Name|Type|Description|
-|address|String||
-|cep|String||
-|complement|String||
-|sql|String||
-|r|Receivin||
-|stmt|PreparedStatement||
-|rs|ResultSet||
-|add|Address||
+|address|String|Full address description|
+|cep|String|Postal code of the address|
+|complement|String|Complement of the address|
+|sql|String|SQL query to select the address from the database|
+|r|Receiving|Object type for the saved receiving way (Delivery or Collect)|
+|stmt|PreparedStatement|SQL command to select the receiving way and their details|
+|rs|ResultSet|Result set of the SQL command above|
+|add|Address|Address object instantiated with the result set|
 
 
 h3. 4.3.4. @savePayment@
 
 |Privacy|Return|Parameter|Description|
-|Private|int- |Paymant||
+|Private|int- |Paymant|Save into the Database the payment details of the order|
 
 h4. 4.3.4.1. @savePayment@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
-|affectedRows|int||
+|sql|String|SQL query to insert the row of the payment details into the database|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|affectedRows|int|Stores the number of tuples saved into the database|
 
 h3. 4.3.5. @insert@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Order||
+|Public|void|Order|Insert a new Order into the Database|
 
 h4. 4.3.5.1. @insert@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
-|affectedRows|int||
+|sql|String|SQL query to insert an order into the databse|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|affectedRows|int|Stores the number of tuples saved into the database|
 
 h3. 4.3.6. @saveProductsToOrder@
 
 |Privacy|Return|Parameter|Description|
-|Private|void|Order||
+|Private|void|Order|Associates the products selected by the client to the order being requested|
 
 h4. 4.3.6.1. @saveProductsToOrder@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
-|qtd|int||
+|sql|String|SQL query to insert into the table of the Database the Ids of the products and the id of the order|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|qtd|int|Quantity of the product asked in the order|
 
 h3. 4.3.7. @saveAdditionalsToOrder@
 
 |Privacy|Return|Parameter|Description|
-|Private|void|Order||
+|Private|void|Order|Associates the selected additionals to the order|
 
 h4. 4.3.7.1. @saveAdditionalsToOrder@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
+|sql|String|SQL query to insert into the table of the Database the Ids of the additionals and the id of the order|
+|stmt|PreparedStatement|SQL command to perform the above query|
 
 h3. 4.3.8. @setExtraFromProductsInOrder@
 
 |Privacy|Return|Parameter|Description|
-|Private|HashMap<Product,Integer>|HashMap<Product,Integer>, Order||
+|Private|HashMap<Product,Integer>|HashMap<Product,Integer>, Order|Assign extras for products of an order|
 
 h4. 4.3.8.1. @setExtraFromProductsInOrder@ variables
 
 |Name|Type|Description|
-|p|Product||
-|c2|Connection||
-|sql|String||
-|stmt|PreparedStatement||
-|rs|ResultSet||
-|mapProductList|HashMap<Product,Integer>||
+|p|Product|Product which may have an extra to be assigned|
+|c2|Connection|Object to establish a connection with the Database|
+|sql|String|SQL query to insert into the databse the ids of extras and the id of the products int the order|
+|stmt|PreparedStatement|SQL command to perform the query above|
+|rs|ResultSet|Result set of the SQL command above|
+|mapProductList|HashMap<Product,Integer>|Map of products and extras assigned|
 
 h3. 4.3.9. @getProductsFromOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|HashMap<Product,Integer>|Order||
+|Public|HashMap<Product,Integer>|Order|Get products and their quantities from an order from the Database|
 
 h4. 4.3.9.1. @getProductsFromOrder@ variables
 
 |Name|Type|Description|
-|c|Connection||
-|prodDao|ProductDAO||
-|map|HashMap<Product,Integer>||
-|sql|String||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|c|Connection|Object to establish a connection with the Database|
+|prodDao|ProductDAO|Object to persist Product info into the Database|
+|map|HashMap<Product,Integer>|Map of product and their quantities in a order|
+|sql|String|SQL query to select products and their quantities in a order from the Database|
+|stmt|PreparedStatement|SQL command to perform the query above|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 4.3.10. @assignAdditionalsToOrder@
 
 |Privacy|Return|Parameter|Description|
-|Private|List<Adicional>|Order||
+|Private|List<Adicional>|Order|Assign selected additionals to the order|
 
 h4. 4.3.10.1. @assignAdditionalsToOrder@ variables
 
 |Name|Type|Description|
-|c2|Connection||
-|list|List<Addicional>||
-|sql|String||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|c2|Connection|Object to establish a connection with the Database|
+|list|List<Additional>|List of additionals assigned to the order|
+|sql|String|SQL query to insert into the databse the ids of additionals and the id of the order|
+|stmt|PreparedStatement|SQL command to perform the above SQL query|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 4.3.11. @getList@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<Order>|-||
+|Public|List<Order>|-|Get a list of all orders saved into the Database|
 
 h4. 4.3.11.1. @getList@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
-|orderList|List<Addicional>||
-|rs|ResultSet||
+|sql|String|SQL query to select all saved orders|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|orderList|List<Order>|List of saved orders retrieved from the Database|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 4.3.12. @getAdditionalsList@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<Addicional>|-||
+|Public|List<Additional>|-|Get a list of all saved (available) Additionals from the Database|
 
 h4. 4.3.12.1. @getAdditionalsList@ variables
 
 |Name|Type|Description|
-|sql|String||
-|list|List<Additional>||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|sql|String|SQL query to select all additionals saved in the Database|
+|list|List<Additional>|List of additionals retrieved from the Database|
+|stmt|PreparedStatement|SQL command to perform the query above|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 4.3.13. @getAdditionalById@
 
 |Privacy|Return|Parameter|Description|
-|Public|Additional|int - idAdditional||
+|Public|Additional|int - idAdditional|Return an Additional retrieved from the Database according to the parameter|
 
-h4. 4.3.13.1. @getAdditionalsList@ variables
+h4. 4.3.13.1. @getAdditionalById@ variables
 
 |Name|Type|Description|
-|additional|Additional||
-|sql|String||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|additional|Additional|Object instantied with the details of the additional retrieved from the database|
+|sql|String|SQL query to select an Additional according to the id parameter|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 4.3.14. @getPaymentFromOrder@
 
 |Privacy|Return|Parameter|Description|
-|Private|Payment|int - idPayment||
+|Private|Payment|int - idPayment|Retrieve the payment of an order from the Database|
 
 h4. 4.3.14.1. @getPaymentFromOrder@ variables
 
 |Name|Type|Description|
-|paymentType|String||
-|change|String||
-|sql|String||
-|p|Payment||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|paymentType|String|Type of the payment order (cash or card)|
+|change|String|Change of the payment (cash only)|
+|sql|String|SQL query to select the payment details from the database|
+|p|Payment|Object instantiated with the details retrieved from the database|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 4.3.15. @getOrderById@
 
 |Privacy|Return|Parameter|Description|
-|Public|Order|int - orderId||
+|Public|Order|int - orderId|Retrieve an order from the Database according to the id parameter|
 
 h4. 4.3.15.1. @getOrderById@ variables
 
 |Name|Type|Description|
-|order|Order||
-|userDao|UserDAO||
-|sql|String||
-|stmt|PreparedStatement||
-|rs|ResultSet||
+|order|Order|Object instantiated with the details retrieved from the database|
+|userDao|UserDAO|Object to persist User info into or from the Database|
+|sql|String|SQL query to select the order from the database|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|rs|ResultSet|Result set of the SQL command above|
 
 h3. 4.3.16. @delete@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Order||
+|Public|void|Order|Deletes an order from the database|
 
 h4. 4.3.16.1. @delete@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
+|sql|String|SQL query to delete the order from the Database|
+|stmt|PreparedStatement|SQL command to perform the above query|
 
 h3. 4.3.17. @getPaymentTypes@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<String>- |-||
+|Public|List<String>- |-|Returns all payment types saved into the Database|
 
 h4. 4.3.17.1. @getPaymentTypes@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
-|paymentTypes|List<String>||
-|rs|ResultSet||
+|sql|String|SQL query to select all payment types from the Database|
+|stmt|PreparedStatement|SQL command to perform the above query|
+|paymentTypes|List<String>|List of payment types retrieved from the Database|
+|rs|ResultSet|Result set of the SQL command above|
 
 h1. 5. Connection
 
@@ -590,10 +590,10 @@ h2. 3.1. Interface
 
 h2 3.2. Methods
 
-h3. 3.2.1. @getConnectio@
+h3. 3.2.1. @getConnection@
 
 |Name|Privacy|Return|Parameter|Description|
-|getConnection|Public|java.sql.Connection|-||
+|getConnection|Public|java.sql.Connection|-|Return a connection with the Database|
 
 h1. 6. ConnectionFactory
 
