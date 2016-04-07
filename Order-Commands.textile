@@ -112,7 +112,7 @@ h3. 2.3.3. @execute@
 |Privacy|Return|Parameter|Description|
 |Public|void|-|Method to execute the others methods|
 
-h3. 1.3.11. @getPageToRedirect@
+h3. 2.3.11. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
 |Public|String|-|Method to get the page that will be redirected| 
