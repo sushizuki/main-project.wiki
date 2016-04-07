@@ -89,7 +89,7 @@ h3. 1.3.6. @delete@
 |Public|void|Address|Delete an Address into the Database|
 
 
-h3. 1.3.5.1. @delete@ variables
+h3. 1.3.6.1. @delete@ variables
 
 |Name|Type|Description|
 |sql|String|SQL query to delete an Address from the Database|
@@ -314,36 +314,36 @@ h4. 3.3.6.1. @getUserById@ variables
 |rs|ResultSet|Result set of the SQL command above|
 |usr|User|User found|
 
-h3. 3.3.6. @isUserClient@
+h3. 3.3.7. @isUserClient@
 
 |Privacy|Return|Parameter|Description|
 |Public|Boolean|int- User Id|Client's id to be checked|
 
-h4. 3.3.6.1. @isUserClient@ variables
+h4. 3.3.7.1. @isUserClient@ variables
 
 |Name|Type|Description|
 |sql|String|SQL query to select (if exists) a client user|
 |preparedStatement|PreparedStatement|SQL statement command to check if it's a client user|
 |rs|ResultSet|Result set of the SQL command above|
 
-h3. 3.3.7. @getClientById@
+h3. 3.3.8. @getClientById@
 
 |Privacy|Return|Parameter|Description|
 |Private|Client|int- User Id|Client's id to be searched|
 
-h4. 3.3.7.1. @getClientById@ variables
+h4. 3.3.8.1. @getClientById@ variables
 
 |Name|Type|Description|
 |sql|String|SQL query to select the client according to the parameter|
 |preparedStatement|PreparedStatement|SQL statement command to the query above|
 |rs|ResultSet|Result set of the SQL command above|
 
-h3. 3.3.8. @getAdmById@
+h3. 3.3.9. @getAdmById@
 
 |Privacy|Return|Parameter|Description|
 |Private|Administrator|int- User Id|Administrator's id to be searched|
 
-h4. 3.3.7.1. @getAdmById@ variables
+h4. 3.3.9.1. @getAdmById@ variables
 
 |Name|Type|Description|
 |sql|String|SQL query to select the administrator according to the parameter|
@@ -583,28 +583,28 @@ h4. 4.3.17.1. @getPaymentTypes@ variables
 
 h1. 5. Connection
 
-h2. 3.1. Interface
+h2. 5.1. Interface
 
 |Name|Privacy|Description|
 |Connection|Public|Interface to implement a database connection|
 
-h2 3.2. Methods
+h2 5.2. Methods
 
-h3. 3.2.1. @getConnection@
+h3. 5.2.1. @getConnection@
 
 |Name|Privacy|Return|Parameter|Description|
 |getConnection|Public|java.sql.Connection|-|Return a connection with the Database|
 
 h1. 6. ConnectionFactory
 
-h2. 4.1. Class
+h2. 6.1. Class
 
 |Name|Privacy|Description|
 |ConnectionFactory|Public|Class to implements the interface Connection|
 
-h2. 4.1. Methods
+h2. 6.2. Methods
 
-h3. 4.1.1. @getConnection@
+h3. 6.2.2. @getConnection@
 
 |Name|Privacy|Return|Parameter|Description|
 |getConnection|Public|Connection|-|Establishes a connection with the database|
