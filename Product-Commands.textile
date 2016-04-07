@@ -49,6 +49,7 @@ h3. 1.3.5. @getPageToRedirect@
 |Public|void|-||
 	
 h1. 2. GetProduct
+
 h2. 2.1. Class
 
 |Name|Privacy|Description|
@@ -105,62 +106,171 @@ h3. 2.3.8. @getPageToRedirect@
 |Privacy|Return|Parameter|Description|
 |Public|void|-||
 
-	
-public class InsertProduct implements Command{
+h1. 3. InsertProduct
 
-	private Product product;	
-	private ProductDAO dao;
-	private String pageToRedirect;
-	
-	public InsertProduct()
-	public void setProduct(Product p)
-	public void setPageToRedirect(String pageToRedirect)
-	@Override
-	public void execute() 
-	@Override
-	public String getPageToRedirect()
+h2. 3.1. Class
 
-public class ListProducts implements Command {
+|Name|Privacy|Description|
+|InsertProduct|Public|?????|
 
-	private ProductDAO dao;
-	private List<Product> products;
-	private String pageToRedirect;
-	
-	public ListProducts()
-	public List<Product> getProducts()
-	public void setProducts(List<Product> products)
-	@Override
-	public void execute() throws Exception 
-	@Override
-	public String getPageToRedirect()
-	public void setPageToRedirect(String context)
+h2. 3.2. Attribute
 
-public class NewProduct implements Command {
+|Name|Type|Privacy|Description|
+|product|Product|Private||
+|dao|ProductDAO|Private||
+|pageToRedirect|String|Private||
 
-	private ProductDAO dao;
-	private List<String> productCategories;
-	private String pageToRedirect;
+h2. 3.3. Methods
 
-	public NewProduct()
-	public List<String> getProductCategories()
-	public void setProductCategories(List<String> productCategories)
-	public void setPageToRedirect(String pageToRedirect)
-	@Override
-	public void execute() throws Exception
-	@Override
-	public String getPageToRedirect()
+h3. 3.3.1. @InsertProduct@
 
-public class UpdateProduct implements Command {
+|Privacy|Return|Parameter|Description|
+|Public|Instance of InsertProduct|-|Object constructor|
 
-	private ProductDAO dao;
-	private Product product;
-	private String pageToRedirect;
-	
-	public UpdateProduct()
-	public void setProduct(Product product)
-	public void setPageToRedirect(String page)
-	@Override
-	public void execute() throws Exception 
-     	   Product oldProduct = dao.getProductById(product.getId());
-	@Override
-	public String getPageToRedirect() 
+h3. 3.3.2. @setProduct@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Product p|????|
+
+h3. 3.3.3. @setPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String|?????|
+
+h3. 3.3.4. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
+
+h3. 3.3.5. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
+
+h1. 4. ListProducts
+
+h2. 4.1. Class
+
+|Name|Privacy|Description|
+|ListProducts|Public|?????|
+
+h2. 4.2. Attribute
+
+|Name|Type|Privacy|Description|
+|dao|ProductDAO|Private|???|
+|products|List<Product>|Private|???|
+|pageToRedirect|String|Private|???|
+
+h2. 4.3. Methods
+
+h3. 4.3.1. @ListProducts@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of ListProducts|-|Object constructor|
+
+h3. 4.3.2. @getProducts@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<Product>|-|Method to get all products registered into the database|
+
+h3. 4.3.3. @setProducts@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|List<Product> products|Method to set the list of all products|
+
+h3. 4.3.4. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
+
+h3. 4.3.5. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
+
+h1. 5. NewProduct
+
+h2. 5.1. Class
+
+|Name|Privacy|Description|
+|NewProduct|Public|?????|
+
+h2. 5.2. Attribute
+
+|Name|Type|Privacy|Description|
+|dao|ProductDAO|Private|???|
+|products|List<Product>|Private|???|
+|pageToRedirect|String|Private|???|
+
+h2. 5.3. Methods
+
+h3. 5.3.1. @NewProduct@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of NewProduct|-|Object constructor|
+
+h3. 5.3.2. @getProductCategories@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<String>|-|????|
+
+h3. 5.3.3. @setProductCategories@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|List<String>|????|
+
+h3. 5.3.4. @setPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String|Method to set the page that will be redirected after the command|
+
+h3. 5.3.5. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
+
+h3. 5.3.6. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
+
+h1. 6. UpdateProduct
+
+h2. 6.1. Class
+
+|Name|Privacy|Description|
+|UpdateProduct|Public|?????|
+
+h2. 6.2. Attribute
+
+|Name|Type|Privacy|Description|
+|dao|ProductDAO|Private||
+|product|Product|Private||
+|pageToRedirect|String|Private||
+
+h2. 6.3. Methods
+
+h3. 6.3.1. @UpdateProduct@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of UpdateProduct|-|Object constructor|
+
+h3. 6.3.2. @setProduct@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Product|????|
+
+h3. 6.3.3. @setPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String|Method to set the page that will be redirected after the command|
+
+h3. 6.3.4. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
+
+h3. 6.3.5. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|?????|
