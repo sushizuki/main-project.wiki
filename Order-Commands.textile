@@ -81,40 +81,80 @@ h3. 1.3.11. @getPageToRedirect@
 |Public|String|-|Method to get the page that will be redirected|
 
 
-public class GetAvailableAdditionals implements Command {
+h1. 2. GetAvailableAdditionals
+
+h2. 2.1. Class
+
+|Name|Privacy|Description|
+|GetAvailableAdditionals|Public|Class to get all additionals registered into the database|
+
+h2. 2.2. Attribute
+
+|Name|Type|Privacy|Description|
+|additionals|List<Additional>|private|List of additionals|
+|orderDao|OrderDAO|private|Attribute to get the order from the database|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
 	
-	private List<Additional> additionals;
-	private OrderDAO orderDao;
-	private String pageToRedirect;
+h2. 2.3. Methods
 
-	public GetAvailableAdditionals() {
-	}
+h3. 2.3.1. @GetAvailableAdditionals@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of GetAvailableAdditionals|-|Object constructor|
+
+h3. 2.3.2. @getAdditionals@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<Additional>|-|Method to get all additionals|
 	
-	public List<Additional> getAdditionals(){
-	}
+h3. 2.3.3. @execute@
 
-	@Override
-	public void execute() throws Exception {
-	}
+|Privacy|Return|Parameter|Description|
+|Public|void|-|Method to execute the others methods|
 
-	@Override
-	public String getPageToRedirect() {
-	}
+h3. 1.3.11. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected| 
+
+h1. 3. SaveOrder
+
+h2. 3.1. Class
+
+|Name|Privacy|Description|
+|SaveOrder|Public|Class to save the client's order|
+
+h2. 3.2. Attribute
+
+|Name|Type|Privacy|Description|
+|orderDao|OrderDAO|Private|Attribute to get the order from the database|
+|order|Order|Private|Attribute referencing the order|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+
+h2. 3.3. Methods
+
+h3. 3.3.1. @SaveOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of SaveOrder|-|Object constructor|
+
+h3. 3.3.2. @setOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order|Method to set an order|
+
+h3. 3.3.3. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|Method to execute and set the order|
+
+h3. 3.3.4. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected| 
 
 
-public class SaveOrder implements Command {
-	
-	private OrderDAO orderDao;
-	private Order order;
-	private String pageToRedirect;
 
-	public SaveOrder()
-	
-	public void setOrder(Order o)
-
-	@Override
-	public void execute() throws Exception@Override
-	public String getPageToRedirect() {
 
 public class GetOrder implements Command {
 	
