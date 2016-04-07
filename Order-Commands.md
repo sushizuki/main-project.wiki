@@ -1,18 +1,44 @@
+h1. Summary
 
-public class AddAdditionalsToOrder implements Command {
-	
-	private Order order;
-	private OrderDAO orderDao;
-	private String pageToRedirect;
-	private String[] additionalIds;
-	private int receiving; 
-	private Payment payment;
+h1. 1. AddAdditionalsToOrder
 
-	public AddAdditionalsToOrder() {
-	public void setOrder(Order o){
-		
-	public void setPageToRedirect(){
-	public void setPayment(String type, double total, double change) throws SQLException{
+h2. 1.1. Class
+
+|Name|Privacy|Description|
+|AddAdditionalsToOrder|Public|Class to add the additionals into the order|
+
+h2. 1.2. Attribute
+
+|Name|Type|Privacy|Description|
+|order|Order|Private|Attribute referencing to the order which will be added the additionals|
+|orderDAO|OrderDAO|Attribute to reference the class orderDAO, which does the persistence into the database|
+|pageToRedirect|String|Attribute to get the page that will be redirected|
+|additionalIds|String[]|Attribute to get all additionals id|
+|receiving|int|Attribute to get the kind of receive the order (Delivery or Collect)|
+|payment|Payment|Attribute to reference the payment type (Cash or card)|
+
+h2. 1.3. Methods
+
+h3. 1.3.1. @AddAdditionalsToOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of AddAdditionalsToOrder|-|Object constructor|
+
+h3. 1.3.2. @setOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order o|Method to add additionals and extras into the order|
+
+h3. 1.3.3. @setPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|Method to set the page which will be redirected after the command|
+
+h3. 1.3.4. @setPayment@
+
+|Privacy|Return|Parameter|Description|	
+|Public|void|String type, double total, double change|Method to set the type according to the String (money or card) and the total payment|
+
 	
 	public void setAdditionalsIds(String[] ids){
 	
