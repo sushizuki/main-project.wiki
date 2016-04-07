@@ -153,131 +153,342 @@ h3. 3.3.4. @getPageToRedirect@
 |Privacy|Return|Parameter|Description|
 |Public|String|-|Method to get the page that will be redirected| 
 
+h1. 4. GetOrder
 
+h2. 4.1. Class
 
+|Name|Privacy|Description|
+|GetOrder|Public|?????|
 
-public class GetOrder implements Command {
+h2. 4.2. Attribute
+
+|Name|Type|Privacy|Description|
+|order|Order|Private|Attribute referencing the order|
+|session|HttpSession|Private|????|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+
+h2. 4.3. Methods
+
+h3. 4.3.1. @GetOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of GetOrder|-|Object constructor|
+
+h3. 4.3.2. @setSession@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|HttpSession s|?????|
+
+h3. 4.3.3. @setPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String p|Method to set the page which will be redirected after the command|
+
+h3. 4.3.4. @getOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Order|-|???|
+
+h3. 4.3.5. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|??|
+
+h3. 4.3.6. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected|
+
+h1. 5. NewOrder
+
+h2. 5.1. Class
+
+|Name|Privacy|Description|
+|NewOrder|Public|?????|
+
+h2. 5.2. Attribute
+
+|Name|Type|Privacy|Description|
+|order|Order|Private|Attribute referencing the order|
+|productDao|ProductDAO|Private|????|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+|itemsToOrder|HashMap<Product, Integer>|Private|???|
+
+h2. 5.3. Methods
+
+h3. 5.3.1. @NewOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of NewOrder|-|Object constructor|
+
+h3. 5.3.2. @getOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Order|-|???|
+
+h3. 5.3.3. @castProductQuantities@
+
+|Privacy|Return|Parameter|Description|
+|Private|int[]|int, String[]|??|
+
+h4. 5.3.3.1. @castProductQuantities@ variables
+
+|Name|Type|Description|
+|count|int|???|
+|array|int[]|???|
+|n|String|???|
+|i|int|????|
+    
+h3. 5.3.4. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|??|
+
+h3. 5.3.5. @setItems@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String[], String[]|???|
+
+h4. 5.3.5.1. @setItems@ variables
+
+|Name|Type|Description|
+|quantities|int[]|??|
+|items|HashMaps<Product,Integer>|???|
+|count|int|???|
+|id|String|???|
+|p|Product|???|
 	
-	private Order order;
-	private HttpSession session;
-	private String pageToRedirec;
+h3. 5.3.6. @setItemsToOrder@
 
-	public GetOrder() 
-	public void setSession(HttpSession s)
-	public void setPageToRedirect(String p)
-	public Order getOrder()
-	@Override
-	public void execute() throws Exception 
-	@Override
-	public String getPageToRedirect()
+|Privacy|Return|Parameter|Description|
+|Private|void|-|????|
 
-public class NewOrder implements Command {
-	
-	private Order order;
-	private ProductDAO productDao;
-	private String pageToRedirect;
-	private HashMap<Product, Integer> itemsToOrder;
-	
-	public NewOrder() 
-		
-	public Order getOrder()
-	
-	private int[] castProductQuantities(int size, String[] qtds){
-		int count = 0;
-		int[] array = new int[size];
-		for(String n:qtds){
-		int i = Integer.parseInt(n);  
-		
+h3. 5.3.7. @getPageToRedirect@
 
-	@Override
-	public void execute() throws Exception {
-		
-	
-	public void setItems(String[] products, String[]qtds){
-		int[] quantities = castProductQuantities(products.length, qtds);
-		HashMap<Product,Integer> items = new HashMap<Product,Integer>();
-		int count = 0;
-	    for(String id:products){
-	     	Product p = productDao.getProductById(Integer.parseInt(id));
-	     	
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected|
 
-	private void setItemsToOrder() {
-		
-	@Override
-	public String getPageToRedirect() {
-		
+h1. 6. GetOrderList
 
-public class GetOrderList implements Command {
-	
-	private List<Order> orderList;
-	private OrderDAO orderDao;
-	private HttpSession session;
-	private String pageToRedirec;
+h2. 6.1. Class
 
-	public GetOrderList() 
-	public void setSession(HttpSession s)
-	public void setPageToRedirect(String p)
-	public List<Order> getOrderList()
-	@Override
-	public void execute() throws Exception
-	@Override
-	public String getPageToRedirect()
+|Name|Privacy|Description|
+|GetOrderList|Public|?????|
 
-public class SetClientToOrder implements Command{
-	
-	private Order order;
-	private String pageToRedirect;
-	private Client client;
-	private UserDAO userDao;
+h2. 6.2. Attribute
 
-	public SetClientToOrder()
-	public void setClient(int id
-	public void setClient(User u)
-	
-	public Order getOrder()
-	public void setOrder(Order order)
+|Name|Type|Privacy|Description|
+|orderList|List<Order>|Private|???|
+|orderDao|OrderDAO|Private|Attribute to get the order from the database|
+|session|HttpSession|Private|????|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
 
-	@Override
-	public void execute() throws Exception
-	@Override
-	public String getPageToRedirect() 
+h2. 6.3. Methods
 
-public class SetCollectTime implements Command {
-	
-	private Order order;
-	private Calendar collectTime;
-	private String pageToRedirect;
+h3. 6.3.1. @GetOrderList@
 
-	public SetCollectTime()
-	public void setOrder(Order o)
-	public Order getOrder()
-	public void setCollectTime(Calendar c)
-	public void setCollectTime(String date, String time)
-		Calendar c = Calendar.getInstance();
-		DateFormat df = new SimpleDateFormat("dd/MM/yyyy HH:mm");
-	@Override
-	public void execute() throws Exception 
-	@Override
-	public String getPageToRedirect() 
+|Privacy|Return|Parameter|Description|
+|Public|Instance of GetOrderList|-|Object constructor|
 
-public class SetDeliveryDetails implements Command {
-	
-	private Order order;
-	private Calendar collectTime;
-	private String pageToRedirect;
-	private Address deliveryAddress;
+h3. 6.3.2. @setSession@
 
-	public SetDeliveryDetails()
-	public void setOrder(Order o)
-	public Order getOrder()
-	public void setAddress(Address a)
-	public void setAddress(String cep, String address, String complement)
-	public void setCollectTime(Calendar c)
-	public void setCollectTime(String date, String time)
-		Calendar c = Calendar.getInstance();
-		DateFormat df = new SimpleDateFormat("dd/MM/yyyy HH:mm");
+|Privacy|Return|Parameter|Description|
+|Public|void|HttpSession s|?????|
 
-	@Override
-	public void execute() throws Exception 
-	@Override
-	public String getPageToRedirect() 
+
+h3. 6.3.3. @setPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String p|Method to set the page which will be redirected after the command|
+
+h3. 6.3.4. @getOrderList@
+
+|Privacy|Return|Parameter|Description|
+|Public|List<Order>|-|????|
+
+h3. 6.3.5. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|??|
+
+h3. 6.3.6. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected|
+
+h1. 7. SetClientToOrder 
+
+h2. 7.1. Class
+
+|Name|Privacy|Description|
+|SetClientToOrder|Public|?????|
+
+h2. 7.2. Attribute
+
+|Name|Type|Privacy|Description|
+|order|Order|Private|???|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+|client|Client|Private|????|
+|userDao|userDAO|Private|????|
+
+h2. 7.3. Methods
+
+h3. 7.3.1. @SetClientToOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of SetClientToOrder|-|Object constructor|
+
+h3. 7.3.2. @setClient@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|int|???|
+
+h3. 7.3.3. @setClient@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|User|???|
+
+h3. 7.3.4. @getOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Order|-|???|
+
+h3. 7.3.5. @setOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order order|????|
+
+h3. 7.3.6. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|??|
+
+h3. 7.3.7. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected|
+
+h1. 8. SetCollectTime
+
+h2. 8.1. Class
+
+|Name|Privacy|Description|
+|SetCollectTime|Public|?????|
+
+h2. 8.2. Attribute
+
+|Name|Type|Privacy|Description|
+|order|Order|Private|???|
+|collectTime|Calendar|Private|Attribute to reference the date and time when the client will collect the order|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+
+h2. 8.3. Methods
+
+h3. 8.3.1. @SetCollectTime@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of SetCollectTime|-|Object constructor|
+
+h3. 8.3.2. @getOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Order|-|???|
+
+h3. 8.3.3. @setOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order order|????|
+
+h3. 8.3.4. @setCollectTime@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Calendar c|????|
+
+h3. 8.3.5. @setCollectTime@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String, String|????|
+
+h4. 8.3.5.1. @setCollectTime@ variables
+
+|Name|Type|Description|
+|c|Calendar|???|
+|df|DateFormat|???|
+
+h3. 8.3.6. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|??|
+
+h3. 8.3.7. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected|
+
+h1. 9. SetDeliveryDetails
+
+h2. 9.1. Class
+
+|Name|Privacy|Description|
+|SetDeliveryDetails|Public|?????|
+
+h2. 9.2. Attribute
+
+|Name|Type|Privacy|Description|
+|order|Order|Private|???|
+|collectTime|Calendar|Private|Attribute to reference the date and time when the client will collect the order|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+|deliveryAddress|Address|Private|Attribute referencing the client's address to delivery the order|
+
+h2. 9.3. Methods
+
+h3. 9.3.1. @SetDeliveryDetails@
+
+|Privacy|Return|Parameter|Description|
+|Public|Instance of SetDeliveryDetails|-|Object constructor|
+
+h3. 9.3.2. @getOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Order|-|???|
+
+h3. 9.3.3. @setOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Order order|????|
+
+h3. 9.3.4. @setAddress@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Address a|??|
+
+h3. 9.3.5. @setAddress@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String, String, String|??|
+
+h3. 9.3.6. @setCollectTime@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|Calendar c|????|
+
+h3. 9.3.7. @setCollectTime@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String, String|????|
+
+h4. 9.3.7.1. @setCollectTime@ variables
+
+|Name|Type|Description|
+|c|Calendar|????|
+|df|DateFormat|???|
+
+h3. 9.3.8. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|??|
+
+h3. 9.3.9. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected|
