@@ -35,7 +35,7 @@ h4. 1.3.2.1. @insert@ variables
 
 |Name|Type|Description|
 |sql|String|SQL query to insert an Address into the Database|
-|stmt|PreparedStatement|SQL statement command to insert as Addres into the Database|
+|stmt|PreparedStatement|SQL statement command to insert an Address into the Database|
  
 h3. 1.3.3. @getAddress@
 
@@ -64,7 +64,7 @@ h3. 1.3.4.1. @getAddressById@ variables
 |Name|Type|Description|
 |address|Address|Address object selected from the Database by Id|
 |cep|String|Postal code address field|
-|addr|String||
+|addr|String|Full address description|
 |complement|String|Complement address field|
 |id|int|Id address field|
 |sql|String|SQL query to select an Address from the Database by Id|
@@ -187,53 +187,53 @@ h4. 2.3.7.1. @delete@ variables
 h3. 2.3.8. @convertImagePath@
 
 |Privacy|Return|Parameter|Description|
-|Public|Path|Product||
+|Public|Path|Product|Converts a string url to a Path object|
 
 h4. 2.3.8.1. @convertImagePath@ variables
 
 |Name|Type|Description|
-|path|String||
+|path|String|Product's image url|
 
 h3. 2.3.9. @deleteImageProduct@
 	
 |Privacy|Return|Parameter|Description|
-|Public|void|Product||
+|Public|void|Product|Deletes the image of a product|
 
 h4. 2.3.9.1. @deleteImageProduct@ variables
 
 |Name|Type|Description|
-|path|Path||
+|path|Path|Product's image path|
 
 h3. 2.3.10. @deleteImageProduct@
 	
 |Privacy|Return|Parameter|Description|
-|Public|void|Path||
+|Public|void|Path|Deletes the image of a product|
 
 h3. 2.3.11. @getProductCategoryList@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<String>|-||
+|Public|List<String>|-|Returns all the product's categories in the database|
 
-h4. 2.3.11.1. @getProductCategoryList@ variebles
+h4. 2.3.11.1. @getProductCategoryList@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
-|categoryList|List<String>||
-|rs|ResultSet||
+|sql|String|SQL query to select all product categories|
+|stmt|PreparedStatement|SQL statement command to select all product categories|
+|categoryList|List<String>|List of categories (names)|
+|rs|ResultSet|SQL query result|
 
 h3. 2.3.12. @getProductExtraList@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<String>|-||
+|Public|List<String>|-|Returns all the product's extras in the database|
 
-h4. 2.3.12.1. @getProductExtraList@ variebles
+h4. 2.3.12.1. @getProductExtraList@ variables
 
 |Name|Type|Description|
-|sql|String||
-|stmt|PreparedStatement||
-|extraList|List<String>||
-|rs|ResultSet||
+|sql|String|SQL query to select all product extras|
+|stmt|PreparedStatement|SQL statement command to select all product extras|
+|extraList|List<String>|List of extras (names)|
+|rs|ResultSet|SQL query result|
 
 h1. 3. UserDao
 
@@ -257,19 +257,19 @@ h3. 3.3.1. @UserDao@
 h3. 3.3.2. @saveAddress@
 
 |Privacy|Return|Parameter|Description|
-|Public|int- Id address|Address||
+|Public|int- Id address|Address|Saves the user's address into the Database|
 
 h4. 3.3.2.1. @saveAddress@ variables
 
 |Name|Type|Description|
 |sql|String|SQL query to save an address into the Database|
 |stmt|PreparedStatement|SQL statement command to save an address into the Database|
-|affectedRows|int||
+|affectedRows|int|Stores the number of tuples saved into the database|
 
 h3. 3.3.3. @update@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|User||
+|Public|void|User|Updates an user's details|
 
 h4. 3.3.3.1. @update@ variables
 
@@ -280,7 +280,7 @@ h4. 3.3.3.1. @update@ variables
 h3. 3.3.4. @updateAddress@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Address||
+|Public|void|Address|Updates an user's address|
 
 h4. 3.3.4.1. @updateAddress@ variables
 
@@ -291,15 +291,15 @@ h4. 3.3.4.1. @updateAddress@ variables
 h3. 3.3.5. @login@
 
 |Privacy|Return|Parameter|Description|
-|Public|User|String email, String password||
+|Public|User|String email, String password|Processes the user login|
 
 h4. 3.3.5.1. @login@ variables
 
 |Name|Type|Description|
-|sql|String|SQL query to...|
-|stmt|PreparedStatement|SQL statement command to ...|
-|rs|ResultSet||
-|usr|User||
+|sql|String|SQL query to search the user according to the parameters into the database|
+|stmt|PreparedStatement|SQL statement command to select the user|
+|rs|ResultSet|Result set of the SQL command above|
+|usr|User|User found|
 
 h3. 3.3.5. @getUserById@
 
