@@ -146,6 +146,7 @@ Must preceed the method and constructor declarations. The first line must have t
 </pre>
 
 h5. 1.4.1.3. Attributes Comments 
+
 They are not mandatory and should only be used when necessary for further clarification of the attribute.
 
 h4. 1.4.2. HTML, XML Comments
