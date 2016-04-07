@@ -11,11 +11,11 @@ h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
 |order|Order|Private|Attribute referencing to the order which will be added the additionals|
-|orderDAO|OrderDAO|Attribute to reference the class orderDAO, which does the persistence into the database|
-|pageToRedirect|String|Attribute to get the page that will be redirected|
-|additionalIds|String[]|Attribute to get all additionals id|
-|receiving|int|Attribute to get the kind of receive the order (Delivery or Collect)|
-|payment|Payment|Attribute to reference the payment type (Cash or card)|
+|orderDAO|OrderDAO|Private|Attribute to reference the class orderDAO, which does the persistence into the database|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+|additionalIds|String[]|Private|Attribute to get all additionals id|
+|receiving|int|Private|Attribute to get the kind of receive the order (Delivery or Collect)|
+|payment|Payment|Private|Attribute to reference the payment type (Cash or card)|
 
 h2. 1.3. Methods
 
@@ -36,23 +36,50 @@ h3. 1.3.3. @setPageToRedirect@
 
 h3. 1.3.4. @setPayment@
 
-|Privacy|Return|Parameter|Description|	
+|Privacy|Return|Parameter|Description|
 |Public|void|String type, double total, double change|Method to set the type according to the String (money or card) and the total payment|
 
+h3. 1.3.5. @setAdditionalsIds@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|String []|Method to set the additionals product's id|
 	
-	public void setAdditionalsIds(String[] ids){
-	
-	public void setAdditionalsToOrder(){
-			for(String s : additionalIds){
-					Additional d = this.orderDao.getAdditionalById(Integer.valueOf(s));
-	
-	public Order getOrder(){
-	public void setReceiving(int r){
-	public int getReceiving(){
-	@Override
-	public void execute() throws Exception {
-	@Override
-	public String getPageToRedirect() {
+h3. 1.3.6. @setAdditionalsToOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|Method to set the additionals into the order|
+
+h4. 1.3.6.1. @setAdditionalsToOrder@ variables
+
+|Name|Type|Description|
+|s|String|Variable to auxiliar the 'for')|
+|d|Additional|Variable to get all additionals from the database|
+
+h3. 1.3.7. @getOrder@
+
+|Privacy|Return|Parameter|Description|
+|Public|Order|-|Method to get the order|
+
+h3. 1.3.8. @setReceiving@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|int|Method to set the receiving|
+
+h3. 1.3.9. @getReceiving@
+
+|Privacy|Return|Parameter|Description|
+|Public|int|-|Method to get the receiving|
+
+h3. 1.3.10. @execute@
+
+|Privacy|Return|Parameter|Description|
+|Public|void|-|Method to execute the others methods|
+
+h3. 1.3.11. @getPageToRedirect@
+
+|Privacy|Return|Parameter|Description|
+|Public|String|-|Method to get the page that will be redirected|
+
 
 public class GetAvailableAdditionals implements Command {
 	
