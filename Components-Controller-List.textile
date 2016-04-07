@@ -8,14 +8,14 @@ h1. 1. ProductController
 h2. 1.1. Class
 
 |Name|Privacy|Description|
-|ProductController|Public|????????????????|
+|ProductController|Public|Servlet to handle Product requests and responses|
 
 
 h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
-|serialVersionUID|long|Private|?????????????|
-|cf|CommandFactory|Private|?????????????|
+|serialVersionUID|long|Private|Serializer version identifier|
+|cf|CommandFactory|Private|Instance of the Command Factory (See design pattern)|
 
 h2. 1.3. Methods
 
@@ -27,27 +27,27 @@ h3. 1.3.1. @ProductController@
 h3. 1.3.2. @doGet@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|HttpServletRequest e HttpServletResponse|?????????|
+|Public|void|HttpServletRequest e HttpServletResponse|Handles all request of type GET|
 
 h4. 1.3.2.1. @doGet@ variables
 
 |Name|Type|Description|
-|view|RequestDispatcher|??????????????|
-|action|String|????|
-|command|Command|????|
+|view|RequestDispatcher|Variable to forward the request or response |
+|action|String|Identifier of the command which the Controller will perform|
+|command|Command|Command to be performed by the Controller|
 
 h3. 1.3.3 @doPost@
 
 |Privacy|Return|Parameter|Description|
-|Protected|void|HttpServletRequest, HttpServletResponse|????|
+|Protected|void|HttpServletRequest, HttpServletResponse|Handles all request of type POST|
 
 h4. 1.3.3.1. @doPost@ variables
 
 |Name|Type|Description|
-|action|String|??|
-|view|RequestDispatcher|??|
-|product|Product|??|
-|command|Command|??|
+|action|String|Identifier of the command which the Controller will perform|
+|view|RequestDispatcher|Variable to forward the request or response|
+|product|Product|Product that will be inserted or updated|
+|command|Command|Command to be performed by the Controller|
 	
 h3. 1.3.4. @processProductForm@
 
@@ -101,9 +101,9 @@ h3. 2.3.2. @doGet@
 h4. 2.3.2.1. @doGet@ variables
 
 |Name|Type|Description|
-|view|RequestDispatcher|??|
+|view|RequestDispatcher|Variable to forward the request or response|
 |session|HttpSession|????|
-|action|String|??|
+|action|String|Identifier of the command which the Controller will perform|
 |command|Command|??|
 |command2|Command|??|
 
@@ -115,9 +115,9 @@ h3. 2.3.3. @doPost@
 h4. 2.3.3.2. @doPost@ variables
 
 |Name|Type|Description|
-|view|RequestDispatcher|??|
+|view|RequestDispatcher|Variable to forward the request or response|
 |session|HttpSession|????|
-|action|String|??|
+|action|String|Identifier of the command which the Controller will perform|
 |command|Command|??|
 |command2|Command|??|
 |change|String|??|
@@ -150,9 +150,9 @@ h3. 3.3.2. @doGet@
 h4. 3.3.2.1. @doGet@ variables
 
 |Name|Type|Description|
-|view|RequestDispatcher|??|
+|view|RequestDispatcher|Variable to forward the request or response|
 |session|HttpSession|????|
-|action|String|??|
+|action|String|Identifier of the command which the Controller will perform|
 |command|Command|??|
 |command2|Command|??|
 
@@ -164,9 +164,9 @@ h3. 3.3.3. @doPost@
 h4. 3.3.3.2. @doPost@ variables
 
 |Name|Type|Description|
-|view|RequestDispatcher|??|
+|view|RequestDispatcher|Variable to forward the request or response|
 |session|HttpSession|????|
-|action|String|??|
+|action|String|Identifier of the command which the Controller will perform|
 |command|Command|??|
 
 h1. 4. UserCheckFilter
