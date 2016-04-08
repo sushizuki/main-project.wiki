@@ -17,61 +17,60 @@ h1. 1. Command
 h2. 1.1. Interface
 
 |Name|Privacy|Description|
-|Command|Public|????|
+|Command|Public|Interface to define commands structure (see Command design pattern)|
 
 h2. 1.2. Methods
 
 h3. 1.2.1. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|???|
+|Public|void|-|Method signature (interface) for executing any command|
 
 h3. 1.2.2. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|String|-|???|
+|Public|String|-|Method signature to define that every command must assign a redirection page|
 
 h1. 2. CommandFactory
 
 h2. 2.1. Class
 
 |Name|Privacy|Description|
-|CommandFactory|Public|????|
+|CommandFactory|Public|Class to define structure for creating commands initialising them (See Factory design pattern)|
 
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|commands|HashMap<String, Command>|Private|???|
+|commands|HashMap<String, Command>|Private|Map to define a name (key) for every command, the way every command will be identified|
 
 h2. 2.3. Methods
 
 h3. 2.3.1. @CommandFactory@
 
 |Privacy|Return|Parameter|Description|
-|Private|-|-|???|
+|Private|-|-|Method for creating commands objects defined|
 
 h3. 2.3.2. @addCommand@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String e Command|???|
+|Public|void|String e Command|Adds a command created to the command map|
 
 h3. 2.3.3. @getCommand@
 
 |Privacy|Return|Parameter|Description|
-|Public|Command|String|??|
+|Public|Command|String|Returns a command from the command map according to the key|
 
 h3. 2.3.4. @listCommands@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|??|
+|Public|void|-|Prints out to the console all mapped commands|
 
 h3. 2.3.5. @init@
 
 |Privacy|Return|Parameter|Description|
-|Public|CommandFactory|-|???|
+|Public|CommandFactory|-|Initialises the factory|
 
 h4. 2.3.5.1 @init@ variables
 
 |Name|Type|Description|
-|cf|CommandFactory|??|
-
+|cf|CommandFactory|Command factory to handle creating and access all mapped commands|
