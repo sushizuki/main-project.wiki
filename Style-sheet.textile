@@ -2,46 +2,46 @@
 
 h1. Summary
 
-* "1. General Conventions":#1-convenções-gerais
-** "1.1. File naming":#11-nomenclatura-de-arquivos
-** "1.2. File location and Architechtural Pattern pursue":#12-localização-de-arquivos-e-obediência-ao-padrão-arquitetural
-*** "1.2.1. Java files location":#121-localização-de-arquivos-java
-*** "1.2.2. JSP files location":#122-localização-de-arquivos-jsp
-*** "1.2.3. CSS files location":#123-localização-de-arquivos-css
-*** "1.2.4. Localização de arquivos JS":#124-localização-de-arquivos-js
-** "1.3. Indentation":#13-indentação
-** "1.4. Comments":#14-comentários
-*** "1.4.1. Java comments":#141-comentários-java
-**** "1.4.1.1. Header comments (Classes and Interfaces)":#1411-comentários-de-cabeçalho-classes-e-interfaces
-**** "1.4.1.2. Methods and constructors comments":#1412-comentários-de-métodos-e-construtores
-**** "1.4.1.3. Field comments":#1413-comentários-de-atributos
-*** "1.4.2. HTML, XML comments":#142-comentários-html-xml
-*** "1.4.3. CSS comments":#143-comentários-css
-*** "1.4.4. Javascript Comments":#144-comentários-javascript
-** "1.5. Statements":#15-statements-declarações
-*** "1.5.1. Number Per Line":#151-número-por-linha
-*** "1.5.2. Initialization":#152-inicialização
-*** "1.5.3. Placement":#153-localização
-*** "1.5.4. Class and Interface Declarations":#154-declarações-de-classes-e-interfaces
-*** "1.5.5. Conditional Structures":#155-estruturas-condicionais
-*** "1.5.6. Repetition Structures":#156-estruturas-de-repetição
-** "1.6. Programming Practices":#16-práticas-de-programação
+* "1. General Conventions":#1-general-conventions
+** "1.1. File naming":#11-file-naming
+** "1.2. File location and Architechtural Pattern pursue":#12-file-location-architechtural-pattern-pursue
+*** "1.2.1. Java files location":#121-java-file-location
+*** "1.2.2. JSP files location":#122-jsp-files-location
+*** "1.2.3. CSS files location":#123-css-files-location
+*** "1.2.4. JS Files location":#124-js-files-location
+** "1.3. Indentation":#13-indentation
+** "1.4. Comments":#14-comments
+*** "1.4.1. Java comments":#141-java-comments
+**** "1.4.1.1. Header comments (Classes and Interfaces)":#1411-header-comments-classes-and-interfaces
+**** "1.4.1.2. Methods and constructors comments":#1412-methods-and-constructors-comments
+**** "1.4.1.3. Field comments":#1413-field-comments
+*** "1.4.2. HTML, XML comments":#142-html-xml-comments
+*** "1.4.3. CSS comments":#143-css-comments
+*** "1.4.4. Javascript Comments":#144-javascript-comments
+** "1.5. Statements":#15-statements
+*** "1.5.1. Number Per Line":#151-number-per-line
+*** "1.5.2. Initialization":#152-initialization
+*** "1.5.3. Placement":#153-placement
+*** "1.5.4. Class and Interface Declarations":#154-class-and-interface-declarations
+*** "1.5.5. Conditional Structures":#155-conditional-structures
+*** "1.5.6. Loop Structures":#156-loop-structures
+** "1.6. Programming Practices":#16-programming-practices
 *** "1.6.1. Java":#161-java
-**** "1.6.1.1. Providing Access to Instance and Class Variables":#1611-permitindo-acesso-a-instâncias-e-variáveis-de-classes
-**** "1.6.1.2. Constants":#1612-constantes
-**** "1.6.1.3. Variable Assignments":#1613-atribuições-de-variáveis
-**** "1.6.1.4. Returning Values":#1614-valores-de-retorno
-** "1.6. Commit Practices":#16-práticas-de-commit
-* "2. Java Conventions .java":#2-convenções-java-java
-** "2.1. Nomenclature":#21-nomenclatura
-** "2.2. Error and Exceptions Handling":#22-tratamento-de-erros-e-exceções
-* "3. Java Server Pages Conventions .jsp":#3-convenções-java-server-pages-jsp
-** "3.1. Hypertext Markup Language HTML Conventions (JSP)":#31-convenções-hypertext-markup-language-html-inerentes-a-jsp
-** "3.2 Java Server Pages Standard Tag Library Conventions (JSTL)":#32-convenções-java-server-pages-standard-tag-library-jstl 
-* "4. Cascading Style Sheets Conventions .css":#4-convenções-cascading-style-sheets-css
-* "5. Javascript Conventions .js":#5-convenções-javascript-js
-** "5.1. Nomenclature":#51-nomenclatura
-** "5.2. Code Formatting":#52-formatação-de-código
+**** "1.6.1.1. Providing Access to Instance and Class Variables":#1611-providing-access-to-instance-and-class-variables
+**** "1.6.1.2. Constants":#1612-constants
+**** "1.6.1.3. Variable Assignments":#1613-variable-assignments
+**** "1.6.1.4. Returning Values":#1614-returning-values
+** "1.6. Commit Practices":#16-commit-practices
+* "2. Java Conventions .java":#2-java-conventions-java
+** "2.1. Naming":#21-naming
+** "2.2. Error and Exceptions Handling":#22-error-and-exceptions-handling
+* "3. Java Server Pages Conventions .jsp":#3-java-server-pages-conventions
+** "3.1. Hypertext Markup Language HTML Conventions (JSP)":#31-hypertext-markup-language-html-conventions-jsp
+** "3.2 Java Server Pages Standard Tag Library Conventions (JSTL)":#32-java-server-pages-standard-tag-library-conventions-jstl
+* "4. Cascading Style Sheets Conventions .css":#4-cascading-style-sheets-conventions-css
+* "5. Javascript Conventions .js":#5-javascript-conventions-js
+** "5.1. Naming":#51-naming
+** "5.2. Code Formatting":#52-code-formatting
 
 h1. Style Sheet
 
@@ -95,7 +95,7 @@ h4. 1.2.3. CSS files location
 
 CSS files will be put in **WebContent > css**.
 
-h4. 1.2.4. Localização de arquivos JS
+h4. 1.2.4. JS files location
 
 Javascript (.js) files will be put in **WebContent > js**.
 
@@ -343,7 +343,7 @@ Do this:
     }
 </pre>
 
-h4. 1.5.6 Repetition Structures
+h4. 1.5.6 Loop Structures
 
 * 1. Use @for@ e @while@ in preference to @do @ while, since the latter is less natural to read.
 
@@ -408,7 +408,7 @@ All commits should be written in English with a brief comment stating what has c
 
 h2. 2. Java Conventions .java
 
-h3. 2.1. Nomenclature
+h3. 2.1. Naming
 
 |Type|Description|Example|
 |Class| The name should be meaningful. The first letter of the word should be capitalized. If there is more than one word,  the first letter of the next word must also be capitalized. Do not use underline and abbreviations.|<pre>class ProductController{}</pre>|
@@ -493,7 +493,7 @@ It is preferable to group all the CSS code in related areas, to centralize style
 
 h2. 5. Javascript Conventions .js
 
-h3. 5.1. Nomenclature
+h3. 5.1. Naming
 
 |Type|Description|Example|
 |Functions| The name should be meaningful. The first letter of the word must be lowercase. If there is more than one word, the first the letter of the next word should be capitalized. Do not use underline and abbreviations..|<pre>function setHookCallBack(){}</pre>|
