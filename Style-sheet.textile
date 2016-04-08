@@ -23,8 +23,8 @@ h1. Summary
 *** "1.5.2. Initialization":#152-inicialização
 *** "1.5.3. Placement":#153-localização
 *** "1.5.4. Class and Interface Declarations":#154-declarações-de-classes-e-interfaces
-*** "1.5.5. Estruturas Condicionais":#155-estruturas-condicionais
-*** "1.5.6. Estruturas de Repetição":#156-estruturas-de-repetição
+*** "1.5.5. Conditional Structures":#155-estruturas-condicionais
+*** "1.5.6. Repetition Structures":#156-estruturas-de-repetição
 ** "1.6. Programming Practices":#16-práticas-de-programação
 *** "1.6.1. Java":#161-java
 **** "1.6.1.1. Providing Access to Instance and Class Variables":#1611-permitindo-acesso-a-instâncias-e-variáveis-de-classes
@@ -34,7 +34,7 @@ h1. Summary
 ** "1.6. Commit Practices":#16-práticas-de-commit
 * "2. Java Conventions .java":#2-convenções-java-java
 ** "2.1. Nomenclature":#21-nomenclatura
-** "2.2. Tratamento de Erros e Exceções":#22-tratamento-de-erros-e-exceções
+** "2.2. Error and Exceptions Handling":#22-tratamento-de-erros-e-exceções
 * "3. Java Server Pages Conventions .jsp":#3-convenções-java-server-pages-jsp
 ** "3.1. Hypertext Markup Language HTML Conventions (JSP)":#31-convenções-hypertext-markup-language-html-inerentes-a-jsp
 ** "3.2 Java Server Pages Standard Tag Library Conventions (JSTL)":#32-convenções-java-server-pages-standard-tag-library-jstl 
