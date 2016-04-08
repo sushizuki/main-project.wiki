@@ -1,5 +1,15 @@
 h1. Summary
 
+* "1. AddAdditionalsToOrder":#1-addadditionalstoorder
+* "2. GetAvailableAdditionals":#2-getavailableadditionals
+* "3. SaveOrder":#3-saveorder
+* "4. GetOrder":#4-getorder
+* "5. NewOrder":#5-neworder
+* "6. GetOrderList":#6-getorderlist
+* "7. SetClientToOrder":#7-setclienttoorder 
+* "8. SetCollectTime":#8-setcollecttime
+* "9. SetDeliveryDetails":#9-setdeliverydetails
+
 h1. 1. AddAdditionalsToOrder
 
 h2. 1.1. Class
