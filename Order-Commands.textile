@@ -168,13 +168,13 @@ h1. 4. GetOrder
 h2. 4.1. Class
 
 |Name|Privacy|Description|
-|GetOrder|Public|?????|
+|GetOrder|Public|Returns the order in the user session|
 
 h2. 4.2. Attribute
 
 |Name|Type|Privacy|Description|
 |order|Order|Private|Attribute referencing the order|
-|session|HttpSession|Private|????|
+|session|HttpSession|Private|User session attributes|
 |pageToRedirect|String|Private|Attribute to get the page that will be redirected|
 
 h2. 4.3. Methods
@@ -187,7 +187,7 @@ h3. 4.3.1. @GetOrder@
 h3. 4.3.2. @setSession@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|HttpSession s|?????|
+|Public|void|HttpSession|Sets up session attributes|
 
 h3. 4.3.3. @setPageToRedirect@
 
@@ -197,12 +197,12 @@ h3. 4.3.3. @setPageToRedirect@
 h3. 4.3.4. @getOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|Order|-|???|
+|Public|Order|-|Returns the order in the user session|
 
 h3. 4.3.5. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|??|
+|Public|void|-|Executing the command retrieving the order|
 
 h3. 4.3.6. @getPageToRedirect@
 
@@ -214,15 +214,15 @@ h1. 5. NewOrder
 h2. 5.1. Class
 
 |Name|Privacy|Description|
-|NewOrder|Public|?????|
+|NewOrder|Public|Command to creates an order with the products that the user selected|
 
 h2. 5.2. Attribute
 
 |Name|Type|Privacy|Description|
 |order|Order|Private|Attribute referencing the order|
-|productDao|ProductDAO|Private|????|
+|productDao|ProductDAO|Private|Persists the product related info|
 |pageToRedirect|String|Private|Attribute to get the page that will be redirected|
-|itemsToOrder|HashMap<Product, Integer>|Private|???|
+|itemsToOrder|HashMap<Product, Integer>|Private|Maps the products and their quantities asked by the user|
 
 h2. 5.3. Methods
 
@@ -234,44 +234,44 @@ h3. 5.3.1. @NewOrder@
 h3. 5.3.2. @getOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|Order|-|???|
+|Public|Order|-|Retrieves the order in the session|
 
 h3. 5.3.3. @castProductQuantities@
 
 |Privacy|Return|Parameter|Description|
-|Private|int[]|int, String[]|??|
+|Private|int[]|int, String[]|Retrieves product quantities from the user|
 
 h4. 5.3.3.1. @castProductQuantities@ variables
 
 |Name|Type|Description|
-|count|int|???|
-|array|int[]|???|
-|n|String|???|
-|i|int|????|
+|count|int|Loop counter|
+|array|int[]|Array for each product quantity|
+|n|String|Product|
+|i|int|Loop auxiliary counter|
     
 h3. 5.3.4. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|??|
+|Public|void|-|Executes the command creating a new order|
 
 h3. 5.3.5. @setItems@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String[], String[]|???|
+|Public|void|String[], String[]|Sets the order items (products)|
 
 h4. 5.3.5.1. @setItems@ variables
 
 |Name|Type|Description|
-|quantities|int[]|??|
-|items|HashMaps<Product,Integer>|???|
-|count|int|???|
-|id|String|???|
-|p|Product|???|
+|quantities|int[]|Product quantities|
+|items|HashMaps<Product,Integer>|Map of product and its quantity|
+|count|int|Loop counter|
+|id|String|Id of the product|
+|p|Product|Product object after processing the form|
 	
 h3. 5.3.6. @setItemsToOrder@
 
 |Privacy|Return|Parameter|Description|
-|Private|void|-|????|
+|Private|void|-|Associates selected products to the creating order|
 
 h3. 5.3.7. @getPageToRedirect@
 
@@ -283,15 +283,15 @@ h1. 6. GetOrderList
 h2. 6.1. Class
 
 |Name|Privacy|Description|
-|GetOrderList|Public|?????|
+|GetOrderList|Public|Returns all orders saved in the database|
 
 h2. 6.2. Attribute
 
 |Name|Type|Privacy|Description|
-|orderList|List<Order>|Private|???|
+|orderList|List<Order>|Private|List of orders saved in the database|
 |orderDao|OrderDAO|Private|Attribute to get the order from the database|
-|session|HttpSession|Private|????|
-|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+|session|HttpSession|Private|User session attributes|
+|pageToRedirect|String|Private|Attribute to get the page that will be redirected to|
 
 h2. 6.3. Methods
 
@@ -303,23 +303,23 @@ h3. 6.3.1. @GetOrderList@
 h3. 6.3.2. @setSession@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|HttpSession s|?????|
+|Public|void|HttpSession|Sets up the session attributes|
 
 
 h3. 6.3.3. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String p|Method to set the page which will be redirected after the command|
+|Public|void|String p|Method to set the page which will be redirected after the command is done|
 
 h3. 6.3.4. @getOrderList@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<Order>|-|????|
+|Public|List<Order>|-|Returns the list of orders saved|
 
 h3. 6.3.5. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|??|
+|Public|void|-|Performs the getOrderList command|
 
 h3. 6.3.6. @getPageToRedirect@
 
@@ -331,15 +331,15 @@ h1. 7. SetClientToOrder
 h2. 7.1. Class
 
 |Name|Privacy|Description|
-|SetClientToOrder|Public|?????|
+|SetClientToOrder|Public|Associates the user logged to his order|
 
 h2. 7.2. Attribute
 
 |Name|Type|Privacy|Description|
-|order|Order|Private|???|
+|order|Order|Private|User's order in processing|
 |pageToRedirect|String|Private|Attribute to get the page that will be redirected|
-|client|Client|Private|????|
-|userDao|userDAO|Private|????|
+|client|Client|Private|Client user asking the order|
+|userDao|userDAO|Private|Persists user related info into the database|
 
 h2. 7.3. Methods
 
@@ -351,27 +351,27 @@ h3. 7.3.1. @SetClientToOrder@
 h3. 7.3.2. @setClient@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|int|???|
+|Public|void|int|Associates the client to his order according to user id|
 
 h3. 7.3.3. @setClient@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|User|???|
+|Public|void|int|Associates the client to his order according to user object|
 
 h3. 7.3.4. @getOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|Order|-|???|
+|Public|Order|-|Returns order in session|
 
 h3. 7.3.5. @setOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Order order|????|
+|Public|void|Order order|Sets order in session|
 
 h3. 7.3.6. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|??|
+|Public|void|-|Executes setClient command|
 
 h3. 7.3.7. @getPageToRedirect@
 
@@ -383,12 +383,12 @@ h1. 8. SetCollectTime
 h2. 8.1. Class
 
 |Name|Privacy|Description|
-|SetCollectTime|Public|?????|
+|SetCollectTime|Public|Command to set the time for user collecting his order|
 
 h2. 8.2. Attribute
 
 |Name|Type|Privacy|Description|
-|order|Order|Private|???|
+|order|Order|Private|Order saved in session|
 |collectTime|Calendar|Private|Attribute to reference the date and time when the client will collect the order|
 |pageToRedirect|String|Private|Attribute to get the page that will be redirected|
 
@@ -402,33 +402,33 @@ h3. 8.3.1. @SetCollectTime@
 h3. 8.3.2. @getOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|Order|-|???|
+|Public|Order|-|Returns the order in session saved details|
 
 h3. 8.3.3. @setOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Order order|????|
+|Public|void|Order order|Sets the updated order to session|
 
 h3. 8.3.4. @setCollectTime@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Calendar c|????|
+|Public|void|Calendar c|Sets the time inputed by the user to his order collecting according to the parameter|
 
 h3. 8.3.5. @setCollectTime@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String, String|????|
+|Public|void|Calendar c|Sets the time inputed by the user to his order collecting according to the parameter|
 
 h4. 8.3.5.1. @setCollectTime@ variables
 
 |Name|Type|Description|
-|c|Calendar|???|
-|df|DateFormat|???|
+|c|Calendar|Object for better using time values|
+|df|DateFormat|Used for formatting the date time inputed in the form|
 
 h3. 8.3.6. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|??|
+|Public|void|-|Executes the setCollectTime command|
 
 h3. 8.3.7. @getPageToRedirect@
 
@@ -440,12 +440,12 @@ h1. 9. SetDeliveryDetails
 h2. 9.1. Class
 
 |Name|Privacy|Description|
-|SetDeliveryDetails|Public|?????|
+|SetDeliveryDetails|Public|Command to set delivery details for the user's order|
 
 h2. 9.2. Attribute
 
 |Name|Type|Privacy|Description|
-|order|Order|Private|???|
+|order|Order|Private|Order details saved in session|
 |collectTime|Calendar|Private|Attribute to reference the date and time when the client will collect the order|
 |pageToRedirect|String|Private|Attribute to get the page that will be redirected|
 |deliveryAddress|Address|Private|Attribute referencing the client's address to delivery the order|
@@ -460,22 +460,22 @@ h3. 9.3.1. @SetDeliveryDetails@
 h3. 9.3.2. @getOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|Order|-|???|
+|Public|Order|-|Returns the order saved in session|
 
 h3. 9.3.3. @setOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Order order|????|
+|Public|void|Order order|Sets order new details to the session|
 
 h3. 9.3.4. @setAddress@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Address a|??|
+|Public|void|Address a|Sets the delivery address of the order according to the parameter|
 
 h3. 9.3.5. @setAddress@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String, String, String|??|
+|Public|void|Address a|Sets the delivery address of the order according to the parameter|
 
 h3. 9.3.6. @setCollectTime@
 
@@ -485,18 +485,18 @@ h3. 9.3.6. @setCollectTime@
 h3. 9.3.7. @setCollectTime@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String, String|????|
+|Public|void|String, String|Sets order collect time|
 
 h4. 9.3.7.1. @setCollectTime@ variables
 
 |Name|Type|Description|
-|c|Calendar|????|
-|df|DateFormat|???|
+|c|Calendar|Time the order will be collected retrieved from form|
+|df|DateFormat|Used for parsing the date inputed in the form|
 
 h3. 9.3.8. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|??|
+|Public|void|-|Executes the SetDeliveryDetails command|
 
 h3. 9.3.9. @getPageToRedirect@
 
