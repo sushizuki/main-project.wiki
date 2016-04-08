@@ -12,12 +12,12 @@ h1. 1. DeleteProduct
 h2. 1.1. Class
 
 |Name|Privacy|Description|
-|DeleteProduct|Public||
+|DeleteProduct|Public|Command to delete product from database|
 
 h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
-|dao|ProductDAO|Private||
+|dao|ProductDAO|Private|Persists product related info in the database|
 |pageToRedirect|String|Private||
 |product|Product|Private||
 
