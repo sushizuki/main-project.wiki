@@ -30,3 +30,7 @@
 *Documents in English*
 # "Style Sheet":https://github.com/sushizuki/main-project/wiki/Style-sheet
 # "Components List":https://github.com/sushizuki/main-project/wiki/Components-List
+## "Domain Components List":https://github.com/sushizuki/main-project/wiki/Components-Domain-List
+## "DAO Components List":https://github.com/sushizuki/main-project/wiki/Components-DAO-List
+## "Controller Components List":https://github.com/sushizuki/main-project/wiki/Components-Controller-List
+### "Command List":https://github.com/sushizuki/main-project/wiki/Command-design-pattern
