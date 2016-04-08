@@ -52,39 +52,39 @@ h4. 1.3.3.1. @doPost@ variables
 h3. 1.3.4. @processProductForm@
 
 |Privacy|Return|Parameter|Description|
-|processProductForm|Product|HttpServletRequest, HttpServletResponse|
+|private|Product|HttpServletRequest, HttpServletResponse|Handles product form fields and sets up a Product object|
 
 h4. 1.3.4.1. @processProductForm@ variables
 
 |Name|Type|Description|
-|factory|DiskFileItemFactory|??|
-|contextRoot|String|??|
-|upload|ServletFileUpload|???|
-|items|List<FileItem>|???|
-|product|Product|???|
-|iter|Iterator<FileItem>|???|
-|name|String|Variable referencing to the product name|
-|description|String|Variable referencing to the product description|
-|imgUrl|String|Variable referencing to the image url in the project|
-|id|int|Variable referencing to the product id|
-|category|int|Variable referencing to the code that corresponds to the product category|
-|price|double|Variable referencing the product price|
-|fileName|String|??|
-|uploadDir|String|??|
-|saveFile|File|??|
+|factory|DiskFileItemFactory| Stores FileItem instances which keep their content in memory|
+|contextRoot|String|URL Web application to set up saving path of items|
+|upload|ServletFileUpload|Handles file upload by parsing the request|
+|items|List<FileItem>|List of file items to be uploaded|
+|product|Product|Product object instantiated with fields from form|
+|iter|Iterator<FileItem>|iterator of file items|
+|name|String|Variable referencing to the product's name|
+|description|String|Variable referencing to the product's description|
+|imgUrl|String|Variable referencing to the image url of the product (after uploaded)|
+|id|int|Variable referencing to the product's id|
+|category|int|Variable referencing the code that corresponds to the product's category|
+|price|double|Variable referencing the product's price|
+|fileName|String|Name of the image that will be set to the product after upload|
+|uploadDir|String|Directory to upload product images|
+|saveFile|File|java file object to parse the image upload|
 
 h1. 2. OrderController
 
 h2. 2.1. Class
 
 |Name|Privacy|Description|
-|OrderController|Public|???|
+|OrderController|Public|Servlet to handle Order requests and responses|
 
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|serialVersionUID|long|Private|???|
-|cf|CommandFactory|Private|???|
+|serialVersionUID|long|Private|Serializer version identifier|
+|cf|CommandFactory|Private|Instance of the Command Factory (See design pattern)|
 
 h2. 2.3. Methods
 
@@ -96,44 +96,44 @@ h3. 2.3.1. @OrderController@
 h3. 2.3.2. @doGet@
 
 |Privacy|Return|Parameter|Description|
-|Protected|void|HttpServletRequest, HttpServletResponse|????|
+|Protected|void|HttpServletRequest, HttpServletResponse|Handles all request of type GET|
 
 h4. 2.3.2.1. @doGet@ variables
 
 |Name|Type|Description|
 |view|RequestDispatcher|Variable to forward the request or response|
-|session|HttpSession|????|
+|session|HttpSession|Stores attributes used for session management|
 |action|String|Identifier of the command which the Controller will perform|
-|command|Command|??|
-|command2|Command|??|
+|command|Command|Command to be performed by the Controller|
+|command2|Command|Auxiliary command to be performed by the Controller|
 
 h3. 2.3.3. @doPost@
 
 |Privacy|Return|Parameter|Description|
-|Protected|void|HttpServletRequest, HttpServletResponse|????|
+|Protected|void|HttpServletRequest, HttpServletResponse|Handles all request of type POST|
 
 h4. 2.3.3.2. @doPost@ variables
 
 |Name|Type|Description|
 |view|RequestDispatcher|Variable to forward the request or response|
-|session|HttpSession|????|
+|session|HttpSession|Stores attributes used for session management|
 |action|String|Identifier of the command which the Controller will perform|
-|command|Command|??|
-|command2|Command|??|
-|change|String|??|
+|command|Command|Command to be performed by the Controller|
+|command2|Command|Auxiliary command to be performed by the Controller|
+|change|String|(field)Payment's change of the order|
 
 h1. 3. UserController
 
 h2. 3.1. Class
 
 |Name|Privacy|Description|
-|UserController|Public|???|
+|UserController|Public|Servlet to handle User requests and responses|
 
 h2. 3.2. Attribute
 
 |Name|Type|Privacy|Description|
-|serialVersionUID|long|Private|???|
-|cf|CommandFactory|Private|???|
+|serialVersionUID|long|Private|Serializer version identifier|
+|cf|CommandFactory|Private|Instance of the Command Factory (See design pattern)|
 
 h2. 3.3. Methods
 
@@ -145,72 +145,72 @@ h3. 3.3.1. @UserController@
 h3. 3.3.2. @doGet@
 
 |Privacy|Return|Parameter|Description|
-|Protected|void|HttpServletRequest, HttpServletResponse|????|
+|Protected|void|HttpServletRequest, HttpServletResponse|Handles all request of type GET|
 
 h4. 3.3.2.1. @doGet@ variables
 
 |Name|Type|Description|
 |view|RequestDispatcher|Variable to forward the request or response|
-|session|HttpSession|????|
+|session|HttpSession|Stores attributes used for session management|
 |action|String|Identifier of the command which the Controller will perform|
-|command|Command|??|
-|command2|Command|??|
+|command|Command|Command to be performed by the Controller|
+|command2|Command|Auxiliary command to be performed by the Controller|
 
 h3. 3.3.3. @doPost@
 
 |Privacy|Return|Parameter|Description|
-|Protected|void|HttpServletRequest, HttpServletResponse|????|
+|Protected|void|HttpServletRequest, HttpServletResponse|Handles all request of type POST|
 
 h4. 3.3.3.2. @doPost@ variables
 
 |Name|Type|Description|
 |view|RequestDispatcher|Variable to forward the request or response|
-|session|HttpSession|????|
+|session|HttpSession|Stores attributes used for session management|
 |action|String|Identifier of the command which the Controller will perform|
-|command|Command|??|
+|command|Command|Command to be performed by the Controller|
 
 h1. 4. UserCheckFilter
 
 h2. 4.1. Class
 
 |Name|Privacy|Description|
-|UserCheckFilter|Public|???|
+|UserCheckFilter|Public|Implements a filter to pages that need User login|
 
 h2. 4.2. Attribute
 
 |Name|Type|Privacy|Description|
-|LOGIN_ACTION_URI|String|Private|???|
+|LOGIN_ACTION_URI|String|Private|URL of the login page|
 
 h2. 4.3. Methods
 
 h3. 4.3.1. @init@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|FilterConfig fConfig|???|
+|Public|void|FilterConfig fConfig|Initialize variables of UserCheckFilter|
 
 h3. 4.3.2. @destroy@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|???|
+|Public|void|-|Destructor|
 
 h3. 4.3.3. @doFilter@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|ServletRequest, ServletResponse, FilterChain|??|
+|Public|void|ServletRequest, ServletResponse, FilterChain|Implements the User filtering for selected pages|
 
 h4. 4.3.3.1. @doFilter@ variables
 
 |Name|Type|Description|
-|req|HttpServletRequest|???|
-|session|HttpSession|??|
-|user|User|????|
+|req|HttpServletRequest|Request for the servlet processing|
+|session|HttpSession|Stores attributes used for session management|
+|user|User|User (if none will be null)|
 
 h1. 5. Util
 
 h2. 5.1. Class
 
 |Name|Privacy|Description|
-|Util|Public|???|
+|Util|Public|Class for tools and practical methods|
 
 h2. 5.2. Methods
 
