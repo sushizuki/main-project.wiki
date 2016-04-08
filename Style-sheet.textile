@@ -346,7 +346,7 @@ h4. 1.5.6 Repetition Structures
 
 * 2. Initialize the variables inside of the scope statement.
 
-* 3. Do not abbreviate auxiliary variables and accountants variables. Use short and full names.
+* 3. Do not abbreviate auxiliary variables and accountants variables. Use clear and full names.
 
 * 4.Do not use @break@ or @return@ to end the loop.
 
