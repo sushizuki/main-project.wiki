@@ -9,16 +9,16 @@ h1. 1. DoLogin
 h2. 1.1. Class
 
 |Name|Privacy|Description|
-|DoLogin|Public||
+|DoLogin|Public|Command to perform user login|
 
 h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
-|userDao|UserDAO|Private||
-|user|User|Private||
-|password|String|Private||
-|email|String|Private||
-|pageToRedirect|String|Private||
+|userDao|UserDAO|Private|Object to persist into database any user related info|
+|user|User|Private|User instance after login successful|
+|password|String|Private|Password field from user input|
+|email|String|Private|Email field from user input|
+|pageToRedirect|String|Private|Command's page to redirect after executing|
 
 h2. 1.3. Methods
 
@@ -30,46 +30,46 @@ h3. 1.3.1. @DoLogin@
 h3. 1.3.2. @getUser@
 
 |Privacy|Return|Parameter|Description|
-|Public|User|-||
+|Public|User|-|Returns user logged|
 
 h3. 1.3.3. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String- Page||
+|Public|void|String- Page|Sets up the page that the command will redirect after executed|
 
 h3. 1.3.4. @setEmail@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String- email||
+|Public|void|String- email|Sets user's email from field input|
 
 h3. 1.3.5. @setPassword@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String- password||
+|Public|void|String- password|Sets user's password from field input|
 
 h3. 1.3.6. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|void|-|Executes login command|
 
 h3. 1.3.6. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|String|-||
+|Public|String|-|Returns the page the command will redirect to|
 
 h1. 2. CheckUserLogged
 
 h2. 2.1. Class
 
 |Name|Privacy|Description|
-|CheckUserLogged|Public||
+|CheckUserLogged|Public|Check if the user is logged|
 
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|user|User|Private||
-|session|HttpSession|Private||
-|pageToRedirect|String|Private||
+|user|User|Private|User logged|
+|session|HttpSession|Private|Session started after login|
+|pageToRedirect|String|Private|Page that the command will redirect to|
 
 h2. 2.3. Methods
 
@@ -81,45 +81,45 @@ h3. 2.3.1. @CheckUserLogged@
 h3. 2.3.2. @setSession@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|HttpSession||
+|Public|void|HttpSession|Sets up session attributes|
 
 h3. 2.3.4. @getSession@
 
 |Privacy|Return|Parameter|Description|
-|Public|HttpSession|-||
+|Public|HttpSession|-|Returns session attributes|
 
 h3. 2.3.5. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String- Page||
+|Public|void|String- Page|Sets up the page that the command will redirect to|
 
 h3. 2.3.6. @getUser@
 
 |Privacy|Return|Parameter|Description|
-|Public|User|-||
+|Public|User|-|Returns user logged|
 
 h3. 2.3.7. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|void|-|Execute the check user command|
 
 h3. 2.3.8. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|String|-||
+|Public|String|-|Returns the page that the command will redirect to|
 
 h1. 3. DoLogout
 
 h2. 3.1. Class
 
 |Name|Privacy|Description|
-|DoLogout|Public||
+|DoLogout|Public|Performs user logout|
 
 h2. 3.2. Attribute
 
 |Name|Type|Privacy|Description|
-|pageToRedirect|String|Private||
-|session|HttpSession|Private||
+|pageToRedirect|String|Private|Command's page to redirect after executing|
+|session|HttpSession|Private|User's logged session|
 
 
 h2. 3.3. Methods
@@ -132,14 +132,14 @@ h3. 3.3.1. @DoLogout@
 h3. 3.3.2. @setSession@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|HttpSession||
+|Public|void|HttpSession|Sets up the session attributes|
 	
 h3. 2.3.3. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|void|-|Executes logout command|
 
 h3. 2.3.4. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|String|-||
+|Public|String|-|Returns the page that the command will redirect to|
