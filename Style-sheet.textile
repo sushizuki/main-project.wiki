@@ -152,8 +152,9 @@ They are not mandatory and should only be used when necessary for further clarif
 h4. 1.4.2. HTML, XML Comments
 
 If it's not clear and visible beginning and end, closing blocks of @<div>@ should be followed in the same line of a comment indicating which @<div>@ is being closed. Example:
+
 <pre>
-    <div class="content">
+     <div class="content">
         ...
     </div><!-- End content--!>
 </pre>
