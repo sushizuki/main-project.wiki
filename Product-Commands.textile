@@ -18,8 +18,8 @@ h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
 |dao|ProductDAO|Private|Persists product related info in the database|
-|pageToRedirect|String|Private||
-|product|Product|Private||
+|pageToRedirect|String|Private|Page the command will redirect to after completed|
+|product|Product|Private|Instance of product to be deleted|
 
 h2. 1.3. Methods
 
@@ -31,37 +31,37 @@ h3. 1.3.1. @DeleteProduct@
 h3. 1.3.2. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String||
+|Public|void|String|Sets the page that the command will redirect to|
 
 h3. 1.3.3. @setProduct@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Integer productId||
+|Public|void|Integer productId|Sets the product object that will be deleted|
 
 h3. 1.3.4. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|void|-|Executes the deleteProduct command|
 
 h3. 1.3.5. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|void|-|Returns the page the command redirects to|
 	
 h1. 2. GetProduct
 
 h2. 2.1. Class
 
 |Name|Privacy|Description|
-|GetProduct|Public||
+|GetProduct|Public|Command to get a product with a provided id|
 
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|dao|ProductDAO|Private||
-|product|Product|Private||
-|pageToRedirect|String|Private||
-|productId|Integer|Private||
+|dao|ProductDAO|Private|Object to handle database transactions about the product|
+|product|Product|Private|Product to be instantiated after searching into the database|
+|pageToRedirect|String|Private|Page the command will redirect to after completed|
+|productId|Integer|Private|Product id used to search into the database|
 |productCategories|List<String>|Private||
 
 h2. 2.3. Methods
