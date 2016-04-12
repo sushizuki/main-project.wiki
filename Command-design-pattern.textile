@@ -48,7 +48,7 @@ h2. 2.3. Methods
 h3. 2.3.1. @CommandFactory@
 
 |Privacy|Return|Parameter|Description|
-|Private|-|-|Method for creating commands objects defined|
+|Private|-|-|Creates command objects already defined|
 
 h3. 2.3.2. @addCommand@
 
@@ -68,9 +68,9 @@ h3. 2.3.4. @listCommands@
 h3. 2.3.5. @init@
 
 |Privacy|Return|Parameter|Description|
-|Public|CommandFactory|-|Initialises the factory|
+|Public|CommandFactory|-|Initialises the commands factory|
 
 h4. 2.3.5.1 @init@ variables
 
 |Name|Type|Description|
-|cf|CommandFactory|Command factory to handle creating and access all mapped commands|
+|cf|CommandFactory|Command factory to handle creating and accessing all mapped commands|
