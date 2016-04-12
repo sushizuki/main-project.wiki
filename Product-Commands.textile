@@ -62,7 +62,7 @@ h2. 2.2. Attribute
 |product|Product|Private|Product to be instantiated after searching into the database|
 |pageToRedirect|String|Private|Page the command will redirect to after completed|
 |productId|Integer|Private|Product id used to search into the database|
-|productCategories|List<String>|Private||
+|productCategories|List<String>|Private|List of all product categories saved in the database|
 
 h2. 2.3. Methods
 
@@ -74,51 +74,51 @@ h3. 2.3.1. @GetProduct@
 h3. 2.3.2. @setProductId@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|int i||
+|Public|void|int i|Sets the product object the command is to return|
 
 h3. 2.3.3. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String - Page||
+|Public|void|String - Page|Sets the page that the command will redirect to|
 
 h3. 2.3.4. @getProduct@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|Product|-|Returns the product that the command has searched|
 
 h3. 2.3.5. @getProductCategories@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<String>|-||
+|Public|List<String>|-|Returns a list of all product categories saved in the database|
 
 h3. 2.3.6. @setProductCategories@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|List<String> categoryList||
+|Public|void|List<String> categoryList|Sets the attribute's command of the list of all product categories|
 
 h3. 2.3.7. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|void|-|Executes the GetProduct command|
 
 h3. 2.3.8. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-||
+|Public|void|-|Returns the page that the command will redirect to|
 
 h1. 3. InsertProduct
 
 h2. 3.1. Class
 
 |Name|Privacy|Description|
-|InsertProduct|Public|?????|
+|InsertProduct|Public|Command to insert a new product into the database|
 
 h2. 3.2. Attribute
 
 |Name|Type|Privacy|Description|
-|product|Product|Private||
-|dao|ProductDAO|Private||
-|pageToRedirect|String|Private||
+|product|Product|Private|Product instance that will be inserted into the database|
+|dao|ProductDAO|Private|Object to persist product related info into the database|
+|pageToRedirect|String|Private|The page that the command will redirect to|
 
 h2. 3.3. Methods
 
@@ -130,36 +130,36 @@ h3. 3.3.1. @InsertProduct@
 h3. 3.3.2. @setProduct@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Product p|????|
+|Public|void|Product p|Sets the product object that will be inserted into the database|
 
 h3. 3.3.3. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String|?????|
+|Public|void|String|Sets the page that the command will redirect to|
 
 h3. 3.3.4. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Executes the InsertProduct command|
 
 h3. 3.3.5. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Returns the page that the command will redirect to|
 
 h1. 4. ListProducts
 
 h2. 4.1. Class
 
 |Name|Privacy|Description|
-|ListProducts|Public|?????|
+|ListProducts|Public|Command to list all products saved in the database|
 
 h2. 4.2. Attribute
 
 |Name|Type|Privacy|Description|
-|dao|ProductDAO|Private|???|
-|products|List<Product>|Private|???|
-|pageToRedirect|String|Private|???|
+|dao|ProductDAO|Private|Object to get product related info from the database handling the connection|
+|products|List<Product>|Private|The list of saved products in the database|
+|pageToRedirect|String|Private|Page that the command will redirect to|
 
 h2. 4.3. Methods
 
@@ -171,36 +171,36 @@ h3. 4.3.1. @ListProducts@
 h3. 4.3.2. @getProducts@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<Product>|-|Method to get all products registered into the database|
+|Public|List<Product>|-|Returns the attribute list of all products registered into the database|
 
 h3. 4.3.3. @setProducts@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|List<Product> products|Method to set the list of all products|
+|Public|void|List<Product> products|Method to set the attribute list of all products|
 
 h3. 4.3.4. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Executes the ListProducts command|
 
 h3. 4.3.5. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Returns the page that the command will redirect to|
 
 h1. 5. NewProduct
 
 h2. 5.1. Class
 
 |Name|Privacy|Description|
-|NewProduct|Public|?????|
+|NewProduct|Public|First step for registering a product: opens the form for a new product and searches available categories the product can be saved with|
 
 h2. 5.2. Attribute
 
 |Name|Type|Privacy|Description|
-|dao|ProductDAO|Private|???|
-|products|List<Product>|Private|???|
-|pageToRedirect|String|Private|???|
+|dao|ProductDAO|Private|Object to get product categories (or any product info) from the database handling the connection|
+|productCategories|List<String>|Private|List of saved product categories in the database|
+|pageToRedirect|String|Private|The page that the command will redirect to|
 
 h2. 5.3. Methods
 
@@ -212,41 +212,41 @@ h3. 5.3.1. @NewProduct@
 h3. 5.3.2. @getProductCategories@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<String>|-|????|
+|Public|List<String>|-|Returns the attribute of all product categories list|
 
 h3. 5.3.3. @setProductCategories@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|List<String>|????|
+|Public|void|List<String>|Sets the attribute of all product categories list|
 
 h3. 5.3.4. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String|Method to set the page that will be redirected after the command|
+|Public|void|String|Method to set the attribute page that will be redirected after the command|
 
 h3. 5.3.5. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Executes the NewProduct command|
 
 h3. 5.3.6. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Returns the page the command will rediret to|
 
 h1. 6. UpdateProduct
 
 h2. 6.1. Class
 
 |Name|Privacy|Description|
-|UpdateProduct|Public|?????|
+|UpdateProduct|Public|Command to update product info|
 
 h2. 6.2. Attribute
 
 |Name|Type|Privacy|Description|
-|dao|ProductDAO|Private||
-|product|Product|Private||
-|pageToRedirect|String|Private||
+|dao|ProductDAO|Private|Object to persist product related info|
+|product|Product|Private|Product instance that will be persisted to the database|
+|pageToRedirect|String|Private|The page the command redirects to|
 
 h2. 6.3. Methods
 
@@ -258,19 +258,19 @@ h3. 6.3.1. @UpdateProduct@
 h3. 6.3.2. @setProduct@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Product|????|
+|Public|void|Product|Sets the product attribute|
 
 h3. 6.3.3. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String|Method to set the page that will be redirected after the command|
+|Public|void|String|Sets the page the command redirects to|
 
 h3. 6.3.4. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Executes the UpdateProduct command|
 
 h3. 6.3.5. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|?????|
+|Public|void|-|Returns the page the command redirects to|
