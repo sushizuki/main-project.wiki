@@ -20,12 +20,12 @@ h2. 1.1. Class
 h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
-|order|Order|Private|Attribute referencing to the order which will be added the additionals|
-|orderDAO|OrderDAO|Private|Attribute to reference the class orderDAO, which does the persistence into the database|
-|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
-|additionalIds|String[]|Private|Attribute to get all additionals id|
-|receiving|int|Private|Attribute to get the kind of receive the order (Delivery or Collect)|
-|payment|Payment|Private|Attribute to reference the payment type (Cash or card)|
+|order|Order|Private|The order which will be added the additionals in|
+|orderDAO|OrderDAO|Private|Object to persist order related info into the database|
+|pageToRedirect|String|Private|The page the command redirects to|
+|additionalIds|String[]|Private|String array of all additionals id that will be added to the order|
+|receiving|int|Private|The receiving way of the order (Delivery or Collect)|
+|payment|Payment|Private|Payment of the order type (Cash or card) and its value|
 
 h2. 1.3. Methods
 
@@ -37,58 +37,58 @@ h3. 1.3.1. @AddAdditionalsToOrder@
 h3. 1.3.2. @setOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|Order o|Method to add additionals and extras into the order|
+|Public|void|Order o|Sets the order attribute|
 
 h3. 1.3.3. @setPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|Method to set the page which will be redirected after the command|
+|Public|void|-|Sets the page the command redirects to|
 
 h3. 1.3.4. @setPayment@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String type, double total, double change|Method to set the type according to the String (money or card) and the total payment|
+|Public|void|String type, double total, double change|Sets the payment type (money or card) and the total payment|
 
 h3. 1.3.5. @setAdditionalsIds@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|String []|Method to set the additionals product's id|
+|Public|void|String []|Set the attribute additionals product's id|
 	
 h3. 1.3.6. @setAdditionalsToOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|Method to set the additionals into the order|
+|Public|void|-|Associates the additionals into the order|
 
 h4. 1.3.6.1. @setAdditionalsToOrder@ variables
 
 |Name|Type|Description|
-|s|String|Variable to auxiliar the 'for')|
+|s|String|Variable to auxiliar the 'for'|
 |d|Additional|Variable to get all additionals from the database|
 
 h3. 1.3.7. @getOrder@
 
 |Privacy|Return|Parameter|Description|
-|Public|Order|-|Method to get the order|
+|Public|Order|-|Returns the order attribute (after additionals are associated)|
 
 h3. 1.3.8. @setReceiving@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|int|Method to set the receiving|
+|Public|void|int|Set the receiving way of the order|
 
 h3. 1.3.9. @getReceiving@
 
 |Privacy|Return|Parameter|Description|
-|Public|int|-|Method to get the receiving|
+|Public|int|-|Returns the receiving way of the order|
 
 h3. 1.3.10. @execute@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|-|Method to execute the others methods|
+|Public|void|-|Executes the AddAditionals command|
 
 h3. 1.3.11. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|String|-|Method to get the page that will be redirected|
+|Public|String|-|Returns the page the command redirects to|
 
 
 h1. 2. GetAvailableAdditionals
@@ -101,9 +101,9 @@ h2. 2.1. Class
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|additionals|List<Additional>|private|List of additionals|
-|orderDao|OrderDAO|private|Attribute to get the order from the database|
-|pageToRedirect|String|Private|Attribute to get the page that will be redirected|
+|additionals|List<Additional>|private|List of additionals (after searching into the database)|
+|orderDao|OrderDAO|private|Object to handle the connection and get order related info from the database|
+|pageToRedirect|String|Private|The page the command redirects to|
 	
 h2. 2.3. Methods
 
@@ -115,7 +115,7 @@ h3. 2.3.1. @GetAvailableAdditionals@
 h3. 2.3.2. @getAdditionals@
 
 |Privacy|Return|Parameter|Description|
-|Public|List<Additional>|-|Method to get all additionals|
+|Public|List<Additional>|-|Retuns all additionals (attribute)|
 	
 h3. 2.3.3. @execute@
 
@@ -125,7 +125,7 @@ h3. 2.3.3. @execute@
 h3. 2.3.11. @getPageToRedirect@
 
 |Privacy|Return|Parameter|Description|
-|Public|String|-|Method to get the page that will be redirected| 
+|Public|String|-|Returns the page the command redirects to| 
 
 h1. 3. SaveOrder
 
