@@ -22,13 +22,13 @@ h1. 1. Additional
 h2. 1.1. Class
 
 |Name|Privacy|Description|
-|Additional|Public|Class to represent items that could be added to an order|
+|Additional|Public|Class to represent additional items that could be added to an order|
 
 h2. 1.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute reference to the additional's id|
-|name|String|Private|Attribute to reference the additional's name|
+|id|int|Private|Additional identifier, starts from 1 unique, auto generated and auto increment|
+|name|String|Private|Additional name (shoyu, hashi)|
 
 h1. 2. Address
 
@@ -40,10 +40,10 @@ h2. 2.1. Class
 h2. 2.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the address's id|
-|cep|String|Private|Attribute to reference the cep of the address|
-|address|String|Private|Attribute to reference the full address|
-|complement|String|Private|Attribute to reference any address complement|
+|id|int|Private|Client's address identifier, starts from 1 unique, auto generated and auto increment|
+|cep|String|Private|Client's address CEP|
+|address|String|Private|Client's address to delivery the order when required|
+|complement|String|Private|Any address complement|
 
 h1. 3. Administrator
 
@@ -55,7 +55,7 @@ h2. 3.1. Class
 h2. 3.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the administrator's id|
+|id|int|Private|Administrator identifier, starts from 1 unique, auto generated and auto increment|
 
 h1. 4. Client
 
@@ -67,8 +67,8 @@ h2. 4.1. Class
 h2. 4.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference to the client's id|
-|address|Address|Private|Attribute to reference the client's address|
+|id|int|Private|Client identifier, starts from 1 unique, auto generated and auto increment|
+|address|Address|Private|Client's address|
 
 h1. 5. Collect
 
@@ -80,9 +80,9 @@ h2. 5.1. Class
 h2. 5.2. Attribute
 
 |Name|Type|Privacy|Description|
-|sushizukiLocation|Address|Public|Attribute to reference the location to collect the order|
+|sushizukiLocation|Address|Public|Location to collect the order|
 |address|Address|Private|Address where the order must be collected|
-|time|Calendar|Private|Attribute to refer the time when the order will be collected|
+|time|Calendar|Private|Time when the order will be collected|
 
 h1. 6. Delivery
 
@@ -95,7 +95,7 @@ h2. 6.2. Attribute
 
 |Name|Type|Privacy|Description|
 |address|Address|Private|Delivery address of the client's order|
-|time|Calendar|Private|Attribute refereeing the time to delivery the order for the client|
+|time|Calendar|Private|Time to delivery the order for the client|
 
 h1. 7. Message
 
@@ -107,10 +107,10 @@ h2. 7.1. Class
 h2. 7.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the message's id|
-|sender|Client|Private|Attribute to reference the client who is sending the message|
-|message|String|Private|Attribute to reference the client's message|
-|dateSent|Calendar|Private|Attribute to reference the date when the message was sent|
+|id|int|Private|Message identifier, starts from 1 unique, auto generated and auto increment|
+|sender|Client|Private|Client who is sending the message|
+|message|String|Private|Client's message to the administrator|
+|dateSent|Calendar|Private|Date when the message was sent|
 
 h1. 8. Order
 
@@ -122,14 +122,14 @@ h2. 8.1. Class
 h2. 8.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the order's id|
-|client|Client|Private|Attribute referencing the client to order|
-|items|HashMap<Product, Integer>|Private|Attribute to reference the products asked in the order|
-|additionals|List<Additional>|Private|Attribute to reference the additionals included in the order|
-|totalPrice|double|Private|Attribute referencing the total price of the order|
-|receiving|Receiving|Private|Attribute of the sort of receiving the order (Delivery or Collect)|
-|payment|Payment|Private|Attribute referencing the payment type (cash or card) and its details|
-|status|String|Private|Attribute to reference the order status|
+|id|int|Private|Order identifier, starts from 1 unique, auto generated and auto increment|
+|client|Client|Private|Client who is ordering|
+|items|HashMap<Product, Integer>|Private|Products asked in the order|
+|additionals|List<Additional>|Private|Additionals included in the order|
+|totalPrice|double|Private|Total price of the order|
+|receiving|Receiving|Private|Kind of receiving the order (Delivery or Collect)|
+|payment|Payment|Private|Payment type (cash or card) and its details|
+|status|String|Private|Order status such as done, collected|
 
 h1. 9. Payment
 
@@ -141,9 +141,9 @@ h2. 9.1. Class
 h2. 9.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the payment's id|
-|paymentType|String|Private|Attribute to reference the payment type (cash or card)|
-|change|String|Private|Attribute to reference the payment change (if cash)|
+|id|int|Private|Payment identifier, starts from 1 unique, auto generated and auto increment|
+|paymentType|String|Private|Payment type (cash or card)|
+|change|String|Private|The change calculated from the money and the total price to pay|
 
 h1. 10. Product
 
@@ -155,12 +155,12 @@ h2. 10.1. Class
 h2. 10.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the product's id|
-|name|String|Private|Attribute referencing the product's name|
-|price|double|Private|Attribute to reference the product's price|
-|imgUrl|String|Private|Attribute referencing the product's image, stored as an url|
-|category|String|Private|Attribute to reference the product category (Sushi, temaki..)|
-|extra|String|Private|Attribute to reference the product extra (Cream cheese, green onion)|
+|id|int|Private|Product identifier, starts from 1 unique, auto generated and auto increment|
+|name|String|Private|Product's name, such as, temaki de salmão|
+|price|double|Private|Product's price|
+|imgUrl|String|Private|Product's image, stored as an url|
+|category|String|Private|Product category represents the type of japanese food (Sushi, temaki..)|
+|extra|String|Private|Extras to add into the order (Cream cheese, green onion)|
 
 h1. 11. Receiving
 
@@ -179,8 +179,8 @@ h2. 12.1. Class
 h2. 12.2. Attribute
 
 |Name|Type|Privacy|Description|
-|id|int|Private|Attribute to reference the user's id|
-|name|String|Private|Attribute to reference the user's name|
-|email|String|Private|Attribute to reference the user's email|
-|password|String|Private|Attribute to reference the user's password|
-|phone|String|Private|Attribute to reference the user's phone number|
+|id|int|Private|User identifier, starts from 1 unique, auto generated and auto increment|
+|name|String|Private|User complete name|
+|email|String|Private|User's email|
+|password|String|Private|User's password|
+|phone|String|Private|User's phone number, including the DDD|
