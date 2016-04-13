@@ -176,7 +176,7 @@ h3. 4.3.2. @getProducts@
 h3. 4.3.3. @setProducts@
 
 |Privacy|Return|Parameter|Description|
-|Public|void|List<Product> products|Method to set the attribute list of all products|
+|Public|void|List<Product> products|Set the attribute list of all products|
 
 h3. 4.3.4. @execute@
 
